@@ -1,0 +1,91 @@
+{
+  "tests": [
+    {
+      "name": "Resolved Tickets Analysis",
+      "dateFilter": "2025-03-01",
+      "totalFound": 10,
+      "withValidDates": 10,
+      "averageResolutionDays": 0.34,
+      "sampleTickets": [
+        {
+          "key": "TECH-15651",
+          "summary": "Digital Signage Issue",
+          "created": "2025-08-29T10:50:58.883-0500",
+          "resolved": "2025-08-29T13:32:10.360-0500",
+          "resolutionTimeDays": 0.11,
+          "status": "Resolved"
+        },
+        {
+          "key": "TECH-15648",
+          "summary": "Fixed secure print",
+          "created": "2025-08-29T09:57:00.460-0500",
+          "resolved": "2025-08-29T09:57:04.140-0500",
+          "resolutionTimeDays": 0,
+          "status": "Resolved"
+        },
+        {
+          "key": "TECH-15644",
+          "summary": "Fwd: New laptop",
+          "created": "2025-08-29T09:24:26.737-0500",
+          "resolved": "2025-08-29T13:25:34.291-0500",
+          "resolutionTimeDays": 0.17,
+          "status": "Resolved"
+        },
+        {
+          "key": "TECH-15642",
+          "summary": "URL for archives database",
+          "created": "2025-08-29T08:57:58.662-0500",
+          "resolved": "2025-08-29T13:28:47.243-0500",
+          "resolutionTimeDays": 0.19,
+          "status": "Resolved"
+        },
+        {
+          "key": "TECH-15640",
+          "summary": "Morning Check-In",
+          "created": "2025-08-29T07:19:31.275-0500",
+          "resolved": "2025-08-29T08:33:55.007-0500",
+          "resolutionTimeDays": 0.05,
+          "status": "Resolved"
+        }
+      ]
+    },
+    {
+      "name": "Resolved Tickets (1 Year)",
+      "dateFilter": "2024-09-01",
+      "totalFound": 50,
+      "sampleStatuses": [
+        {
+          "key": "TECH-15651",
+          "status": "Resolved",
+          "statusCategory": "Done",
+          "resolutionDate": "2025-08-29T13:32:10.360-0500"
+        },
+        {
+          "key": "TECH-15648",
+          "status": "Resolved",
+          "statusCategory": "Done",
+          "resolutionDate": "2025-08-29T09:57:04.140-0500"
+        },
+        {
+          "key": "TECH-15644",
+          "status": "Resolved",
+          "statusCategory": "Done",
+          "resolutionDate": "2025-08-29T13:25:34.291-0500"
+        },
+        {
+          "key": "TECH-15642",
+          "status": "Resolved",
+          "statusCategory": "Done",
+          "resolutionDate": "2025-08-29T13:28:47.243-0500"
+        },
+        {
+          "key": "TECH-15640",
+          "status": "Resolved",
+          "statusCategory": "Done",
+          "resolutionDate": "2025-08-29T08:33:55.007-0500"
+        }
+      ]
+    }
+  ],
+  "timestamp": "2025-09-01T10:40:43.203Z"
+}

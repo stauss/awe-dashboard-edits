@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "totalActiveTickets": 464,
+    "ticketsByOrganization": {
+      "AWE": 168,
+      "ABF": 33,
+      "CB": 124,
+      "ALWF": 0,
+      "AWSOM": 56,
+      "MO": 17,
+      "HWHI": 12
+    },
+    "averageResolutionTimeHours": 622.13,
+    "averageResolutionTimeDays": 25.9
+  },
+  "timestamp": "2025-09-01T10:57:40.080Z"
+}

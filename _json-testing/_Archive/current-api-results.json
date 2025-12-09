@@ -1,0 +1,19 @@
+{
+  "success": true,
+  "testMode": true,
+  "data": {
+    "connectionTest": true,
+    "totalActiveTickets": 489,
+    "ticketsByOrganization": {
+      "AWE": 188,
+      "ABF": 33,
+      "CB": 126,
+      "ALWF": 0,
+      "AWSOM": 56,
+      "MO": 17,
+      "HWHI": 12
+    },
+    "averageResolutionTime": 0
+  },
+  "timestamp": "2025-09-01T10:30:48.315Z"
+}

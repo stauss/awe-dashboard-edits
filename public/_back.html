@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>Pulse</title>
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <meta content="Webflow" name="generator">
+    <link href="css/style.css" rel="stylesheet" type="text/css">
+    <link href="images/favicon.ico" rel="shortcut icon" type="image/x-icon">
+    <link href="images/webclip.png" rel="apple-touch-icon">
+</head>. 
+
+<body class="pulse">
+
+
+    <h2>Active Jira Tickets: <span id="active-tickets">Loading...</span></h2>
+
+    <div class="dashboard">
+        <div class="panel_structure">
+            <div class="panel_organizations">
+                <div class="organizations-panel_row">
+                    <div class="network-status_title">March 12th 2025</div>
+                    <div class="network-status_date">
+                        <select id="filterNetworkStatus">
+                            <option>30 Days</option>
+                            <option>7 Days</option>
+                            <option>Today</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="organizations-panel_list">
+                    <div class="organization-status_row">
+                        <div class="organization-logo_parent"><img
+                                src="https://cdn.prod.website-files.com/5e7ab567593b795ad97f806e/67d811bf37438fd751ec81ec_organization-logo.svg"
+                                loading="lazy" width="52" height="52" alt="" class="organization-logo_image"></div>
+                        <div class="organization-number_parent">
+                            <div class="organization-number_col">
+                                <div class="organization-number_row">
+                                    <div class="small-number">13</div>
+                                </div>
+                                <div class="organization_number-name">Projects</div>
+                            </div>
+                            <div class="organization-number_col">
+                                <div class="organization-number_row">
+                                    <div class="small-number">41</div>
+                                </div>
+                                <div class="organization_number-name">Tickets</div>
+                            </div>
+                            <div class="organization-number_col">
+                                <div class="organization-number_row">
+                                    <div class="small-number">23</div>
+                                    <div class="organization-number_label">Days</div>
+                                </div>
+                                <div class="organization_number-name">Ticket Resolution</div>
+                            </div>
+                            <div class="organization-number_col">
+                                <div class="organization-number_row">
+                                    <div class="small-number">4.2</div>
+                                    <div class="organization-number_label">/ 5</div>
+                                </div>
+                                <div class="organization_number-name">Ticket Resolution</div>
+                            </div>
+                        </div>
+                        <div class="network-status error"></div>
+                    </div>
+                    <div class="organization-status_row">
+                        <div class="organization-logo_parent"><img
+                                src="https://cdn.prod.website-files.com/5e7ab567593b795ad97f806e/67d811bf9b46bc337f68815a_organization-logo.svg"
+                                loading="lazy" width="52" height="52" alt="" class="organization-logo_image"></div>
+                        <div class="organization-number_parent">
+                            <div class="organization-number_col">
+                                <div class="organization-number_row">
+                                    <div class="small-number">13</div>
+                                </div>
+                                <div class="organization_number-name">Projects</div>
+                            </div>
+                            <div class="organization-number_col">
+                                <div class="organization-number_row">
+                                    <div class="small-number">41</div>
+                                </div>
+                                <div class="organization_number-name">Tickets</div>
+                            </div>
+                            <div class="organization-number_col">
+                                <div class="organization-number_row">
+                                    <div class="small-number">23</div>
+                                    <div class="organization-number_label">Days</div>
+                                </div>
+                                <div class="organization_number-name">Ticket Resolution</div>
+                            </div>
+                            <div class="organization-number_col">
+                                <div class="organization-number_row">
+                                    <div class="small-number">4.2</div>
+                                    <div class="organization-number_label">/ 5</div>
+                                </div>
+                                <div class="organization_number-name">Ticket Resolution</div>
+                            </div>
+                        </div>
+                        <div class="network-status good"></div>
+                    </div>
+                    <div class="organization-status_row">
+                        <div class="organization-logo_parent"><img
+                                src="https://cdn.prod.website-files.com/5e7ab567593b795ad97f806e/67d811bf269abf32674d2485_organization-logo.svg"
+                                loading="lazy" width="52" height="52" alt="" class="organization-logo_image"></div>
+                        <div class="organization-number_parent">
+                            <div class="organization-number_col">
+                                <div class="organization-number_row">
+                                    <div class="small-number">13</div>
+                                </div>
+                                <div class="organization_number-name">Projects</div>
+                            </div>
+                            <div class="organization-number_col">
+                                <div class="organization-number_row">
+                                    <div class="small-number">41</div>
+                                </div>
+                                <div class="organization_number-name">Tickets</div>
+                            </div>
+                            <div class="organization-number_col">
+                                <div class="organization-number_row">
+                                    <div class="small-number">23</div>
+                                    <div class="organization-number_label">Days</div>
+                                </div>
+                                <div class="organization_number-name">Ticket Resolution</div>
+                            </div>
+                            <div class="organization-number_col">
+                                <div class="organization-number_row">
+                                    <div class="small-number">4.2</div>
+                                    <div class="organization-number_label">/ 5</div>
+                                </div>
+                                <div class="organization_number-name">Ticket Resolution</div>
+                            </div>
+                        </div>
+                        <div class="network-status good"></div>
+                    </div>
+                    <div class="organization-status_row">
+                        <div class="organization-logo_parent"><img
+                                src="https://cdn.prod.website-files.com/5e7ab567593b795ad97f806e/67d811c0f3518ab3aa2d15b6_organization-logo.svg"
+                                loading="lazy" width="52" height="52" alt="" class="organization-logo_image"></div>
+                        <div class="organization-number_parent">
+                            <div class="organization-number_col">
+                                <div class="organization-number_row">
+                                    <div class="small-number">13</div>
+                                </div>
+                                <div class="organization_number-name">Projects</div>
+                            </div>
+                            <div class="organization-number_col">
+                                <div class="organization-number_row">
+                                    <div class="small-number">41</div>
+                                </div>
+                                <div class="organization_number-name">Tickets</div>
+                            </div>
+                            <div class="organization-number_col">
+                                <div class="organization-number_row">
+                                    <div class="small-number">23</div>
+                                    <div class="organization-number_label">Days</div>
+                                </div>
+                                <div class="organization_number-name">Ticket Resolution</div>
+                            </div>
+                            <div class="organization-number_col">
+                                <div class="organization-number_row">
+                                    <div class="small-number">4.2</div>
+                                    <div class="organization-number_label">/ 5</div>
+                                </div>
+                                <div class="organization_number-name">Ticket Resolution</div>
+                            </div>
+                        </div>
+                        <div class="network-status good"></div>
+                    </div>
+                    <div class="organization-status_row">
+                        <div class="organization-logo_parent"><img
+                                src="https://cdn.prod.website-files.com/5e7ab567593b795ad97f806e/67d811bfb0c2111c3b12db33_organization-logo.svg"
+                                loading="lazy" width="52" height="52" alt="" class="organization-logo_image"></div>
+                        <div class="organization-number_parent">
+                            <div class="organization-number_col">
+                                <div class="organization-number_row">
+                                    <div class="small-number">13</div>
+                                </div>
+                                <div class="organization_number-name">Projects</div>
+                            </div>
+                            <div class="organization-number_col">
+                                <div class="organization-number_row">
+                                    <div class="small-number">41</div>
+                                </div>
+                                <div class="organization_number-name">Tickets</div>
+                            </div>
+                            <div class="organization-number_col">
+                                <div class="organization-number_row">
+                                    <div class="small-number">23</div>
+                                    <div class="organization-number_label">Days</div>
+                                </div>
+                                <div class="organization_number-name">Ticket Resolution</div>
+                            </div>
+                            <div class="organization-number_col">
+                                <div class="organization-number_row">
+                                    <div class="small-number">4.2</div>
+                                    <div class="organization-number_label">/ 5</div>
+                                </div>
+                                <div class="organization_number-name">Ticket Resolution</div>
+                            </div>
+                        </div>
+                        <div class="network-status good"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="panel_featured">
+                <div class="large-number_grid">
+                    <div class="large-number_grid-col">
+                        <div class="large-number_row">
+                            <div class="large-number_row-2">
+                                <div class="large-number">1823</div>
+                            </div>
+                            <div class="large-number_name">Active Projects</div>
+                        </div>
+                        <div class="large-number_row">
+                            <div class="large-number_row-2">
+                                <div class="large-number">3.4</div>
+                                <div class="large-number_label">/ 5</div>
+                            </div>
+                            <div class="large-number_name">Satisfaction</div>
+                        </div>
+                    </div>
+                    <div class="large-number_grid-col">
+                        <div class="large-number_row">
+                            <div class="large-number_row-2">
+                                <div class="large-number">412</div>
+                            </div>
+                            <div class="large-number_name">Tickets</div>
+                        </div>
+                        <div class="large-number_row">
+                            <div class="large-number_row-2">
+                                <div class="large-number">12</div>
+                                <div class="large-number_label">Days</div>
+                            </div>
+                            <div class="large-number_name">Resolution Time</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="line"></div>
+                <div class="network-status_grid">
+                    <div class="organizations-panel_row">
+                        <div class="network-status_title-2">Network / Digital</div>
+                    </div>
+                    <div class="network-statuses">
+                        <div class="network-status_row">
+                            <div class="network-status_indication">
+                                <div class="network-status large good"></div>
+                                <div class="network-status_label">DNS</div>
+                            </div>
+                            <div class="network-status_indication-2">
+                                <div class="network-status large warning"></div>
+                                <div class="network-status_label">Gateway</div>
+                            </div>
+                            <div class="network-status_indication-2">
+                                <div class="network-status large error"></div>
+                                <div class="network-status_label">Ethernet</div>
+                            </div>
+                        </div>
+                        <div class="network-status_row">
+                            <div class="network-status_indication">
+                                <div class="network-status large good"></div>
+                                <div class="network-status_label">Portal</div>
+                            </div>
+                            <div class="network-status_indication-2">
+                                <div class="network-status large good"></div>
+                                <div class="network-status_label">DHCP</div>
+                            </div>
+                            <div class="network-status_indication-2">
+                                <div class="network-status large good"></div>
+                                <div class="network-status_label">Wifi</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="fetchJira.js"></script>
+
+    <style>
+        /* row */
+.organization-status_row {
+  grid-column-gap: 2vw;
+  border-top: 1px solid #e1e3e6;
+  justify-content: space-around;
+  align-items: flex-start;
+  width: 100%;
+  padding-top: .75rem;
+  padding-bottom: 0.5rem;
+  text-decoration: none;
+  display: flex;
+  position: relative;
+  max-width: 100$;
+}
+
+.organization-status_row:first-of-type {
+    border-top: none;
+}
+
+.organization-logo_parent {
+  width: 3.5rem;
+  height: 3.5rem;
+}
+
+.organization-logo_image {
+  object-fit: cover;
+}
+
+
+.organization-number_parent {
+  justify-content: space-between;
+  width: 85%;
+  display: flex;
+  white-space: nowrap
+}
+
+.organization-number_col {
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  height: 52px;
+  text-decoration: none;
+  display: flex;
+   white-space: nowrap
+}
+
+.organization-number_row {
+  grid-column-gap: .5rem;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 36.48px;
+  display: flex;
+   white-space: nowrap
+}
+
+.small-number {
+  color: #19222a;
+  letter-spacing: -.05rem;
+  font-size: 2.15rem;
+  font-weight: 500;
+  line-height: 100%;
+  text-decoration: none;
+  white-space: nowrap;
+  width: 100%;
+  text-align: center;
+  line-height: 1.15;
+}
+
+.small-number-inner-content {
+  display: inline-flex;
+  justify-content: center;
+  vertical-align: center;
+  align-items: center;
+  grid-column-gap: 0.5rem;
+}
+
+
+.small-number-inner-content .organization-number_label, {
+  margin-left: 0;
+}
+
+.organizations-panel_row {
+  grid-column-gap: 10px;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  text-decoration: none;
+  display: flex;
+}
+
+.organizations-panel_list {
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  width: 100%;
+  text-decoration: none;
+  display: flex;
+  position: relative;
+}
+
+.organization-number_label {
+  color: #19222a;
+  margin-top: 0;
+  margin-bottom: 0;
+  font-size: 1.2rem;
+  font-weight: 800;
+  line-height: 100%;
+  text-decoration: none;
+   white-space: nowrap;
+  color: #000;
+}
+
+.organization-number_label.number_label-days {
+  font-weight: 500;
+  letter-spacing: 0;  
+  margin-left: -.15rem;
+}
+
+.organization_number-name {
+  color: #868d9e;
+  font-variation-settings: "wght" 350;
+  letter-spacing: .0025rem;
+  white-space: nowrap;
+  padding-top: .075rem;
+  font-size: .8rem;
+  font-weight: 400;
+  line-height: 100%;
+  text-decoration: none;
+   white-space: nowrap;
+   font-weight: 600;
+   letter-spacing: -.025rem;
+   width: 100%;
+   text-align: center;;
+}
+
+
+.organization-status_row {
+  transition: background 0.2s ease;
+}
+
+.organization-status_row:hover {
+  background-color: #f0f4ff; /* soft light blue highlight */
+  cursor: pointer;
+}
+
+
+.network-status.large.good:hover,
+.network-status.large.warning:hover,
+.network-status.large.error:hover {
+  transform: scale(1.1);
+  transition: transform 0.2s ease;
+}
+
+.organization-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+  background-color: #ffffff;
+  border-radius: 12px;
+  transition: background-color 0.2s ease;
+  border: 1px solid #e3e8f0;
+  margin-bottom: 0.75rem;
+}
+
+.organization-row:hover {
+  background-color: #f0f4ff;
+}
+
+.organization-row.hidden {
+  display: none;
+}
+
+</style>
+</body>
+
+</html>

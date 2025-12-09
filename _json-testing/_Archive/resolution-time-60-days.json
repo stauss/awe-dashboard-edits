@@ -1,0 +1,92 @@
+{
+  "result": {
+    "dateFilter": "2025-07-03",
+    "daysBack": 60,
+    "totalFound": 50,
+    "withValidDates": 50,
+    "averageResolutionHours": 726.16,
+    "sampleTickets": [
+      {
+        "key": "TECH-14853",
+        "summary": "Employee 12291 New hire has No 401k being deducted but has a match (WD CaseID 2917869)",
+        "created": "2025-07-31T14:58:26.041-0500",
+        "resolved": "2025-08-29T15:59:56.828-0500",
+        "resolutionTimeHours": 697.03,
+        "status": "Resolved"
+      },
+      {
+        "key": "TECH-15181",
+        "summary": "Costing Allocation: CB Project Code 000920 ",
+        "created": "2025-08-12T18:44:21.611-0500",
+        "resolved": "2025-08-29T14:38:14.991-0500",
+        "resolutionTimeHours": 403.9,
+        "status": "Closed"
+      },
+      {
+        "key": "TECH-15172",
+        "summary": "Intern Documents Added to Onboarding in Workday (Paid (EE) and Unpaid Interns (CW))",
+        "created": "2025-08-12T13:19:25.260-0500",
+        "resolved": "2025-08-29T14:20:40.422-0500",
+        "resolutionTimeHours": 409.02,
+        "status": "Canceled"
+      },
+      {
+        "key": "TECH-15464",
+        "summary": "approval issue",
+        "created": "2025-08-21T13:47:25.515-0500",
+        "resolved": "2025-08-29T14:18:52.523-0500",
+        "resolutionTimeHours": 192.52,
+        "status": "Resolved"
+      },
+      {
+        "key": "TECH-15585",
+        "summary": "FW: Compensation Report in Workday",
+        "created": "2025-08-26T17:03:26.302-0500",
+        "resolved": "2025-08-29T14:17:28.193-0500",
+        "resolutionTimeHours": 69.23,
+        "status": "Resolved"
+      },
+      {
+        "key": "TECH-13445",
+        "summary": "Additional Category for Academic Appointments ",
+        "created": "2025-06-04T16:17:31.767-0500",
+        "resolved": "2025-08-29T13:58:55.136-0500",
+        "resolutionTimeHours": 2061.69,
+        "status": "Canceled"
+      },
+      {
+        "key": "TECH-11115",
+        "summary": "External Event Pre-payments & Milestone Billings",
+        "created": "2025-02-26T09:15:27.765-0600",
+        "resolved": "2025-08-29T13:57:32.784-0500",
+        "resolutionTimeHours": 4419.7,
+        "status": "Canceled"
+      },
+      {
+        "key": "TECH-15535",
+        "summary": "Expense Reports in Draft Status",
+        "created": "2025-08-25T12:59:32.587-0500",
+        "resolved": "2025-08-29T13:55:51.000-0500",
+        "resolutionTimeHours": 96.94,
+        "status": "Resolved"
+      },
+      {
+        "key": "TECH-15332",
+        "summary": "PO-00002290 - Down payment PO",
+        "created": "2025-08-18T10:41:46.714-0500",
+        "resolved": "2025-08-29T13:55:31.485-0500",
+        "resolutionTimeHours": 267.23,
+        "status": "Resolved"
+      },
+      {
+        "key": "TECH-14736",
+        "summary": "Capital Project Reports & Manual JE",
+        "created": "2025-07-28T13:53:47.109-0500",
+        "resolved": "2025-08-29T13:54:05.679-0500",
+        "resolutionTimeHours": 768.01,
+        "status": "Resolved"
+      }
+    ]
+  },
+  "timestamp": "2025-09-01T10:46:23.182Z"
+}

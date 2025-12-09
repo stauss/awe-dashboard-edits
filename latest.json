@@ -1,0 +1,3062 @@
+{
+    "sensors": {
+        "AWSOM-2410-SE": {},
+        "CNR5LPL0GQ": {
+            "lastUpdateTimestamp": "2025-11-30T10:26:46.637Z",
+            "lastUpdateHuman": "11/30/25, 4:26 AM",
+            "code": "PING",
+            "context": {
+                "interface_type": "wifi",
+                "interface_name": "wl0",
+                "ip_address": "10.40.30.13",
+                "customer_uid": "bf87a571-a663-45aa-9017-88700196a071",
+                "category": "internal_or_external",
+                "default_gateway": "10.40.28.1",
+                "dhcp_server": "10.40.16.12",
+                "primary_dns": "10.40.16.2",
+                "secondary_dns": "1.1.1.1",
+                "operator": "eth0",
+                "ipv6": false,
+                "mac_address": "f0:1a:a0:3c:73:2f",
+                "ethernet_duplex_mode": "full",
+                "ethernet_link_speed_bps": 1000000000,
+                "hierarchy_node_path": "88700196a071.59f72693bbd1",
+                "hierarchy_node_name": "Crystal Bridges Campus",
+                "network_uid": "ssid-2d22acc79660",
+                "network_name": "CBMO Internal",
+                "service_uid": "bcb4ba06-2b09-44d6-b885-7ed0e033f0b3",
+                "service_name": "Adobe Creative Cloud",
+                "sensor_name": "CNR5LPL0GQ",
+                "sensor_serial": "CNR5LPL0GQ",
+                "sensor_uid": "1b7a4024-41a1-4ead-ace1-819dd0dc8634",
+                "wifi_ssid": "CBMO Internal",
+                "qbss": {
+                    "channel_utilisation": 0.071,
+                    "station_count": 0,
+                    "available_admission_capacity": 29375
+                },
+                "wifi_bssid": "50:e4:e0:49:2d:94",
+                "wifi_channel": 136,
+                "wifi_frequency": 5.68,
+                "wifi_signal_level": -69
+            },
+            "target": "creative.adobe.com:443",
+            "protocol": "tcp",
+            "packets_sent": 20,
+            "packets_received": 20,
+            "packets_dropped": 0,
+            "latency_milliseconds": 16.250408,
+            "latency_min_milliseconds": 14.824867,
+            "latency_max_milliseconds": 21.630049,
+            "jitter_milliseconds": 1.3445302,
+            "timestamp": "2025-11-30T10:19:54",
+            "frequency": 5680,
+            "packets_total": 7690,
+            "packets_retried": 20,
+            "packets_deauthentication": 0,
+            "packets_disassociation": 0,
+            "retry_rate": 0.0026007802,
+            "overall_mcs": {
+                "datarate_type": "He",
+                "index": 6,
+                "bandwidth": 40,
+                "guard_interval": "800ns",
+                "spatial_streams": 2,
+                "datarate_bps": 2597952000,
+                "mean_datarate_bps": 321166496
+            },
+            "receive_mcs": {
+                "datarate_type": "He",
+                "index": 6,
+                "bandwidth": 40,
+                "guard_interval": "800ns",
+                "spatial_streams": 2,
+                "datarate_bps": 2597952000,
+                "mean_datarate_bps": 321166496
+            },
+            "speed_download_bps": 107216352
+        },
+        "CNR5LPL00D": {},
+        "AWSOM-4th_CNR5LPL0GH": {},
+        "AWSOM-2410-NE": {},
+        "CNR5LPL0GK": {},
+        "CNR5LPL0GY": {},
+        "CB-MDF-817-UXI": {},
+        "CNR5LPL0H4": {},
+        "CNR5LPL037": {},
+        "CNR5LPL0HD": {},
+        "CNR5LPL0H3": {},
+        "CNR5LPL02K": {
+            "code": "DNS_RESOLVE",
+            "context": {
+                "interface_type": "wifi",
+                "interface_name": "wl0",
+                "customer_uid": "bf87a571-a663-45aa-9017-88700196a071",
+                "category": "dns",
+                "operator": "eth0",
+                "mac_address": "28:de:65:ea:f9:05",
+                "hierarchy_node_path": "88700196a071.59f72693bbd1",
+                "hierarchy_node_name": "Crystal Bridges Campus",
+                "network_uid": "ssid-2d22acc79660",
+                "network_name": "CBMO Internal",
+                "service_uid": null,
+                "service_name": null,
+                "sensor_name": "CNR5LPL02K",
+                "sensor_serial": "CNR5LPL02K",
+                "sensor_uid": "eeb9985f-28bd-40ae-805b-38cad42dd999",
+                "ipv6": false,
+                "qbss": {
+                    "channel_utilisation": 0.059,
+                    "station_count": 1,
+                    "available_admission_capacity": 29687
+                },
+                "wifi_ssid": "CBMO Internal",
+                "wifi_bssid": "68:28:cf:fd:9c:43",
+                "wifi_channel": 64,
+                "wifi_frequency": 5.32,
+                "wifi_signal_level": -76,
+                "channel_utilisation": {
+                    "active": 100,
+                    "busy": 6,
+                    "frequency": 5320,
+                    "utilisation": 0.06
+                },
+                "ip_address": "10.40.30.14",
+                "default_gateway": "10.40.28.1",
+                "dhcp_server": "10.40.16.12",
+                "primary_dns": "10.40.16.2",
+                "secondary_dns": "1.1.1.1"
+            },
+            "aps": [
+                {
+                    "bssid": "50:e4:e0:49:2d:94",
+                    "frequency": 5680,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Internal",
+                    "width": 40,
+                    "rssi": -75
+                },
+                {
+                    "bssid": "68:28:cf:fd:9c:43",
+                    "frequency": 5320,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Internal",
+                    "width": 40,
+                    "rssi": -75
+                },
+                {
+                    "bssid": "50:e4:e0:49:2d:92",
+                    "frequency": 5680,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "owe",
+                    "ssid": null,
+                    "width": 40,
+                    "rssi": -75
+                },
+                {
+                    "bssid": "50:e4:e0:49:2d:99",
+                    "frequency": 5680,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "owe",
+                    "ssid": null,
+                    "width": 40,
+                    "rssi": -75
+                },
+                {
+                    "bssid": "68:28:cf:fd:9c:40",
+                    "frequency": 5320,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "wpa-eap",
+                    "ssid": "Crystal Bridges Campus Internal",
+                    "width": 40,
+                    "rssi": -76
+                },
+                {
+                    "bssid": "50:e4:e0:49:2d:97",
+                    "frequency": 5680,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Event",
+                    "width": 40,
+                    "rssi": -76
+                },
+                {
+                    "bssid": "50:e4:e0:49:2d:90",
+                    "frequency": 5680,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-eap",
+                    "ssid": "Crystal Bridges Campus Internal",
+                    "width": 40,
+                    "rssi": -76
+                },
+                {
+                    "bssid": "50:e4:e0:49:2d:93",
+                    "frequency": 5680,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "Crystal Bridges Campus Devices",
+                    "width": 40,
+                    "rssi": -76
+                },
+                {
+                    "bssid": "68:28:cf:fd:9c:44",
+                    "frequency": 5320,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Event",
+                    "width": 40,
+                    "rssi": -76
+                },
+                {
+                    "bssid": "50:e4:e0:49:2d:95",
+                    "frequency": 5680,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": null,
+                    "width": 40,
+                    "rssi": -76
+                },
+                {
+                    "bssid": "50:e4:e0:49:2d:96",
+                    "frequency": 5680,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": null,
+                    "width": 40,
+                    "rssi": -76
+                },
+                {
+                    "bssid": "50:e4:e0:47:d8:89",
+                    "frequency": 5180,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Internal",
+                    "width": 40,
+                    "rssi": -79
+                },
+                {
+                    "bssid": "50:e4:e0:47:d8:84",
+                    "frequency": 5180,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "owe",
+                    "ssid": null,
+                    "width": 40,
+                    "rssi": -79
+                },
+                {
+                    "bssid": "50:e4:e0:47:d8:85",
+                    "frequency": 5180,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": null,
+                    "width": 40,
+                    "rssi": -79
+                },
+                {
+                    "bssid": "50:e4:e0:47:d8:82",
+                    "frequency": 5180,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-eap",
+                    "ssid": "Crystal Bridges Campus Internal",
+                    "width": 40,
+                    "rssi": -80
+                },
+                {
+                    "bssid": "50:e4:e0:47:d8:86",
+                    "frequency": 5180,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Event",
+                    "width": 40,
+                    "rssi": -80
+                },
+                {
+                    "bssid": "50:e4:e0:47:d8:81",
+                    "frequency": 5180,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "owe",
+                    "ssid": null,
+                    "width": 40,
+                    "rssi": -80
+                },
+                {
+                    "bssid": "50:e4:e0:47:d8:88",
+                    "frequency": 5180,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": null,
+                    "width": 40,
+                    "rssi": -80
+                },
+                {
+                    "bssid": "68:28:cf:00:8e:40",
+                    "frequency": 2437,
+                    "rates": "1.0 - 135.0 Mbps",
+                    "security": "wpa-eap",
+                    "ssid": "Crystal Bridges Campus Internal",
+                    "width": 20,
+                    "rssi": -76
+                },
+                {
+                    "bssid": "68:28:cf:fd:9c:50",
+                    "frequency": 2437,
+                    "rates": "1.0 - 135.0 Mbps",
+                    "security": "wpa-eap",
+                    "ssid": "Crystal Bridges Campus Internal",
+                    "width": 20,
+                    "rssi": -77
+                },
+                {
+                    "bssid": "68:28:cf:fd:9c:58",
+                    "frequency": 2437,
+                    "rates": "1.0 - 135.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": null,
+                    "width": 20,
+                    "rssi": -77
+                },
+                {
+                    "bssid": "68:28:cf:00:8e:33",
+                    "frequency": 5560,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Internal",
+                    "width": 40,
+                    "rssi": -84
+                },
+                {
+                    "bssid": "68:28:cf:00:8e:37",
+                    "frequency": 5560,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "Crystal Bridges Campus Devices",
+                    "width": 40,
+                    "rssi": -84
+                },
+                {
+                    "bssid": "68:28:cf:00:8e:32",
+                    "frequency": 5560,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "owe",
+                    "ssid": null,
+                    "width": 40,
+                    "rssi": -84
+                },
+                {
+                    "bssid": "68:28:cf:00:8e:36",
+                    "frequency": 5560,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "owe",
+                    "ssid": null,
+                    "width": 40,
+                    "rssi": -84
+                },
+                {
+                    "bssid": "68:28:cf:00:8e:39",
+                    "frequency": 5560,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": null,
+                    "width": 40,
+                    "rssi": -84
+                },
+                {
+                    "bssid": "50:e4:e0:49:f2:49",
+                    "frequency": 5580,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "owe",
+                    "ssid": null,
+                    "width": 40,
+                    "rssi": -84
+                },
+                {
+                    "bssid": "68:28:cf:fd:9c:53",
+                    "frequency": 2437,
+                    "rates": "1.0 - 135.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Internal",
+                    "width": 20,
+                    "rssi": -78
+                },
+                {
+                    "bssid": "68:28:cf:fd:9c:54",
+                    "frequency": 2437,
+                    "rates": "1.0 - 135.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Event",
+                    "width": 20,
+                    "rssi": -78
+                },
+                {
+                    "bssid": "68:28:cf:00:8e:30",
+                    "frequency": 5560,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "wpa-eap",
+                    "ssid": "Crystal Bridges Campus Internal",
+                    "width": 40,
+                    "rssi": -85
+                },
+                {
+                    "bssid": "68:28:cf:00:8e:38",
+                    "frequency": 5560,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Event",
+                    "width": 40,
+                    "rssi": -85
+                },
+                {
+                    "bssid": "68:28:cf:fd:43:07",
+                    "frequency": 5785,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Internal",
+                    "width": 40,
+                    "rssi": -85
+                },
+                {
+                    "bssid": "50:e4:e0:49:f2:47",
+                    "frequency": 5580,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": null,
+                    "width": 40,
+                    "rssi": -85
+                },
+                {
+                    "bssid": "68:28:cf:fd:9c:52",
+                    "frequency": 2437,
+                    "rates": "1.0 - 135.0 Mbps",
+                    "security": "owe",
+                    "ssid": null,
+                    "width": 20,
+                    "rssi": -79
+                },
+                {
+                    "bssid": "68:28:cf:fd:9c:56",
+                    "frequency": 2437,
+                    "rates": "1.0 - 135.0 Mbps",
+                    "security": "owe",
+                    "ssid": null,
+                    "width": 20,
+                    "rssi": -79
+                },
+                {
+                    "bssid": "68:28:cf:fd:43:09",
+                    "frequency": 5785,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Event",
+                    "width": 40,
+                    "rssi": -86
+                },
+                {
+                    "bssid": "50:e4:e0:49:f2:44",
+                    "frequency": 5580,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Internal",
+                    "width": 40,
+                    "rssi": -86
+                },
+                {
+                    "bssid": "50:e4:e0:49:f2:45",
+                    "frequency": 5580,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Event",
+                    "width": 40,
+                    "rssi": -86
+                },
+                {
+                    "bssid": "50:e4:e0:49:f2:43",
+                    "frequency": 5580,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "Crystal Bridges Campus Devices",
+                    "width": 40,
+                    "rssi": -86
+                },
+                {
+                    "bssid": "50:e4:e0:49:f2:41",
+                    "frequency": 5580,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "owe",
+                    "ssid": null,
+                    "width": 40,
+                    "rssi": -86
+                },
+                {
+                    "bssid": "50:e4:e0:49:f2:42",
+                    "frequency": 5580,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-eap",
+                    "ssid": "Crystal Bridges Campus Internal",
+                    "width": 40,
+                    "rssi": -86
+                },
+                {
+                    "bssid": "68:28:cf:fd:9c:57",
+                    "frequency": 2437,
+                    "rates": "1.0 - 135.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": null,
+                    "width": 20,
+                    "rssi": -80
+                },
+                {
+                    "bssid": "68:28:cf:fd:43:00",
+                    "frequency": 5785,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "wpa-eap",
+                    "ssid": "Crystal Bridges Campus Internal",
+                    "width": 40,
+                    "rssi": -87
+                },
+                {
+                    "bssid": "68:28:cf:fd:43:06",
+                    "frequency": 5785,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "Crystal Bridges Campus Devices",
+                    "width": 40,
+                    "rssi": -87
+                },
+                {
+                    "bssid": "50:e4:e0:49:f2:46",
+                    "frequency": 5580,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": null,
+                    "width": 40,
+                    "rssi": -87
+                },
+                {
+                    "bssid": "50:e4:e0:49:2d:a4",
+                    "frequency": 2462,
+                    "rates": "1.0 - 405.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Internal",
+                    "width": 20,
+                    "rssi": -82
+                },
+                {
+                    "bssid": "50:e4:e0:49:2d:a7",
+                    "frequency": 2462,
+                    "rates": "1.0 - 405.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Event",
+                    "width": 20,
+                    "rssi": -82
+                },
+                {
+                    "bssid": "50:e4:e0:49:2d:a2",
+                    "frequency": 2462,
+                    "rates": "1.0 - 405.0 Mbps",
+                    "security": "owe",
+                    "ssid": null,
+                    "width": 20,
+                    "rssi": -82
+                },
+                {
+                    "bssid": "50:e4:e0:49:2d:a6",
+                    "frequency": 2462,
+                    "rates": "1.0 - 405.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": null,
+                    "width": 20,
+                    "rssi": -82
+                },
+                {
+                    "bssid": "50:e4:e0:49:2d:a9",
+                    "frequency": 2462,
+                    "rates": "1.0 - 405.0 Mbps",
+                    "security": "owe",
+                    "ssid": null,
+                    "width": 20,
+                    "rssi": -82
+                },
+                {
+                    "bssid": "50:e4:e0:49:2d:a3",
+                    "frequency": 2462,
+                    "rates": "1.0 - 405.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "Crystal Bridges Campus Devices",
+                    "width": 20,
+                    "rssi": -83
+                },
+                {
+                    "bssid": "50:e4:e0:49:2d:a0",
+                    "frequency": 2462,
+                    "rates": "1.0 - 405.0 Mbps",
+                    "security": "wpa-eap",
+                    "ssid": "Crystal Bridges Campus Internal",
+                    "width": 20,
+                    "rssi": -83
+                },
+                {
+                    "bssid": "fa:25:51:68:ba:ca",
+                    "frequency": 2412,
+                    "rates": "6.0 - 54.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "DIRECT-1DpatEB6B4797GOe8",
+                    "width": 20,
+                    "rssi": -87
+                },
+                {
+                    "bssid": "50:e4:e0:49:2d:98",
+                    "frequency": 5680,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "open",
+                    "ssid": "CBMO Guest",
+                    "width": 40,
+                    "rssi": -75
+                },
+                {
+                    "bssid": "50:e4:e0:49:2d:91",
+                    "frequency": 5680,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "open",
+                    "ssid": "Crystal Bridges Campus Wi-Fi",
+                    "width": 40,
+                    "rssi": -75
+                },
+                {
+                    "bssid": "68:28:cf:fd:9c:45",
+                    "frequency": 5320,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "open",
+                    "ssid": "CBMO Guest",
+                    "width": 40,
+                    "rssi": -76
+                },
+                {
+                    "bssid": "68:28:cf:fd:9c:41",
+                    "frequency": 5320,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "open",
+                    "ssid": "Crystal Bridges Campus Wi-Fi",
+                    "width": 40,
+                    "rssi": -76
+                },
+                {
+                    "bssid": "50:e4:e0:47:d8:80",
+                    "frequency": 5180,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "open",
+                    "ssid": "Crystal Bridges Campus Wi-Fi",
+                    "width": 40,
+                    "rssi": -79
+                },
+                {
+                    "bssid": "50:e4:e0:47:d8:83",
+                    "frequency": 5180,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "open",
+                    "ssid": "CBMO Guest",
+                    "width": 40,
+                    "rssi": -80
+                },
+                {
+                    "bssid": "68:28:cf:00:8e:41",
+                    "frequency": 2437,
+                    "rates": "1.0 - 135.0 Mbps",
+                    "security": "open",
+                    "ssid": "Crystal Bridges Campus Wi-Fi",
+                    "width": 20,
+                    "rssi": -76
+                },
+                {
+                    "bssid": "c6:5b:be:de:d6:65",
+                    "frequency": 2412,
+                    "rates": "1.0 - 54.0 Mbps",
+                    "security": "open",
+                    "ssid": "ESP-DED665",
+                    "width": 20,
+                    "rssi": -74
+                },
+                {
+                    "bssid": "68:28:cf:fd:9c:55",
+                    "frequency": 2437,
+                    "rates": "1.0 - 135.0 Mbps",
+                    "security": "open",
+                    "ssid": "CBMO Guest",
+                    "width": 20,
+                    "rssi": -77
+                },
+                {
+                    "bssid": "68:28:cf:00:8e:31",
+                    "frequency": 5560,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "open",
+                    "ssid": "Crystal Bridges Campus Wi-Fi",
+                    "width": 40,
+                    "rssi": -84
+                },
+                {
+                    "bssid": "68:28:cf:00:8e:35",
+                    "frequency": 5560,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "open",
+                    "ssid": "CBMO Guest",
+                    "width": 40,
+                    "rssi": -85
+                },
+                {
+                    "bssid": "68:28:cf:fd:9c:51",
+                    "frequency": 2437,
+                    "rates": "1.0 - 135.0 Mbps",
+                    "security": "open",
+                    "ssid": "Crystal Bridges Campus Wi-Fi",
+                    "width": 20,
+                    "rssi": -79
+                },
+                {
+                    "bssid": "68:28:cf:00:8e:45",
+                    "frequency": 2437,
+                    "rates": "1.0 - 135.0 Mbps",
+                    "security": "open",
+                    "ssid": "CBMO Guest",
+                    "width": 20,
+                    "rssi": -79
+                },
+                {
+                    "bssid": "68:28:cf:fd:43:04",
+                    "frequency": 5785,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "open",
+                    "ssid": "CBMO Guest",
+                    "width": 40,
+                    "rssi": -87
+                },
+                {
+                    "bssid": "68:28:cf:fd:43:01",
+                    "frequency": 5785,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "open",
+                    "ssid": "Crystal Bridges Campus Wi-Fi",
+                    "width": 40,
+                    "rssi": -87
+                },
+                {
+                    "bssid": "50:e4:e0:49:f2:48",
+                    "frequency": 5580,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "open",
+                    "ssid": "CBMO Guest",
+                    "width": 40,
+                    "rssi": -87
+                },
+                {
+                    "bssid": "50:e4:e0:49:f2:40",
+                    "frequency": 5580,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "open",
+                    "ssid": "Crystal Bridges Campus Wi-Fi",
+                    "width": 40,
+                    "rssi": -87
+                },
+                {
+                    "bssid": "50:e4:e0:49:2d:a8",
+                    "frequency": 2462,
+                    "rates": "1.0 - 405.0 Mbps",
+                    "security": "open",
+                    "ssid": "CBMO Guest",
+                    "width": 20,
+                    "rssi": -82
+                },
+                {
+                    "bssid": "50:e4:e0:49:2d:a1",
+                    "frequency": 2462,
+                    "rates": "1.0 - 405.0 Mbps",
+                    "security": "open",
+                    "ssid": "Crystal Bridges Campus Wi-Fi",
+                    "width": 20,
+                    "rssi": -84
+                },
+                {
+                    "bssid": "50:e4:e0:47:d8:90",
+                    "frequency": 2462,
+                    "rates": "1.0 - 405.0 Mbps",
+                    "security": "open",
+                    "ssid": "Crystal Bridges Campus Wi-Fi",
+                    "width": 20,
+                    "rssi": -87
+                }
+            ],
+            "timestamp": "2025-11-30T10:20:33",
+            "connect_time_milliseconds": 208.15974,
+            "server": "10.40.16.12",
+            "dora_time_milliseconds": 115.76674,
+            "lease_time_milliseconds": 3600000,
+            "target": "1.1.1.1",
+            "resolve_time_milliseconds": 21
+        },
+        "CNR5LPL033": {},
+        "CNR5LPL01B": {},
+        "CNR5LPL04R": {
+            "code": "DNS_RESOLVE",
+            "context": {
+                "interface_type": "wifi",
+                "interface_name": "wl0",
+                "customer_uid": "bf87a571-a663-45aa-9017-88700196a071",
+                "category": "dns",
+                "operator": "eth0",
+                "mac_address": "28:de:65:eb:01:c5",
+                "hierarchy_node_path": "88700196a071.59f72693bbd1",
+                "hierarchy_node_name": "Crystal Bridges Campus",
+                "network_uid": "ssid-ec855ef5c0e3",
+                "network_name": "CBMO Event",
+                "service_uid": null,
+                "service_name": null,
+                "sensor_name": "CNR5LPL04R",
+                "sensor_serial": "CNR5LPL04R",
+                "sensor_uid": "1e79a96f-b0d5-4756-8570-c595f27f33a1",
+                "ipv6": false,
+                "wifi_ssid": "CBMO Event",
+                "qbss": {
+                    "channel_utilisation": 0.071,
+                    "station_count": 2,
+                    "available_admission_capacity": 29062
+                },
+                "wifi_bssid": "50:e4:e0:49:2d:97",
+                "wifi_channel": 136,
+                "wifi_frequency": 5.68,
+                "wifi_signal_level": -72,
+                "channel_utilisation": {
+                    "active": 100,
+                    "busy": 6,
+                    "frequency": 5680,
+                    "utilisation": 0.07
+                },
+                "ip_address": "10.40.8.14",
+                "default_gateway": "10.40.8.1",
+                "dhcp_server": "10.40.16.2",
+                "primary_dns": "10.40.16.2",
+                "secondary_dns": "1.1.1.1"
+            },
+            "aps": [
+                {
+                    "bssid": "50:e4:e0:49:2d:94",
+                    "frequency": 5680,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Internal",
+                    "width": 40,
+                    "rssi": -69
+                },
+                {
+                    "bssid": "50:e4:e0:49:2d:97",
+                    "frequency": 5680,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Event",
+                    "width": 40,
+                    "rssi": -69
+                },
+                {
+                    "bssid": "50:e4:e0:49:2d:90",
+                    "frequency": 5680,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-eap",
+                    "ssid": "Crystal Bridges Campus Internal",
+                    "width": 40,
+                    "rssi": -69
+                },
+                {
+                    "bssid": "50:e4:e0:49:2d:93",
+                    "frequency": 5680,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "Crystal Bridges Campus Devices",
+                    "width": 40,
+                    "rssi": -69
+                },
+                {
+                    "bssid": "50:e4:e0:49:2d:95",
+                    "frequency": 5680,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": null,
+                    "width": 40,
+                    "rssi": -69
+                },
+                {
+                    "bssid": "50:e4:e0:49:2d:96",
+                    "frequency": 5680,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": null,
+                    "width": 40,
+                    "rssi": -69
+                },
+                {
+                    "bssid": "68:28:cf:fd:9c:43",
+                    "frequency": 5320,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Internal",
+                    "width": 40,
+                    "rssi": -73
+                },
+                {
+                    "bssid": "68:28:cf:fd:9c:44",
+                    "frequency": 5320,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Event",
+                    "width": 40,
+                    "rssi": -73
+                },
+                {
+                    "bssid": "68:28:cf:fd:9c:40",
+                    "frequency": 5320,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "wpa-eap",
+                    "ssid": "Crystal Bridges Campus Internal",
+                    "width": 40,
+                    "rssi": -73
+                },
+                {
+                    "bssid": "68:28:cf:fd:9c:42",
+                    "frequency": 5320,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_Crystal Bridge2341184780",
+                    "width": 40,
+                    "rssi": -73
+                },
+                {
+                    "bssid": "68:28:cf:00:8e:38",
+                    "frequency": 5560,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Event",
+                    "width": 40,
+                    "rssi": -79
+                },
+                {
+                    "bssid": "68:28:cf:00:8e:33",
+                    "frequency": 5560,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Internal",
+                    "width": 40,
+                    "rssi": -79
+                },
+                {
+                    "bssid": "68:28:cf:00:8e:30",
+                    "frequency": 5560,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "wpa-eap",
+                    "ssid": "Crystal Bridges Campus Internal",
+                    "width": 40,
+                    "rssi": -79
+                },
+                {
+                    "bssid": "68:28:cf:00:8e:32",
+                    "frequency": 5560,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "owe",
+                    "ssid": null,
+                    "width": 40,
+                    "rssi": -80
+                },
+                {
+                    "bssid": "68:28:cf:00:8e:36",
+                    "frequency": 5560,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "owe",
+                    "ssid": null,
+                    "width": 40,
+                    "rssi": -80
+                },
+                {
+                    "bssid": "68:28:cf:00:8e:37",
+                    "frequency": 5560,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "Crystal Bridges Campus Devices",
+                    "width": 40,
+                    "rssi": -79
+                },
+                {
+                    "bssid": "68:28:cf:00:8e:39",
+                    "frequency": 5560,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": null,
+                    "width": 40,
+                    "rssi": -80
+                },
+                {
+                    "bssid": "50:e4:e0:47:d8:82",
+                    "frequency": 5180,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-eap",
+                    "ssid": "Crystal Bridges Campus Internal",
+                    "width": 40,
+                    "rssi": -82
+                },
+                {
+                    "bssid": "50:e4:e0:47:d8:84",
+                    "frequency": 5180,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "owe",
+                    "ssid": null,
+                    "width": 40,
+                    "rssi": -82
+                },
+                {
+                    "bssid": "50:e4:e0:47:d8:86",
+                    "frequency": 5180,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Event",
+                    "width": 40,
+                    "rssi": -83
+                },
+                {
+                    "bssid": "50:e4:e0:47:d8:89",
+                    "frequency": 5180,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Internal",
+                    "width": 40,
+                    "rssi": -82
+                },
+                {
+                    "bssid": "50:e4:e0:47:d8:85",
+                    "frequency": 5180,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": null,
+                    "width": 40,
+                    "rssi": -82
+                },
+                {
+                    "bssid": "50:e4:e0:47:d8:88",
+                    "frequency": 5180,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": null,
+                    "width": 40,
+                    "rssi": -83
+                },
+                {
+                    "bssid": "50:e4:e0:49:f2:45",
+                    "frequency": 5580,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Event",
+                    "width": 40,
+                    "rssi": -85
+                },
+                {
+                    "bssid": "68:28:cf:fd:9c:54",
+                    "frequency": 2437,
+                    "rates": "1.0 - 135.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Event",
+                    "width": 20,
+                    "rssi": -72
+                },
+                {
+                    "bssid": "68:28:cf:fd:9c:57",
+                    "frequency": 2437,
+                    "rates": "1.0 - 135.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": null,
+                    "width": 20,
+                    "rssi": -77
+                },
+                {
+                    "bssid": "50:e4:e0:49:2d:a4",
+                    "frequency": 2462,
+                    "rates": "1.0 - 405.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Internal",
+                    "width": 20,
+                    "rssi": -78
+                },
+                {
+                    "bssid": "50:e4:e0:49:2d:a6",
+                    "frequency": 2462,
+                    "rates": "1.0 - 405.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": null,
+                    "width": 20,
+                    "rssi": -76
+                },
+                {
+                    "bssid": "68:28:cf:fd:43:06",
+                    "frequency": 5785,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "Crystal Bridges Campus Devices",
+                    "width": 40,
+                    "rssi": -85
+                },
+                {
+                    "bssid": "68:28:cf:00:8e:46",
+                    "frequency": 2437,
+                    "rates": "1.0 - 135.0 Mbps",
+                    "security": "owe",
+                    "ssid": null,
+                    "width": 20,
+                    "rssi": -75
+                },
+                {
+                    "bssid": "50:e4:e0:49:2d:a0",
+                    "frequency": 2462,
+                    "rates": "1.0 - 405.0 Mbps",
+                    "security": "wpa-eap",
+                    "ssid": "Crystal Bridges Campus Internal",
+                    "width": 20,
+                    "rssi": -76
+                },
+                {
+                    "bssid": "50:e4:e0:49:2d:a3",
+                    "frequency": 2462,
+                    "rates": "1.0 - 405.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "Crystal Bridges Campus Devices",
+                    "width": 20,
+                    "rssi": -76
+                },
+                {
+                    "bssid": "50:e4:e0:49:f2:42",
+                    "frequency": 5580,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-eap",
+                    "ssid": "Crystal Bridges Campus Internal",
+                    "width": 40,
+                    "rssi": -86
+                },
+                {
+                    "bssid": "50:e4:e0:49:f2:44",
+                    "frequency": 5580,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Internal",
+                    "width": 40,
+                    "rssi": -86
+                },
+                {
+                    "bssid": "50:e4:e0:49:f2:43",
+                    "frequency": 5580,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "Crystal Bridges Campus Devices",
+                    "width": 40,
+                    "rssi": -88
+                },
+                {
+                    "bssid": "68:28:cf:fd:43:09",
+                    "frequency": 5785,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Event",
+                    "width": 40,
+                    "rssi": -87
+                },
+                {
+                    "bssid": "68:28:cf:fd:9c:53",
+                    "frequency": 2437,
+                    "rates": "1.0 - 135.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Internal",
+                    "width": 20,
+                    "rssi": -77
+                },
+                {
+                    "bssid": "68:28:cf:00:8e:48",
+                    "frequency": 2437,
+                    "rates": "1.0 - 135.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Event",
+                    "width": 20,
+                    "rssi": -76
+                },
+                {
+                    "bssid": "50:e4:e0:49:2d:a5",
+                    "frequency": 2462,
+                    "rates": "1.0 - 405.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": null,
+                    "width": 20,
+                    "rssi": -78
+                },
+                {
+                    "bssid": "50:e4:e0:49:2d:a7",
+                    "frequency": 2462,
+                    "rates": "1.0 - 405.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Event",
+                    "width": 20,
+                    "rssi": -74
+                },
+                {
+                    "bssid": "68:28:cf:fd:9c:58",
+                    "frequency": 2437,
+                    "rates": "1.0 - 135.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": null,
+                    "width": 20,
+                    "rssi": -78
+                },
+                {
+                    "bssid": "68:28:cf:fd:43:07",
+                    "frequency": 5785,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Internal",
+                    "width": 40,
+                    "rssi": -86
+                },
+                {
+                    "bssid": "68:28:cf:fd:43:08",
+                    "frequency": 5785,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": null,
+                    "width": 40,
+                    "rssi": -86
+                },
+                {
+                    "bssid": "68:28:cf:fd:43:00",
+                    "frequency": 5785,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "wpa-eap",
+                    "ssid": "Crystal Bridges Campus Internal",
+                    "width": 40,
+                    "rssi": -88
+                },
+                {
+                    "bssid": "68:28:cf:fd:43:03",
+                    "frequency": 5785,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": null,
+                    "width": 40,
+                    "rssi": -86
+                },
+                {
+                    "bssid": "50:e4:e0:49:2d:98",
+                    "frequency": 5680,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "open",
+                    "ssid": "CBMO Guest",
+                    "width": 40,
+                    "rssi": -69
+                },
+                {
+                    "bssid": "50:e4:e0:49:2d:91",
+                    "frequency": 5680,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "open",
+                    "ssid": "Crystal Bridges Campus Wi-Fi",
+                    "width": 40,
+                    "rssi": -69
+                },
+                {
+                    "bssid": "68:28:cf:fd:9c:45",
+                    "frequency": 5320,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "open",
+                    "ssid": "CBMO Guest",
+                    "width": 40,
+                    "rssi": -73
+                },
+                {
+                    "bssid": "68:28:cf:fd:9c:41",
+                    "frequency": 5320,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "open",
+                    "ssid": "Crystal Bridges Campus Wi-Fi",
+                    "width": 40,
+                    "rssi": -73
+                },
+                {
+                    "bssid": "68:28:cf:00:8e:35",
+                    "frequency": 5560,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "open",
+                    "ssid": "CBMO Guest",
+                    "width": 40,
+                    "rssi": -79
+                },
+                {
+                    "bssid": "68:28:cf:00:8e:31",
+                    "frequency": 5560,
+                    "rates": "6.0 - 780.0 Mbps",
+                    "security": "open",
+                    "ssid": "Crystal Bridges Campus Wi-Fi",
+                    "width": 40,
+                    "rssi": -79
+                },
+                {
+                    "bssid": "50:e4:e0:47:d8:80",
+                    "frequency": 5180,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "open",
+                    "ssid": "Crystal Bridges Campus Wi-Fi",
+                    "width": 40,
+                    "rssi": -82
+                },
+                {
+                    "bssid": "50:e4:e0:47:d8:83",
+                    "frequency": 5180,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "open",
+                    "ssid": "CBMO Guest",
+                    "width": 40,
+                    "rssi": -82
+                },
+                {
+                    "bssid": "50:e4:e0:49:2d:a1",
+                    "frequency": 2462,
+                    "rates": "1.0 - 405.0 Mbps",
+                    "security": "open",
+                    "ssid": "Crystal Bridges Campus Wi-Fi",
+                    "width": 20,
+                    "rssi": -77
+                },
+                {
+                    "bssid": "50:e4:e0:47:d8:93",
+                    "frequency": 2462,
+                    "rates": "1.0 - 405.0 Mbps",
+                    "security": "open",
+                    "ssid": "CBMO Guest",
+                    "width": 20,
+                    "rssi": -79
+                },
+                {
+                    "bssid": "c6:5b:be:de:d6:65",
+                    "frequency": 2412,
+                    "rates": "1.0 - 54.0 Mbps",
+                    "security": "open",
+                    "ssid": "ESP-DED665",
+                    "width": 20,
+                    "rssi": -73
+                },
+                {
+                    "bssid": "68:28:cf:fd:9c:55",
+                    "frequency": 2437,
+                    "rates": "1.0 - 135.0 Mbps",
+                    "security": "open",
+                    "ssid": "CBMO Guest",
+                    "width": 20,
+                    "rssi": -77
+                },
+                {
+                    "bssid": "50:e4:e0:49:2d:a8",
+                    "frequency": null,
+                    "rates": "1.0 - 405.0 Mbps",
+                    "security": "open",
+                    "ssid": "CBMO Guest",
+                    "width": 20,
+                    "rssi": null
+                }
+            ],
+            "timestamp": "2025-11-30T10:18:36",
+            "frequency": 5580,
+            "packets_total": 755,
+            "packets_retried": 0,
+            "packets_deauthentication": 0,
+            "packets_disassociation": 0,
+            "retry_rate": 0,
+            "connect_time_milliseconds": 211.47522,
+            "server": "10.40.16.2",
+            "dora_time_milliseconds": 1636.2184,
+            "lease_time_milliseconds": 3600000,
+            "target": "1.1.1.1",
+            "resolve_time_milliseconds": 29
+        },
+        "CNR5LPL04B": {
+            "code": "PING",
+            "context": {
+                "interface_type": "wifi",
+                "interface_name": "wl0",
+                "customer_uid": "bf87a571-a663-45aa-9017-88700196a071",
+                "category": "internal_or_external",
+                "operator": "eth0",
+                "ipv6": false,
+                "mac_address": "28:de:65:eb:0f:45",
+                "wifi_ssid": "CBMO Internal",
+                "hierarchy_node_path": "88700196a071.59f72693bbd1",
+                "hierarchy_node_name": "Crystal Bridges Campus",
+                "network_uid": "ssid-2d22acc79660",
+                "network_name": "CBMO Internal",
+                "service_uid": "bcb4ba06-2b09-44d6-b885-7ed0e033f0b3",
+                "service_name": "Adobe Creative Cloud",
+                "sensor_name": "CNR5LPL04B",
+                "sensor_serial": "CNR5LPL04B",
+                "sensor_uid": "fa982c09-e81d-4ea8-bb23-1d1f395c8cb2",
+                "ip_address": "10.40.28.21",
+                "default_gateway": "10.40.28.1",
+                "dhcp_server": "10.40.16.2",
+                "primary_dns": "10.40.16.2",
+                "secondary_dns": "1.1.1.1",
+                "qbss": {
+                    "channel_utilisation": 0.059,
+                    "station_count": 2,
+                    "available_admission_capacity": 29062
+                },
+                "wifi_bssid": "50:e4:e0:49:2d:94",
+                "wifi_channel": 136,
+                "wifi_frequency": 5.68,
+                "wifi_signal_level": -72
+            },
+            "frequency": 5680,
+            "packets_total": 6709,
+            "packets_retried": 47,
+            "packets_deauthentication": 0,
+            "packets_disassociation": 0,
+            "retry_rate": 0.007005515,
+            "overall_mcs": {
+                "datarate_type": "He",
+                "index": 4,
+                "bandwidth": 40,
+                "guard_interval": "800ns",
+                "spatial_streams": 2,
+                "datarate_bps": 1732247550,
+                "mean_datarate_bps": 193930944
+            },
+            "receive_mcs": {
+                "datarate_type": "He",
+                "index": 4,
+                "bandwidth": 40,
+                "guard_interval": "800ns",
+                "spatial_streams": 2,
+                "datarate_bps": 1732247550,
+                "mean_datarate_bps": 193930944
+            },
+            "timestamp": "2025-11-30T10:11:52",
+            "speed_download_bps": 104962560,
+            "target": "creative.adobe.com:443",
+            "protocol": "tcp",
+            "packets_sent": 20,
+            "packets_received": 20,
+            "packets_dropped": 0,
+            "latency_milliseconds": 22.664118,
+            "latency_min_milliseconds": 21.573544,
+            "latency_max_milliseconds": 27.061224,
+            "jitter_milliseconds": 1.2295121
+        },
+        "CNR5LPL0GT": {},
+        "CNR5LPL003": {},
+        "CNR5LPL01Y": {},
+        "CNR5LPL0GH": {
+            "lastUpdateTimestamp": "2025-11-30T10:23:36.317Z",
+            "lastUpdateHuman": "11/30/25, 4:23 AM",
+            "code": "DNS_RESOLVE",
+            "context": {
+                "interface_type": "ethernet",
+                "interface_name": "eth0",
+                "customer_uid": "bf87a571-a663-45aa-9017-88700196a071",
+                "category": "dns",
+                "operator": "eth0",
+                "ipv6": false,
+                "mac_address": "f0:1a:a0:3c:5b:ae",
+                "wifi_ssid": "CBMO Event",
+                "hierarchy_node_path": "88700196a071.59f72693bbd1",
+                "hierarchy_node_name": "Crystal Bridges Campus",
+                "network_uid": "ethernet-1f4525e69422",
+                "network_name": "VLAN",
+                "service_uid": null,
+                "service_name": null,
+                "sensor_name": "AWSOM-4th_CNR5LPL0GH",
+                "sensor_serial": "CNR5LPL0GH",
+                "sensor_uid": "b151d7c9-8bc8-4850-aaee-8c8e52142891",
+                "ip_address": "10.60.22.161",
+                "default_gateway": "10.60.22.1",
+                "dhcp_server": "10.40.16.2",
+                "primary_dns": "10.40.16.2",
+                "secondary_dns": "1.1.1.1",
+                "qbss": {
+                    "channel_utilisation": 0.082,
+                    "station_count": 2,
+                    "available_admission_capacity": 0
+                },
+                "wifi_bssid": "98:8f:00:ee:94:64",
+                "wifi_channel": 108,
+                "wifi_frequency": 5.54,
+                "wifi_signal_level": -64,
+                "ethernet_duplex_mode": "full",
+                "ethernet_link_speed_bps": 1000000000
+            },
+            "frequency": 5540,
+            "packets_total": 11718,
+            "packets_retried": 100,
+            "packets_deauthentication": 0,
+            "packets_disassociation": 0,
+            "retry_rate": 0.008533879,
+            "overall_mcs": {
+                "datarate_type": "He",
+                "index": 6,
+                "bandwidth": 40,
+                "guard_interval": "800ns",
+                "spatial_streams": 2,
+                "datarate_bps": 2597952000,
+                "mean_datarate_bps": 310708800
+            },
+            "receive_mcs": {
+                "datarate_type": "He",
+                "index": 6,
+                "bandwidth": 40,
+                "guard_interval": "800ns",
+                "spatial_streams": 2,
+                "datarate_bps": 2597952000,
+                "mean_datarate_bps": 310708800
+            },
+            "timestamp": "2025-11-30T10:23:29",
+            "target": "1.1.1.1",
+            "protocol": "tcp",
+            "packets_sent": 20,
+            "packets_received": 20,
+            "packets_dropped": 0,
+            "latency_milliseconds": 31.605042,
+            "latency_min_milliseconds": 30.855656,
+            "latency_max_milliseconds": 34.99937,
+            "jitter_milliseconds": 0.7015153,
+            "resolve_time_milliseconds": 15,
+            "aps": [
+                {
+                    "bssid": "98:8f:00:ee:94:61",
+                    "frequency": 5540,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_Crystal Bridge2341184780",
+                    "width": 40,
+                    "rssi": -63
+                },
+                {
+                    "bssid": "98:8f:00:ee:94:63",
+                    "frequency": 5540,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Internal",
+                    "width": 40,
+                    "rssi": -63
+                },
+                {
+                    "bssid": "98:8f:00:ee:94:64",
+                    "frequency": 5540,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Event",
+                    "width": 40,
+                    "rssi": -63
+                },
+                {
+                    "bssid": "98:8f:00:ee:94:66",
+                    "frequency": 5540,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_CBMO Guest701104788",
+                    "width": 40,
+                    "rssi": -63
+                },
+                {
+                    "bssid": "98:8f:00:ee:94:68",
+                    "frequency": 5540,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "cbmodevice",
+                    "width": 40,
+                    "rssi": -63
+                },
+                {
+                    "bssid": "98:8f:00:ee:94:69",
+                    "frequency": 5540,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "exhmedia",
+                    "width": 40,
+                    "rssi": -63
+                },
+                {
+                    "bssid": "98:8f:00:ee:94:62",
+                    "frequency": 5540,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-eap",
+                    "ssid": "Crystal Bridges Campus Internal",
+                    "width": 40,
+                    "rssi": -63
+                },
+                {
+                    "bssid": "98:8f:00:ee:4f:f1",
+                    "frequency": 5805,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_Crystal Bridge2341184780",
+                    "width": 40,
+                    "rssi": -71
+                },
+                {
+                    "bssid": "98:8f:00:ee:4f:f2",
+                    "frequency": 5805,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-eap",
+                    "ssid": "Crystal Bridges Campus Internal",
+                    "width": 40,
+                    "rssi": -71
+                },
+                {
+                    "bssid": "98:8f:00:ee:4f:f4",
+                    "frequency": 5805,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_CBMO Guest701104788",
+                    "width": 40,
+                    "rssi": -71
+                },
+                {
+                    "bssid": "98:8f:00:ee:4f:f5",
+                    "frequency": 5805,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "cbmodevice",
+                    "width": 40,
+                    "rssi": -71
+                },
+                {
+                    "bssid": "98:8f:00:ee:4f:f7",
+                    "frequency": 5805,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "exhmedia",
+                    "width": 40,
+                    "rssi": -71
+                },
+                {
+                    "bssid": "98:8f:00:ee:4f:f8",
+                    "frequency": 5805,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Event",
+                    "width": 40,
+                    "rssi": -71
+                },
+                {
+                    "bssid": "98:8f:00:ee:4f:f9",
+                    "frequency": 5805,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Internal",
+                    "width": 40,
+                    "rssi": -71
+                },
+                {
+                    "bssid": "98:8f:00:ee:5e:31",
+                    "frequency": 5680,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_Crystal Bridge2341184780",
+                    "width": 40,
+                    "rssi": -74
+                },
+                {
+                    "bssid": "98:8f:00:ee:5e:39",
+                    "frequency": 5680,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "cbmodevice",
+                    "width": 40,
+                    "rssi": -74
+                },
+                {
+                    "bssid": "98:8f:00:ee:5e:33",
+                    "frequency": 5680,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "exhmedia",
+                    "width": 40,
+                    "rssi": -74
+                },
+                {
+                    "bssid": "98:8f:00:ee:5e:34",
+                    "frequency": 5680,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Internal",
+                    "width": 40,
+                    "rssi": -74
+                },
+                {
+                    "bssid": "98:8f:00:ee:5e:35",
+                    "frequency": 5680,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Event",
+                    "width": 40,
+                    "rssi": -74
+                },
+                {
+                    "bssid": "98:8f:00:ee:5e:38",
+                    "frequency": 5680,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_CBMO Guest701104788",
+                    "width": 40,
+                    "rssi": -74
+                },
+                {
+                    "bssid": "98:8f:00:ee:5e:32",
+                    "frequency": 5680,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-eap",
+                    "ssid": "Crystal Bridges Campus Internal",
+                    "width": 40,
+                    "rssi": -74
+                },
+                {
+                    "bssid": "98:8f:00:ee:85:92",
+                    "frequency": 5200,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-eap",
+                    "ssid": "Crystal Bridges Campus Internal",
+                    "width": 40,
+                    "rssi": -78
+                },
+                {
+                    "bssid": "98:8f:00:ee:85:94",
+                    "frequency": 5200,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_CBMO Guest701104788",
+                    "width": 40,
+                    "rssi": -78
+                },
+                {
+                    "bssid": "98:8f:00:ee:85:95",
+                    "frequency": 5200,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Event",
+                    "width": 40,
+                    "rssi": -78
+                },
+                {
+                    "bssid": "98:8f:00:ee:85:97",
+                    "frequency": 5200,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Internal",
+                    "width": 40,
+                    "rssi": -78
+                },
+                {
+                    "bssid": "98:8f:00:ee:85:99",
+                    "frequency": 5200,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "exhmedia",
+                    "width": 40,
+                    "rssi": -78
+                },
+                {
+                    "bssid": "98:8f:00:ee:85:96",
+                    "frequency": 5200,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "cbmodevice",
+                    "width": 40,
+                    "rssi": -78
+                },
+                {
+                    "bssid": "98:8f:00:ee:9c:71",
+                    "frequency": 5765,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_Crystal Bridge2341184780",
+                    "width": 40,
+                    "rssi": -78
+                },
+                {
+                    "bssid": "98:8f:00:ee:9c:72",
+                    "frequency": 5765,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-eap",
+                    "ssid": "Crystal Bridges Campus Internal",
+                    "width": 40,
+                    "rssi": -80
+                },
+                {
+                    "bssid": "98:8f:00:ee:9c:74",
+                    "frequency": 5765,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_CBMO Guest701104788",
+                    "width": 40,
+                    "rssi": -79
+                },
+                {
+                    "bssid": "98:8f:00:ee:9c:76",
+                    "frequency": 5765,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Internal",
+                    "width": 40,
+                    "rssi": -79
+                },
+                {
+                    "bssid": "98:8f:00:ee:9c:77",
+                    "frequency": 5765,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "exhmedia",
+                    "width": 40,
+                    "rssi": -79
+                },
+                {
+                    "bssid": "98:8f:00:ee:51:40",
+                    "frequency": 5660,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-eap",
+                    "ssid": "Crystal Bridges Campus Internal",
+                    "width": 40,
+                    "rssi": -79
+                },
+                {
+                    "bssid": "98:8f:00:ee:51:43",
+                    "frequency": 5660,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "cbmodevice",
+                    "width": 40,
+                    "rssi": -79
+                },
+                {
+                    "bssid": "98:8f:00:ee:51:44",
+                    "frequency": 5660,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "exhmedia",
+                    "width": 40,
+                    "rssi": -79
+                },
+                {
+                    "bssid": "98:8f:00:ee:51:46",
+                    "frequency": 5660,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_CBMO Guest701104788",
+                    "width": 40,
+                    "rssi": -78
+                },
+                {
+                    "bssid": "98:8f:00:ee:51:47",
+                    "frequency": 5660,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Event",
+                    "width": 40,
+                    "rssi": -79
+                },
+                {
+                    "bssid": "98:8f:00:ee:51:49",
+                    "frequency": 5660,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Internal",
+                    "width": 40,
+                    "rssi": -79
+                },
+                {
+                    "bssid": "98:8f:00:ee:51:42",
+                    "frequency": 5660,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_Crystal Bridge2341184780",
+                    "width": 40,
+                    "rssi": -79
+                },
+                {
+                    "bssid": "00:30:44:9d:76:eb",
+                    "frequency": 2462,
+                    "rates": "1.0 - 866.7 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "Crossland",
+                    "width": 20,
+                    "rssi": -58
+                },
+                {
+                    "bssid": "98:8f:00:ee:85:91",
+                    "frequency": 5200,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_Crystal Bridge2341184780",
+                    "width": 40,
+                    "rssi": -77
+                },
+                {
+                    "bssid": "98:8f:00:ee:9c:75",
+                    "frequency": 5765,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "cbmodevice",
+                    "width": 40,
+                    "rssi": -79
+                },
+                {
+                    "bssid": "98:8f:00:ee:9c:79",
+                    "frequency": 5765,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Event",
+                    "width": 40,
+                    "rssi": -79
+                },
+                {
+                    "bssid": "98:8f:00:ee:47:b0",
+                    "frequency": 5640,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-eap",
+                    "ssid": "Crystal Bridges Campus Internal",
+                    "width": 40,
+                    "rssi": -81
+                },
+                {
+                    "bssid": "98:8f:00:ee:47:b2",
+                    "frequency": 5640,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_Crystal Bridge2341184780",
+                    "width": 40,
+                    "rssi": -82
+                },
+                {
+                    "bssid": "98:8f:00:ee:7e:42",
+                    "frequency": 5580,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-eap",
+                    "ssid": "Crystal Bridges Campus Internal",
+                    "width": 40,
+                    "rssi": -82
+                },
+                {
+                    "bssid": "98:8f:00:ee:7e:44",
+                    "frequency": 5580,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "exhmedia",
+                    "width": 40,
+                    "rssi": -83
+                },
+                {
+                    "bssid": "98:8f:00:ee:7e:47",
+                    "frequency": 5580,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Event",
+                    "width": 40,
+                    "rssi": -83
+                },
+                {
+                    "bssid": "98:8f:00:ee:7e:48",
+                    "frequency": 5580,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "cbmodevice",
+                    "width": 40,
+                    "rssi": -82
+                },
+                {
+                    "bssid": "98:8f:00:ee:7e:49",
+                    "frequency": 5580,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Internal",
+                    "width": 40,
+                    "rssi": -82
+                },
+                {
+                    "bssid": "98:8f:00:ee:47:b4",
+                    "frequency": 5640,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_CBMO Guest701104788",
+                    "width": 40,
+                    "rssi": -82
+                },
+                {
+                    "bssid": "98:8f:00:ee:47:b5",
+                    "frequency": 5640,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "exhmedia",
+                    "width": 40,
+                    "rssi": -82
+                },
+                {
+                    "bssid": "98:8f:00:ee:47:b7",
+                    "frequency": 5640,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "cbmodevice",
+                    "width": 40,
+                    "rssi": -82
+                },
+                {
+                    "bssid": "98:8f:00:ee:47:b8",
+                    "frequency": 5640,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Internal",
+                    "width": 40,
+                    "rssi": -82
+                },
+                {
+                    "bssid": "98:8f:00:ee:aa:55",
+                    "frequency": 5240,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_CBMO Guest701104788",
+                    "width": 40,
+                    "rssi": -86
+                },
+                {
+                    "bssid": "98:8f:00:ee:7e:41",
+                    "frequency": 5580,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_Crystal Bridge2341184780",
+                    "width": 40,
+                    "rssi": -83
+                },
+                {
+                    "bssid": "98:8f:00:ee:7e:46",
+                    "frequency": 5580,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_CBMO Guest701104788",
+                    "width": 40,
+                    "rssi": -82
+                },
+                {
+                    "bssid": "98:8f:00:ee:47:b9",
+                    "frequency": 5640,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Event",
+                    "width": 40,
+                    "rssi": -82
+                },
+                {
+                    "bssid": "98:8f:00:ee:aa:52",
+                    "frequency": 5240,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_Crystal Bridge2341184780",
+                    "width": 40,
+                    "rssi": -85
+                },
+                {
+                    "bssid": "98:8f:00:ee:aa:58",
+                    "frequency": 5240,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Internal",
+                    "width": 40,
+                    "rssi": -84
+                },
+                {
+                    "bssid": "98:8f:00:ee:aa:50",
+                    "frequency": 5240,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-eap",
+                    "ssid": "Crystal Bridges Campus Internal",
+                    "width": 40,
+                    "rssi": -85
+                },
+                {
+                    "bssid": "98:8f:00:ee:aa:53",
+                    "frequency": 5240,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Event",
+                    "width": 40,
+                    "rssi": -84
+                },
+                {
+                    "bssid": "98:8f:00:ee:aa:57",
+                    "frequency": 5240,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "cbmodevice",
+                    "width": 40,
+                    "rssi": -84
+                },
+                {
+                    "bssid": "98:8f:00:ee:aa:59",
+                    "frequency": 5240,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "exhmedia",
+                    "width": 40,
+                    "rssi": -85
+                },
+                {
+                    "bssid": "e4:0d:36:1f:0d:fd",
+                    "frequency": 2462,
+                    "rates": "6.0 - 150.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "DIRECT-wv-AWSOM-Office-3200-FIO",
+                    "width": 20,
+                    "rssi": -74
+                },
+                {
+                    "bssid": "98:8f:00:ee:87:71",
+                    "frequency": 5560,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_Crystal Bridge2341184780",
+                    "width": 40,
+                    "rssi": -89
+                },
+                {
+                    "bssid": "98:8f:00:ee:87:75",
+                    "frequency": 5560,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Internal",
+                    "width": 40,
+                    "rssi": -88
+                },
+                {
+                    "bssid": "98:8f:00:ee:87:77",
+                    "frequency": 5560,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "exhmedia",
+                    "width": 40,
+                    "rssi": -87
+                },
+                {
+                    "bssid": "98:8f:00:ee:3f:12",
+                    "frequency": 5640,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-eap",
+                    "ssid": "Crystal Bridges Campus Internal",
+                    "width": 40,
+                    "rssi": -90
+                },
+                {
+                    "bssid": "98:8f:00:ee:b6:b3",
+                    "frequency": 5260,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Internal",
+                    "width": 40,
+                    "rssi": -89
+                },
+                {
+                    "bssid": "98:8f:00:ee:87:74",
+                    "frequency": 5560,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Event",
+                    "width": 40,
+                    "rssi": -90
+                },
+                {
+                    "bssid": "98:8f:00:ee:87:76",
+                    "frequency": 5560,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "cbmodevice",
+                    "width": 40,
+                    "rssi": -88
+                },
+                {
+                    "bssid": "98:8f:00:ee:87:79",
+                    "frequency": 5560,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_CBMO Guest701104788",
+                    "width": 40,
+                    "rssi": -89
+                },
+                {
+                    "bssid": "98:8f:00:ee:87:72",
+                    "frequency": 5560,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-eap",
+                    "ssid": "Crystal Bridges Campus Internal",
+                    "width": 40,
+                    "rssi": -88
+                },
+                {
+                    "bssid": "98:8f:00:ee:b6:b9",
+                    "frequency": 5260,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Event",
+                    "width": 40,
+                    "rssi": -89
+                },
+                {
+                    "bssid": "98:8f:00:ee:3f:13",
+                    "frequency": 5640,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "cbmodevice",
+                    "width": 40,
+                    "rssi": -90
+                },
+                {
+                    "bssid": "98:8f:00:ee:b6:b5",
+                    "frequency": 5260,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_CBMO Guest701104788",
+                    "width": 40,
+                    "rssi": -90
+                },
+                {
+                    "bssid": "98:8f:00:ee:3f:15",
+                    "frequency": 5640,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_CBMO Guest701104788",
+                    "width": 40,
+                    "rssi": -92
+                },
+                {
+                    "bssid": "98:8f:00:ee:94:60",
+                    "frequency": 5540,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "open",
+                    "ssid": "Crystal Bridges Campus Wi-Fi",
+                    "width": 40,
+                    "rssi": -63
+                },
+                {
+                    "bssid": "98:8f:00:ee:94:65",
+                    "frequency": 5540,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "open",
+                    "ssid": "CBMO Guest",
+                    "width": 40,
+                    "rssi": -63
+                },
+                {
+                    "bssid": "98:8f:00:ee:4f:f3",
+                    "frequency": 5805,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "open",
+                    "ssid": "CBMO Guest",
+                    "width": 40,
+                    "rssi": -71
+                },
+                {
+                    "bssid": "98:8f:00:ee:4f:f0",
+                    "frequency": 5805,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "open",
+                    "ssid": "Crystal Bridges Campus Wi-Fi",
+                    "width": 40,
+                    "rssi": -71
+                },
+                {
+                    "bssid": "98:8f:00:ee:5e:30",
+                    "frequency": 5680,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "open",
+                    "ssid": "Crystal Bridges Campus Wi-Fi",
+                    "width": 40,
+                    "rssi": -74
+                },
+                {
+                    "bssid": "98:8f:00:ee:5e:37",
+                    "frequency": 5680,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "open",
+                    "ssid": "CBMO Guest",
+                    "width": 40,
+                    "rssi": -74
+                },
+                {
+                    "bssid": "98:8f:00:ee:85:90",
+                    "frequency": 5200,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "open",
+                    "ssid": "Crystal Bridges Campus Wi-Fi",
+                    "width": 40,
+                    "rssi": -78
+                },
+                {
+                    "bssid": "98:8f:00:ee:85:93",
+                    "frequency": 5200,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "open",
+                    "ssid": "CBMO Guest",
+                    "width": 40,
+                    "rssi": -78
+                },
+                {
+                    "bssid": "98:8f:00:ee:51:41",
+                    "frequency": 5660,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "open",
+                    "ssid": "Crystal Bridges Campus Wi-Fi",
+                    "width": 40,
+                    "rssi": -78
+                },
+                {
+                    "bssid": "98:8f:00:ee:51:45",
+                    "frequency": 5660,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "open",
+                    "ssid": "CBMO Guest",
+                    "width": 40,
+                    "rssi": -78
+                },
+                {
+                    "bssid": "98:8f:00:ee:9c:73",
+                    "frequency": 5765,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "open",
+                    "ssid": "CBMO Guest",
+                    "width": 40,
+                    "rssi": -79
+                },
+                {
+                    "bssid": "98:8f:00:ee:9c:70",
+                    "frequency": 5765,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "open",
+                    "ssid": "Crystal Bridges Campus Wi-Fi",
+                    "width": 40,
+                    "rssi": -79
+                },
+                {
+                    "bssid": "98:8f:00:ee:7e:45",
+                    "frequency": 5580,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "open",
+                    "ssid": "CBMO Guest",
+                    "width": 40,
+                    "rssi": -83
+                },
+                {
+                    "bssid": "98:8f:00:ee:47:b1",
+                    "frequency": 5640,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "open",
+                    "ssid": "Crystal Bridges Campus Wi-Fi",
+                    "width": 40,
+                    "rssi": -82
+                },
+                {
+                    "bssid": "98:8f:00:ee:47:b3",
+                    "frequency": 5640,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "open",
+                    "ssid": "CBMO Guest",
+                    "width": 40,
+                    "rssi": -82
+                },
+                {
+                    "bssid": "98:8f:00:ee:7e:40",
+                    "frequency": 5580,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "open",
+                    "ssid": "Crystal Bridges Campus Wi-Fi",
+                    "width": 40,
+                    "rssi": -83
+                },
+                {
+                    "bssid": "98:8f:00:ee:aa:51",
+                    "frequency": 5240,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "open",
+                    "ssid": "Crystal Bridges Campus Wi-Fi",
+                    "width": 40,
+                    "rssi": -84
+                },
+                {
+                    "bssid": "98:8f:00:ee:aa:54",
+                    "frequency": 5240,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "open",
+                    "ssid": "CBMO Guest",
+                    "width": 40,
+                    "rssi": -85
+                },
+                {
+                    "bssid": "98:8f:00:ee:87:70",
+                    "frequency": 5560,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "open",
+                    "ssid": "Crystal Bridges Campus Wi-Fi",
+                    "width": 40,
+                    "rssi": -89
+                },
+                {
+                    "bssid": "98:8f:00:ee:87:78",
+                    "frequency": 5560,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "open",
+                    "ssid": "CBMO Guest",
+                    "width": 40,
+                    "rssi": -87
+                },
+                {
+                    "bssid": "98:8f:00:ee:b6:b4",
+                    "frequency": 5260,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "open",
+                    "ssid": "CBMO Guest",
+                    "width": 40,
+                    "rssi": -91
+                },
+                {
+                    "bssid": "98:8f:00:ee:b6:b0",
+                    "frequency": 5260,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "open",
+                    "ssid": "Crystal Bridges Campus Wi-Fi",
+                    "width": 40,
+                    "rssi": -89
+                },
+                {
+                    "bssid": "98:8f:00:ee:47:c2",
+                    "frequency": 2437,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_Crystal Bridge2341184780",
+                    "width": 20,
+                    "rssi": -78
+                },
+                {
+                    "bssid": "98:8f:00:ee:47:c4",
+                    "frequency": 2437,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_CBMO Guest701104788",
+                    "width": 20,
+                    "rssi": -78
+                },
+                {
+                    "bssid": "98:8f:00:ee:5e:42",
+                    "frequency": 2412,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "wpa-eap",
+                    "ssid": "Crystal Bridges Campus Internal",
+                    "width": 20,
+                    "rssi": -79
+                },
+                {
+                    "bssid": "98:8f:00:ee:47:c5",
+                    "frequency": 2437,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "exhmedia",
+                    "width": 20,
+                    "rssi": -86
+                },
+                {
+                    "bssid": "98:8f:00:ee:47:c0",
+                    "frequency": 2437,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "wpa-eap",
+                    "ssid": "Crystal Bridges Campus Internal",
+                    "width": 20,
+                    "rssi": -78
+                },
+                {
+                    "bssid": "98:8f:00:ee:87:81",
+                    "frequency": 2462,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_Crystal Bridge2341184780",
+                    "width": 20,
+                    "rssi": -83
+                },
+                {
+                    "bssid": "98:8f:00:ee:39:77",
+                    "frequency": 5620,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Event",
+                    "width": 40,
+                    "rssi": -90
+                },
+                {
+                    "bssid": "98:8f:00:ee:39:78",
+                    "frequency": 5620,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "cbmodevice",
+                    "width": 40,
+                    "rssi": -91
+                },
+                {
+                    "bssid": "98:8f:00:ee:39:79",
+                    "frequency": 5620,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Internal",
+                    "width": 40,
+                    "rssi": -91
+                },
+                {
+                    "bssid": "98:8f:00:ee:3f:17",
+                    "frequency": 5640,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Internal",
+                    "width": 40,
+                    "rssi": -91
+                },
+                {
+                    "bssid": "98:8f:00:ee:39:76",
+                    "frequency": 5620,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_CBMO Guest701104788",
+                    "width": 40,
+                    "rssi": -89
+                },
+                {
+                    "bssid": "98:8f:00:ee:3f:11",
+                    "frequency": 5640,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_Crystal Bridge2341184780",
+                    "width": 40,
+                    "rssi": -89
+                },
+                {
+                    "bssid": "98:8f:00:ee:3f:19",
+                    "frequency": 5640,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Event",
+                    "width": 40,
+                    "rssi": -91
+                },
+                {
+                    "bssid": "98:8f:00:ee:39:70",
+                    "frequency": 5620,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-eap",
+                    "ssid": "Crystal Bridges Campus Internal",
+                    "width": 40,
+                    "rssi": -90
+                },
+                {
+                    "bssid": "98:8f:00:ee:39:73",
+                    "frequency": 5620,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "exhmedia",
+                    "width": 40,
+                    "rssi": -91
+                },
+                {
+                    "bssid": "98:8f:00:ee:39:72",
+                    "frequency": 5620,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_Crystal Bridge2341184780",
+                    "width": 40,
+                    "rssi": -89
+                },
+                {
+                    "bssid": "98:8f:00:ee:3f:16",
+                    "frequency": 5640,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "exhmedia",
+                    "width": 40,
+                    "rssi": -90
+                },
+                {
+                    "bssid": "98:8f:00:ee:47:c3",
+                    "frequency": 2437,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "open",
+                    "ssid": "CBMO Guest",
+                    "width": 20,
+                    "rssi": -79
+                },
+                {
+                    "bssid": "98:8f:00:ee:39:71",
+                    "frequency": 5620,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "open",
+                    "ssid": "Crystal Bridges Campus Wi-Fi",
+                    "width": 40,
+                    "rssi": -90
+                },
+                {
+                    "bssid": "98:8f:00:ee:39:75",
+                    "frequency": 5620,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "open",
+                    "ssid": "CBMO Guest",
+                    "width": 40,
+                    "rssi": -89
+                },
+                {
+                    "bssid": "98:8f:00:ee:3f:14",
+                    "frequency": 5640,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "open",
+                    "ssid": "CBMO Guest",
+                    "width": 40,
+                    "rssi": -90
+                },
+                {
+                    "bssid": "98:8f:00:ee:50:07",
+                    "frequency": 2462,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "exhmedia",
+                    "width": 20,
+                    "rssi": -68
+                },
+                {
+                    "bssid": "98:8f:00:ee:50:08",
+                    "frequency": 2462,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Event",
+                    "width": 20,
+                    "rssi": -67
+                },
+                {
+                    "bssid": "98:8f:00:ee:50:09",
+                    "frequency": 2462,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Internal",
+                    "width": 20,
+                    "rssi": -67
+                },
+                {
+                    "bssid": "98:8f:00:ee:94:79",
+                    "frequency": 2412,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "exhmedia",
+                    "width": 20,
+                    "rssi": -71
+                },
+                {
+                    "bssid": "98:8f:00:ee:9c:86",
+                    "frequency": 2437,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Internal",
+                    "width": 20,
+                    "rssi": -83
+                },
+                {
+                    "bssid": "98:8f:00:ee:9c:84",
+                    "frequency": 2437,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_CBMO Guest701104788",
+                    "width": 20,
+                    "rssi": -84
+                },
+                {
+                    "bssid": "98:8f:00:ee:87:82",
+                    "frequency": 2462,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "wpa-eap",
+                    "ssid": "Crystal Bridges Campus Internal",
+                    "width": 20,
+                    "rssi": -84
+                },
+                {
+                    "bssid": "98:8f:00:ee:9c:89",
+                    "frequency": 2437,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "CBMO Event",
+                    "width": 20,
+                    "rssi": -83
+                },
+                {
+                    "bssid": "98:8f:00:ee:b6:b2",
+                    "frequency": 5260,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-eap",
+                    "ssid": "Crystal Bridges Campus Internal",
+                    "width": 40,
+                    "rssi": -91
+                },
+                {
+                    "bssid": "e4:0d:36:1e:9a:53",
+                    "frequency": 2462,
+                    "rates": "6.0 - 150.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "DIRECT-wv-AWSOM-Study-Hall--zGb",
+                    "width": 20,
+                    "rssi": -85
+                },
+                {
+                    "bssid": "98:8f:00:ee:b6:b1",
+                    "frequency": 5260,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_Crystal Bridge2341184780",
+                    "width": 40,
+                    "rssi": -89
+                },
+                {
+                    "bssid": "98:8f:00:ee:b6:b7",
+                    "frequency": 5260,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "cbmodevice",
+                    "width": 40,
+                    "rssi": -89
+                },
+                {
+                    "bssid": "98:8f:00:ee:47:c1",
+                    "frequency": 2437,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "open",
+                    "ssid": "Crystal Bridges Campus Wi-Fi",
+                    "width": 20,
+                    "rssi": -85
+                },
+                {
+                    "bssid": "98:8f:00:ee:94:78",
+                    "frequency": 2412,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "cbmodevice",
+                    "width": 20,
+                    "rssi": -73
+                },
+                {
+                    "bssid": "98:8f:00:ee:94:76",
+                    "frequency": 2412,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_CBMO Guest701104788",
+                    "width": 20,
+                    "rssi": -73
+                },
+                {
+                    "bssid": "98:8f:00:ee:9c:87",
+                    "frequency": 2437,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "exhmedia",
+                    "width": 20,
+                    "rssi": -84
+                },
+                {
+                    "bssid": "98:8f:00:ee:94:70",
+                    "frequency": 2412,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "open",
+                    "ssid": "Crystal Bridges Campus Wi-Fi",
+                    "width": 20,
+                    "rssi": -72
+                },
+                {
+                    "bssid": "98:8f:00:ee:5e:41",
+                    "frequency": 2412,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_Crystal Bridge2341184780",
+                    "width": 20,
+                    "rssi": -80
+                },
+                {
+                    "bssid": "98:8f:00:ee:b6:b6",
+                    "frequency": 5260,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "exhmedia",
+                    "width": 40,
+                    "rssi": -90
+                },
+                {
+                    "bssid": "98:8f:00:ee:87:80",
+                    "frequency": 2462,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "open",
+                    "ssid": "Crystal Bridges Campus Wi-Fi",
+                    "width": 20,
+                    "rssi": -85
+                },
+                {
+                    "bssid": "98:8f:00:ee:50:01",
+                    "frequency": 2462,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_Crystal Bridge2341184780",
+                    "width": 20,
+                    "rssi": -67
+                },
+                {
+                    "bssid": "98:8f:00:ee:50:02",
+                    "frequency": 2462,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "wpa-eap",
+                    "ssid": "Crystal Bridges Campus Internal",
+                    "width": 20,
+                    "rssi": -66
+                },
+                {
+                    "bssid": "98:8f:00:ee:50:00",
+                    "frequency": 2462,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "open",
+                    "ssid": "Crystal Bridges Campus Wi-Fi",
+                    "width": 20,
+                    "rssi": -67
+                },
+                {
+                    "bssid": "98:8f:00:ee:5e:40",
+                    "frequency": 2412,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "open",
+                    "ssid": "Crystal Bridges Campus Wi-Fi",
+                    "width": 20,
+                    "rssi": -78
+                },
+                {
+                    "bssid": "98:8f:00:ee:9c:82",
+                    "frequency": 2437,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "wpa-eap",
+                    "ssid": "Crystal Bridges Campus Internal",
+                    "width": 20,
+                    "rssi": -83
+                },
+                {
+                    "bssid": "98:8f:00:ee:9c:85",
+                    "frequency": 2437,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "cbmodevice",
+                    "width": 20,
+                    "rssi": -84
+                },
+                {
+                    "bssid": "98:8f:00:ee:85:a0",
+                    "frequency": 2412,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "open",
+                    "ssid": "Crystal Bridges Campus Wi-Fi",
+                    "width": 20,
+                    "rssi": -85
+                },
+                {
+                    "bssid": "98:8f:00:ee:7e:50",
+                    "frequency": 2437,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "open",
+                    "ssid": "Crystal Bridges Campus Wi-Fi",
+                    "width": 20,
+                    "rssi": -79
+                },
+                {
+                    "bssid": "98:8f:00:ee:94:75",
+                    "frequency": 2412,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "open",
+                    "ssid": "CBMO Guest",
+                    "width": 20,
+                    "rssi": -71
+                },
+                {
+                    "bssid": "98:8f:00:ee:9c:83",
+                    "frequency": 2437,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "open",
+                    "ssid": "CBMO Guest",
+                    "width": 20,
+                    "rssi": -83
+                },
+                {
+                    "bssid": "98:8f:00:ee:94:71",
+                    "frequency": 2412,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_Crystal Bridge2341184780",
+                    "width": 20,
+                    "rssi": -71
+                },
+                {
+                    "bssid": "98:8f:00:ee:47:c7",
+                    "frequency": 2437,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "cbmodevice",
+                    "width": 20,
+                    "rssi": -79
+                },
+                {
+                    "bssid": "98:8f:00:ee:5e:43",
+                    "frequency": 2412,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "exhmedia",
+                    "width": 20,
+                    "rssi": -84
+                },
+                {
+                    "bssid": "98:8f:00:ee:51:52",
+                    "frequency": 2412,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_Crystal Bridge2341184780",
+                    "width": 20,
+                    "rssi": -81
+                },
+                {
+                    "bssid": "98:8f:00:ee:aa:69",
+                    "frequency": 2437,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "exhmedia",
+                    "width": 20,
+                    "rssi": -86
+                },
+                {
+                    "bssid": "98:8f:00:ee:42:d6",
+                    "frequency": 5540,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "open",
+                    "ssid": "CBMO Guest",
+                    "width": 40,
+                    "rssi": -92
+                },
+                {
+                    "bssid": "98:8f:00:ee:7e:52",
+                    "frequency": 2437,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "wpa-eap",
+                    "ssid": "Crystal Bridges Campus Internal",
+                    "width": 20,
+                    "rssi": -85
+                },
+                {
+                    "bssid": "98:8f:00:ee:7e:54",
+                    "frequency": 2437,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "exhmedia",
+                    "width": 20,
+                    "rssi": -85
+                },
+                {
+                    "bssid": "98:8f:00:ee:7e:51",
+                    "frequency": 2437,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_Crystal Bridge2341184780",
+                    "width": 20,
+                    "rssi": -86
+                },
+                {
+                    "bssid": "98:8f:00:ee:42:d9",
+                    "frequency": 5540,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "exhmedia",
+                    "width": 40,
+                    "rssi": -90
+                },
+                {
+                    "bssid": "98:8f:00:ee:42:d2",
+                    "frequency": 5540,
+                    "rates": "6.0 - 1560.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_Crystal Bridge2341184780",
+                    "width": 40,
+                    "rssi": -92
+                },
+                {
+                    "bssid": "98:8f:00:ee:50:03",
+                    "frequency": 2462,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "open",
+                    "ssid": "CBMO Guest",
+                    "width": 20,
+                    "rssi": -68
+                },
+                {
+                    "bssid": "98:8f:00:ee:50:04",
+                    "frequency": 2462,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "owe",
+                    "ssid": "_owetm_CBMO Guest701104788",
+                    "width": 20,
+                    "rssi": -67
+                },
+                {
+                    "bssid": "98:8f:00:ee:50:05",
+                    "frequency": 2462,
+                    "rates": "1.0 - 150.0 Mbps",
+                    "security": "wpa-psk",
+                    "ssid": "cbmodevice",
+                    "width": 20,
+                    "rssi": -68
+                }
+            ],
+            "server": "10.40.16.2",
+            "dora_time_milliseconds": 10848.751,
+            "lease_time_milliseconds": 3600000
+        },
+        "CNR5LPL001": {
+            "code": "PING",
+            "context": {
+                "interface_type": "ethernet",
+                "interface_name": "eth0",
+                "ip_address": "10.40.3.190",
+                "customer_uid": "bf87a571-a663-45aa-9017-88700196a071",
+                "category": "internal_or_external",
+                "default_gateway": "10.40.3.1",
+                "dhcp_server": "10.40.16.12",
+                "primary_dns": "10.40.16.2",
+                "secondary_dns": "1.1.1.1",
+                "operator": "eth0",
+                "ipv6": false,
+                "mac_address": "28:de:65:eb:13:c4",
+                "ethernet_duplex_mode": "full",
+                "ethernet_link_speed_bps": 1000000000,
+                "hierarchy_node_path": "88700196a071.59f72693bbd1",
+                "hierarchy_node_name": "Crystal Bridges Campus",
+                "network_uid": "ethernet-1f4525e69422",
+                "network_name": "VLAN",
+                "service_uid": "bcb4ba06-2b09-44d6-b885-7ed0e033f0b3",
+                "service_name": "Adobe Creative Cloud",
+                "sensor_name": "CB-MDF-817-UXI",
+                "sensor_serial": "CNR5LPL001",
+                "sensor_uid": "c8969e05-a383-4ab1-a6ca-d64dfda03691"
+            },
+            "target": "creative.adobe.com:80",
+            "protocol": "tcp",
+            "packets_sent": 20,
+            "packets_received": 20,
+            "packets_dropped": 0,
+            "latency_milliseconds": 13.61214,
+            "latency_min_milliseconds": 13.394833,
+            "latency_max_milliseconds": 13.993263,
+            "jitter_milliseconds": 0.12789275,
+            "timestamp": "2025-11-30T10:15:51"
+        }
+    },
+    "_meta": {
+        "lastUpdateTimestamp": "2025-11-30T10:26:46.638Z",
+        "lastUpdateHuman": "Sunday, November 30, 2025 at 04:26:46 AM",
+        "lastUpdatedSensor": "CNR5LPL0GQ",
+        "lastUpdatedEvent": "PING"
+    }
+}

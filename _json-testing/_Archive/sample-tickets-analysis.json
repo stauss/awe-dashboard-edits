@@ -1,0 +1,4516 @@
+{
+  "totalSamples": 10,
+  "timestamp": "2025-09-01T10:25:41.333Z",
+  "tickets": [
+    {
+      "key": "TECH-15676",
+      "summary": "Art + Wellness Enterprises - Scheduled Workflow Failed",
+      "status": "Waiting for support",
+      "statusCategory": "In Progress",
+      "created": "2025-08-31T11:07:25.855-0500",
+      "customFields": {
+        "customfield_10070": null,
+        "customfield_10071": null,
+        "customfield_10473": null,
+        "customfield_10111": null,
+        "customfield_10079": [],
+        "customfield_10114": null,
+        "customfield_10105": null,
+        "customfield_10506": null,
+        "customfield_10060": null,
+        "customfield_10061": null,
+        "customfield_10062": null,
+        "customfield_10063": null,
+        "customfield_10066": null,
+        "customfield_10100": null,
+        "customfield_10068": [],
+        "customfield_10069": null,
+        "customfield_10171": null,
+        "customfield_10050": null,
+        "customfield_10172": null,
+        "customfield_10051": null,
+        "customfield_10052": {
+          "id": "6",
+          "name": "Time to first response",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39512/sla/6"
+          },
+          "completedCycles": [],
+          "ongoingCycle": {
+            "startTime": {
+              "iso8601": "2025-08-31T11:07:25-0500",
+              "jira": "2025-08-31T11:07:25.855-0500",
+              "friendly": "Yesterday 11:07 AM",
+              "epochMillis": 1756656445855
+            },
+            "breachTime": {
+              "iso8601": "2025-09-01T13:00:00-0500",
+              "jira": "2025-09-01T13:00:00.000-0500",
+              "friendly": "Today 1:00 PM",
+              "epochMillis": 1756749600000
+            },
+            "breached": false,
+            "paused": false,
+            "withinCalendarHours": false,
+            "goalDuration": {
+              "millis": 14400000,
+              "friendly": "4h"
+            },
+            "elapsedTime": {
+              "millis": 0,
+              "friendly": "0m"
+            },
+            "remainingTime": {
+              "millis": 14400000,
+              "friendly": "4h"
+            }
+          }
+        },
+        "customfield_10173": null,
+        "customfield_10053": {
+          "id": "7",
+          "name": "Time to close after resolution",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39512/sla/7"
+          },
+          "completedCycles": []
+        },
+        "customfield_10054": {
+          "id": "8",
+          "name": "Time to review normal change",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39512/sla/8"
+          },
+          "completedCycles": []
+        },
+        "customfield_10055": {
+          "id": "5",
+          "name": "Time to resolution",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39512/sla/5"
+          },
+          "completedCycles": [],
+          "ongoingCycle": {
+            "startTime": {
+              "iso8601": "2025-08-31T11:07:25-0500",
+              "jira": "2025-08-31T11:07:25.855-0500",
+              "friendly": "Yesterday 11:07 AM",
+              "epochMillis": 1756656445855
+            },
+            "breachTime": {
+              "iso8601": "2025-09-01T17:00:00-0500",
+              "jira": "2025-09-01T17:00:00.000-0500",
+              "friendly": "Today 5:00 PM",
+              "epochMillis": 1756764000000
+            },
+            "breached": false,
+            "paused": false,
+            "withinCalendarHours": false,
+            "goalDuration": {
+              "millis": 28800000,
+              "friendly": "8h"
+            },
+            "elapsedTime": {
+              "millis": 0,
+              "friendly": "0m"
+            },
+            "remainingTime": {
+              "millis": 28800000,
+              "friendly": "8h"
+            }
+          }
+        },
+        "customfield_10176": null,
+        "customfield_10177": null,
+        "customfield_10059": [
+          {
+            "workspaceId": "d53e8515-5c23-4d2b-9dd5-b144c2bd7c5c",
+            "id": "d53e8515-5c23-4d2b-9dd5-b144c2bd7c5c:6194",
+            "objectId": "6194"
+          }
+        ],
+        "customfield_10049": [],
+        "customfield_10160": null,
+        "customfield_10040": null,
+        "customfield_10161": null,
+        "customfield_10041": null,
+        "customfield_10042": null,
+        "customfield_10043": null,
+        "customfield_10044": null,
+        "customfield_10440": null,
+        "customfield_10441": null,
+        "customfield_10045": null,
+        "customfield_10046": null,
+        "customfield_10442": null,
+        "customfield_10168": [],
+        "customfield_10047": null,
+        "customfield_10048": null,
+        "customfield_10159": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10227",
+          "value": "No",
+          "id": "10227"
+        },
+        "customfield_10038": null,
+        "customfield_10039": null,
+        "customfield_10150": null,
+        "customfield_10030": null,
+        "customfield_10151": null,
+        "customfield_10031": {
+          "languageCode": "en",
+          "displayName": "English"
+        },
+        "customfield_10032": null,
+        "customfield_10033": null,
+        "customfield_10034": null,
+        "customfield_10155": {
+          "id": "2000",
+          "name": "Neutral"
+        },
+        "customfield_10035": null,
+        "customfield_10156": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10219",
+          "value": "No",
+          "id": "10219"
+        },
+        "customfield_10157": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10222",
+          "value": "No",
+          "id": "10222"
+        },
+        "customfield_10036": null,
+        "customfield_10158": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10226",
+          "value": "No",
+          "id": "10226"
+        },
+        "customfield_10037": null,
+        "customfield_10148": null,
+        "customfield_10027": [],
+        "customfield_10028": null,
+        "customfield_10149": null,
+        "customfield_10029": null,
+        "customfield_10020": null,
+        "customfield_10021": null,
+        "customfield_10022": null,
+        "customfield_10023": null,
+        "customfield_10144": null,
+        "customfield_10145": null,
+        "customfield_10024": null,
+        "customfield_10025": null,
+        "customfield_10026": "Service requests",
+        "customfield_10147": null,
+        "customfield_10016": null,
+        "customfield_10017": null,
+        "customfield_10019": "0|i04b7j:",
+        "customfield_10093": null,
+        "customfield_10094": null,
+        "customfield_10095": null,
+        "customfield_10010": {
+          "_links": {
+            "jiraRest": "https://aweoffice.atlassian.net/rest/api/2/issue/39512",
+            "web": "https://aweoffice.atlassian.net/servicedesk/customer/portal/2/TECH-15676",
+            "agent": "https://aweoffice.atlassian.net/browse/TECH-15676",
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39512"
+          },
+          "requestType": {
+            "_expands": [
+              "field"
+            ],
+            "id": "26",
+            "_links": {
+              "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/servicedesk/2/requesttype/26"
+            },
+            "name": "Emailed request",
+            "description": "Request received from your email support channel.",
+            "helpText": "",
+            "defaultName": "Emailed request",
+            "issueTypeId": "10003",
+            "serviceDeskId": "2",
+            "portalId": "2",
+            "groupIds": [],
+            "icon": {
+              "id": "10527",
+              "_links": {
+                "iconUrls": {
+                  "48x48": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10527?size=large",
+                  "24x24": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10527?size=small",
+                  "16x16": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10527?size=xsmall",
+                  "32x32": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10527?size=medium"
+                }
+              }
+            }
+          },
+          "currentStatus": {
+            "status": "Waiting for support",
+            "statusCategory": "INDETERMINATE",
+            "statusDate": {
+              "iso8601": "2025-08-31T11:07:25-0500",
+              "jira": "2025-08-31T11:07:25.855-0500",
+              "friendly": "Yesterday 11:07 AM",
+              "epochMillis": 1756656445855
+            }
+          }
+        },
+        "customfield_10098": null,
+        "customfield_10374": null,
+        "customfield_10014": null,
+        "customfield_10015": null,
+        "customfield_10005": null,
+        "customfield_10006": null,
+        "customfield_10007": null,
+        "customfield_10008": null,
+        "customfield_10009": null,
+        "customfield_10407": null,
+        "customfield_10080": [],
+        "customfield_10081": null,
+        "customfield_10082": null,
+        "customfield_10083": null,
+        "customfield_10084": null,
+        "customfield_10085": null,
+        "customfield_10086": null,
+        "customfield_10087": null,
+        "customfield_10242": null,
+        "customfield_10088": null,
+        "customfield_10000": "{}",
+        "customfield_10001": null,
+        "customfield_10089": null,
+        "customfield_10002": [
+          {
+            "id": "36",
+            "name": "couchdrop.io",
+            "created": {
+              "iso8601": "2024-11-12T09:46:47-0600",
+              "jira": "2024-11-12T09:46:47.019-0600",
+              "friendly": "12/Nov/24 9:46 AM",
+              "epochMillis": 1731426407019
+            },
+            "_links": {
+              "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/organization/36"
+            },
+            "scimManaged": false
+          }
+        ],
+        "customfield_10003": null,
+        "customfield_10004": null,
+        "customfield_10117": null
+      },
+      "allFields": [
+        "statuscategorychangedate",
+        "customfield_10070",
+        "customfield_10071",
+        "customfield_10473",
+        "fixVersions",
+        "statusCategory",
+        "customfield_10111",
+        "customfield_10079",
+        "resolution",
+        "customfield_10114",
+        "customfield_10105",
+        "customfield_10506",
+        "lastViewed",
+        "customfield_10060",
+        "customfield_10061",
+        "customfield_10062",
+        "customfield_10063",
+        "customfield_10066",
+        "customfield_10100",
+        "priority",
+        "customfield_10068",
+        "customfield_10069",
+        "labels",
+        "timeestimate",
+        "aggregatetimeoriginalestimate",
+        "versions",
+        "issuelinks",
+        "assignee",
+        "status",
+        "components",
+        "customfield_10171",
+        "customfield_10050",
+        "customfield_10172",
+        "customfield_10051",
+        "customfield_10052",
+        "customfield_10173",
+        "customfield_10053",
+        "customfield_10054",
+        "customfield_10055",
+        "customfield_10176",
+        "customfield_10177",
+        "customfield_10059",
+        "customfield_10049",
+        "aggregatetimeestimate",
+        "creator",
+        "subtasks",
+        "customfield_10160",
+        "customfield_10040",
+        "customfield_10161",
+        "customfield_10041",
+        "customfield_10042",
+        "reporter",
+        "customfield_10043",
+        "aggregateprogress",
+        "customfield_10044",
+        "customfield_10440",
+        "customfield_10441",
+        "customfield_10045",
+        "customfield_10046",
+        "customfield_10442",
+        "customfield_10168",
+        "customfield_10047",
+        "customfield_10048",
+        "customfield_10159",
+        "customfield_10038",
+        "customfield_10039",
+        "progress",
+        "votes",
+        "worklog",
+        "issuetype",
+        "timespent",
+        "customfield_10150",
+        "customfield_10030",
+        "customfield_10151",
+        "customfield_10031",
+        "project",
+        "customfield_10032",
+        "customfield_10033",
+        "aggregatetimespent",
+        "customfield_10034",
+        "customfield_10155",
+        "customfield_10035",
+        "customfield_10156",
+        "customfield_10157",
+        "customfield_10036",
+        "customfield_10158",
+        "customfield_10037",
+        "customfield_10148",
+        "customfield_10027",
+        "customfield_10028",
+        "customfield_10149",
+        "customfield_10029",
+        "resolutiondate",
+        "workratio",
+        "watches",
+        "issuerestriction",
+        "created",
+        "customfield_10020",
+        "customfield_10021",
+        "customfield_10022",
+        "customfield_10023",
+        "customfield_10144",
+        "customfield_10145",
+        "customfield_10024",
+        "customfield_10025",
+        "customfield_10026",
+        "customfield_10147",
+        "customfield_10016",
+        "customfield_10017",
+        "customfield_10019",
+        "updated",
+        "customfield_10093",
+        "customfield_10094",
+        "timeoriginalestimate",
+        "customfield_10095",
+        "description",
+        "customfield_10010",
+        "customfield_10098",
+        "customfield_10374",
+        "customfield_10014",
+        "timetracking",
+        "customfield_10015",
+        "customfield_10005",
+        "customfield_10006",
+        "customfield_10007",
+        "security",
+        "customfield_10008",
+        "attachment",
+        "customfield_10009",
+        "customfield_10407",
+        "summary",
+        "customfield_10080",
+        "customfield_10081",
+        "customfield_10082",
+        "customfield_10083",
+        "customfield_10084",
+        "customfield_10085",
+        "customfield_10086",
+        "customfield_10087",
+        "customfield_10242",
+        "customfield_10088",
+        "customfield_10000",
+        "customfield_10001",
+        "customfield_10089",
+        "customfield_10002",
+        "customfield_10003",
+        "customfield_10004",
+        "environment",
+        "customfield_10117",
+        "duedate",
+        "comment"
+      ]
+    },
+    {
+      "key": "TECH-15675",
+      "summary": "Upload documents to website",
+      "status": "Waiting for support",
+      "statusCategory": "In Progress",
+      "created": "2025-08-30T19:08:27.470-0500",
+      "customFields": {
+        "customfield_10070": null,
+        "customfield_10071": null,
+        "customfield_10473": null,
+        "customfield_10111": null,
+        "customfield_10079": [],
+        "customfield_10114": null,
+        "customfield_10105": null,
+        "customfield_10506": null,
+        "customfield_10060": null,
+        "customfield_10061": null,
+        "customfield_10062": null,
+        "customfield_10063": null,
+        "customfield_10066": null,
+        "customfield_10100": null,
+        "customfield_10068": [],
+        "customfield_10069": null,
+        "customfield_10171": null,
+        "customfield_10050": null,
+        "customfield_10172": null,
+        "customfield_10051": null,
+        "customfield_10052": {
+          "id": "6",
+          "name": "Time to first response",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39510/sla/6"
+          },
+          "completedCycles": [],
+          "ongoingCycle": {
+            "startTime": {
+              "iso8601": "2025-08-30T19:08:27-0500",
+              "jira": "2025-08-30T19:08:27.470-0500",
+              "friendly": "Saturday 7:08 PM",
+              "epochMillis": 1756598907470
+            },
+            "breachTime": {
+              "iso8601": "2025-09-01T13:00:00-0500",
+              "jira": "2025-09-01T13:00:00.000-0500",
+              "friendly": "Today 1:00 PM",
+              "epochMillis": 1756749600000
+            },
+            "breached": false,
+            "paused": false,
+            "withinCalendarHours": false,
+            "goalDuration": {
+              "millis": 14400000,
+              "friendly": "4h"
+            },
+            "elapsedTime": {
+              "millis": 0,
+              "friendly": "0m"
+            },
+            "remainingTime": {
+              "millis": 14400000,
+              "friendly": "4h"
+            }
+          }
+        },
+        "customfield_10173": null,
+        "customfield_10053": {
+          "id": "7",
+          "name": "Time to close after resolution",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39510/sla/7"
+          },
+          "completedCycles": []
+        },
+        "customfield_10054": {
+          "id": "8",
+          "name": "Time to review normal change",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39510/sla/8"
+          },
+          "completedCycles": []
+        },
+        "customfield_10055": {
+          "id": "5",
+          "name": "Time to resolution",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39510/sla/5"
+          },
+          "completedCycles": [],
+          "ongoingCycle": {
+            "startTime": {
+              "iso8601": "2025-08-30T19:08:27-0500",
+              "jira": "2025-08-30T19:08:27.470-0500",
+              "friendly": "Saturday 7:08 PM",
+              "epochMillis": 1756598907470
+            },
+            "breachTime": {
+              "iso8601": "2025-09-01T17:00:00-0500",
+              "jira": "2025-09-01T17:00:00.000-0500",
+              "friendly": "Today 5:00 PM",
+              "epochMillis": 1756764000000
+            },
+            "breached": false,
+            "paused": false,
+            "withinCalendarHours": false,
+            "goalDuration": {
+              "millis": 28800000,
+              "friendly": "8h"
+            },
+            "elapsedTime": {
+              "millis": 0,
+              "friendly": "0m"
+            },
+            "remainingTime": {
+              "millis": 28800000,
+              "friendly": "8h"
+            }
+          }
+        },
+        "customfield_10176": null,
+        "customfield_10177": null,
+        "customfield_10059": [
+          {
+            "workspaceId": "d53e8515-5c23-4d2b-9dd5-b144c2bd7c5c",
+            "id": "d53e8515-5c23-4d2b-9dd5-b144c2bd7c5c:7142",
+            "objectId": "7142"
+          }
+        ],
+        "customfield_10049": [],
+        "customfield_10160": null,
+        "customfield_10040": null,
+        "customfield_10161": null,
+        "customfield_10041": null,
+        "customfield_10042": null,
+        "customfield_10043": null,
+        "customfield_10044": null,
+        "customfield_10440": null,
+        "customfield_10441": null,
+        "customfield_10045": null,
+        "customfield_10046": null,
+        "customfield_10442": null,
+        "customfield_10168": [],
+        "customfield_10047": null,
+        "customfield_10048": null,
+        "customfield_10159": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10227",
+          "value": "No",
+          "id": "10227"
+        },
+        "customfield_10038": null,
+        "customfield_10039": null,
+        "customfield_10150": null,
+        "customfield_10030": null,
+        "customfield_10151": null,
+        "customfield_10031": {
+          "languageCode": "en",
+          "displayName": "English"
+        },
+        "customfield_10032": null,
+        "customfield_10033": null,
+        "customfield_10034": null,
+        "customfield_10155": {
+          "id": "2000",
+          "name": "Neutral"
+        },
+        "customfield_10035": null,
+        "customfield_10156": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10219",
+          "value": "No",
+          "id": "10219"
+        },
+        "customfield_10157": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10222",
+          "value": "No",
+          "id": "10222"
+        },
+        "customfield_10036": null,
+        "customfield_10158": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10226",
+          "value": "No",
+          "id": "10226"
+        },
+        "customfield_10037": null,
+        "customfield_10148": null,
+        "customfield_10027": [],
+        "customfield_10028": null,
+        "customfield_10149": null,
+        "customfield_10029": null,
+        "customfield_10020": null,
+        "customfield_10021": null,
+        "customfield_10022": null,
+        "customfield_10023": null,
+        "customfield_10144": null,
+        "customfield_10145": null,
+        "customfield_10024": null,
+        "customfield_10025": null,
+        "customfield_10026": "Service requests",
+        "customfield_10147": null,
+        "customfield_10016": null,
+        "customfield_10017": null,
+        "customfield_10019": "0|i04b73:",
+        "customfield_10093": null,
+        "customfield_10094": null,
+        "customfield_10095": null,
+        "customfield_10010": {
+          "_links": {
+            "jiraRest": "https://aweoffice.atlassian.net/rest/api/2/issue/39510",
+            "web": "https://aweoffice.atlassian.net/servicedesk/customer/portal/2/TECH-15675",
+            "agent": "https://aweoffice.atlassian.net/browse/TECH-15675",
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39510"
+          },
+          "requestType": {
+            "_expands": [
+              "field"
+            ],
+            "id": "1",
+            "_links": {
+              "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/servicedesk/2/requesttype/1"
+            },
+            "name": "Get IT help",
+            "description": "Get assistance for general IT problems and questions.",
+            "helpText": "",
+            "defaultName": "Get IT help",
+            "issueTypeId": "10003",
+            "serviceDeskId": "2",
+            "portalId": "2",
+            "groupIds": [
+              "1"
+            ],
+            "icon": {
+              "id": "10541",
+              "_links": {
+                "iconUrls": {
+                  "48x48": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10541?size=large",
+                  "24x24": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10541?size=small",
+                  "16x16": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10541?size=xsmall",
+                  "32x32": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10541?size=medium"
+                }
+              }
+            }
+          },
+          "currentStatus": {
+            "status": "Waiting for support",
+            "statusCategory": "INDETERMINATE",
+            "statusDate": {
+              "iso8601": "2025-08-30T19:08:27-0500",
+              "jira": "2025-08-30T19:08:27.470-0500",
+              "friendly": "Saturday 7:08 PM",
+              "epochMillis": 1756598907470
+            }
+          }
+        },
+        "customfield_10098": null,
+        "customfield_10374": null,
+        "customfield_10014": null,
+        "customfield_10015": null,
+        "customfield_10005": null,
+        "customfield_10006": null,
+        "customfield_10007": null,
+        "customfield_10008": null,
+        "customfield_10009": null,
+        "customfield_10407": null,
+        "customfield_10080": [],
+        "customfield_10081": null,
+        "customfield_10082": null,
+        "customfield_10083": null,
+        "customfield_10084": null,
+        "customfield_10085": null,
+        "customfield_10086": null,
+        "customfield_10087": null,
+        "customfield_10242": null,
+        "customfield_10088": null,
+        "customfield_10000": "{}",
+        "customfield_10001": null,
+        "customfield_10089": null,
+        "customfield_10002": [
+          {
+            "id": "8",
+            "name": "AWSOM",
+            "_links": {
+              "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/organization/8"
+            },
+            "scimManaged": false
+          }
+        ],
+        "customfield_10003": null,
+        "customfield_10004": null,
+        "customfield_10117": null
+      },
+      "allFields": [
+        "statuscategorychangedate",
+        "customfield_10070",
+        "customfield_10071",
+        "customfield_10473",
+        "fixVersions",
+        "statusCategory",
+        "customfield_10111",
+        "customfield_10079",
+        "resolution",
+        "customfield_10114",
+        "customfield_10105",
+        "customfield_10506",
+        "lastViewed",
+        "customfield_10060",
+        "customfield_10061",
+        "customfield_10062",
+        "customfield_10063",
+        "customfield_10066",
+        "customfield_10100",
+        "priority",
+        "customfield_10068",
+        "customfield_10069",
+        "labels",
+        "timeestimate",
+        "aggregatetimeoriginalestimate",
+        "versions",
+        "issuelinks",
+        "assignee",
+        "status",
+        "components",
+        "customfield_10171",
+        "customfield_10050",
+        "customfield_10172",
+        "customfield_10051",
+        "customfield_10052",
+        "customfield_10173",
+        "customfield_10053",
+        "customfield_10054",
+        "customfield_10055",
+        "customfield_10176",
+        "customfield_10177",
+        "customfield_10059",
+        "customfield_10049",
+        "aggregatetimeestimate",
+        "creator",
+        "subtasks",
+        "customfield_10160",
+        "customfield_10040",
+        "customfield_10161",
+        "customfield_10041",
+        "customfield_10042",
+        "reporter",
+        "customfield_10043",
+        "aggregateprogress",
+        "customfield_10044",
+        "customfield_10440",
+        "customfield_10441",
+        "customfield_10045",
+        "customfield_10046",
+        "customfield_10442",
+        "customfield_10168",
+        "customfield_10047",
+        "customfield_10048",
+        "customfield_10159",
+        "customfield_10038",
+        "customfield_10039",
+        "progress",
+        "votes",
+        "worklog",
+        "issuetype",
+        "timespent",
+        "customfield_10150",
+        "customfield_10030",
+        "customfield_10151",
+        "customfield_10031",
+        "project",
+        "customfield_10032",
+        "customfield_10033",
+        "aggregatetimespent",
+        "customfield_10034",
+        "customfield_10155",
+        "customfield_10035",
+        "customfield_10156",
+        "customfield_10157",
+        "customfield_10036",
+        "customfield_10158",
+        "customfield_10037",
+        "customfield_10148",
+        "customfield_10027",
+        "customfield_10028",
+        "customfield_10149",
+        "customfield_10029",
+        "resolutiondate",
+        "workratio",
+        "watches",
+        "issuerestriction",
+        "created",
+        "customfield_10020",
+        "customfield_10021",
+        "customfield_10022",
+        "customfield_10023",
+        "customfield_10144",
+        "customfield_10145",
+        "customfield_10024",
+        "customfield_10025",
+        "customfield_10026",
+        "customfield_10147",
+        "customfield_10016",
+        "customfield_10017",
+        "customfield_10019",
+        "updated",
+        "customfield_10093",
+        "customfield_10094",
+        "timeoriginalestimate",
+        "customfield_10095",
+        "description",
+        "customfield_10010",
+        "customfield_10098",
+        "customfield_10374",
+        "customfield_10014",
+        "timetracking",
+        "customfield_10015",
+        "customfield_10005",
+        "customfield_10006",
+        "customfield_10007",
+        "security",
+        "customfield_10008",
+        "attachment",
+        "customfield_10009",
+        "customfield_10407",
+        "summary",
+        "customfield_10080",
+        "customfield_10081",
+        "customfield_10082",
+        "customfield_10083",
+        "customfield_10084",
+        "customfield_10085",
+        "customfield_10086",
+        "customfield_10087",
+        "customfield_10242",
+        "customfield_10088",
+        "customfield_10000",
+        "customfield_10001",
+        "customfield_10089",
+        "customfield_10002",
+        "customfield_10003",
+        "customfield_10004",
+        "environment",
+        "customfield_10117",
+        "duedate",
+        "comment"
+      ]
+    },
+    {
+      "key": "TECH-15674",
+      "summary": "Art + Wellness Enterprises - Scheduled Workflow Failed",
+      "status": "Waiting for support",
+      "statusCategory": "In Progress",
+      "created": "2025-08-30T11:25:25.505-0500",
+      "customFields": {
+        "customfield_10070": null,
+        "customfield_10071": null,
+        "customfield_10473": null,
+        "customfield_10111": null,
+        "customfield_10079": [],
+        "customfield_10114": null,
+        "customfield_10105": null,
+        "customfield_10506": null,
+        "customfield_10060": null,
+        "customfield_10061": null,
+        "customfield_10062": null,
+        "customfield_10063": null,
+        "customfield_10066": null,
+        "customfield_10100": null,
+        "customfield_10068": [],
+        "customfield_10069": null,
+        "customfield_10171": null,
+        "customfield_10050": null,
+        "customfield_10172": null,
+        "customfield_10051": null,
+        "customfield_10052": {
+          "id": "6",
+          "name": "Time to first response",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39509/sla/6"
+          },
+          "completedCycles": [],
+          "ongoingCycle": {
+            "startTime": {
+              "iso8601": "2025-08-30T11:25:25-0500",
+              "jira": "2025-08-30T11:25:25.505-0500",
+              "friendly": "Saturday 11:25 AM",
+              "epochMillis": 1756571125505
+            },
+            "breachTime": {
+              "iso8601": "2025-09-01T13:00:00-0500",
+              "jira": "2025-09-01T13:00:00.000-0500",
+              "friendly": "Today 1:00 PM",
+              "epochMillis": 1756749600000
+            },
+            "breached": false,
+            "paused": false,
+            "withinCalendarHours": false,
+            "goalDuration": {
+              "millis": 14400000,
+              "friendly": "4h"
+            },
+            "elapsedTime": {
+              "millis": 0,
+              "friendly": "0m"
+            },
+            "remainingTime": {
+              "millis": 14400000,
+              "friendly": "4h"
+            }
+          }
+        },
+        "customfield_10173": null,
+        "customfield_10053": {
+          "id": "7",
+          "name": "Time to close after resolution",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39509/sla/7"
+          },
+          "completedCycles": []
+        },
+        "customfield_10054": {
+          "id": "8",
+          "name": "Time to review normal change",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39509/sla/8"
+          },
+          "completedCycles": []
+        },
+        "customfield_10055": {
+          "id": "5",
+          "name": "Time to resolution",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39509/sla/5"
+          },
+          "completedCycles": [],
+          "ongoingCycle": {
+            "startTime": {
+              "iso8601": "2025-08-30T11:25:25-0500",
+              "jira": "2025-08-30T11:25:25.505-0500",
+              "friendly": "Saturday 11:25 AM",
+              "epochMillis": 1756571125505
+            },
+            "breachTime": {
+              "iso8601": "2025-09-01T17:00:00-0500",
+              "jira": "2025-09-01T17:00:00.000-0500",
+              "friendly": "Today 5:00 PM",
+              "epochMillis": 1756764000000
+            },
+            "breached": false,
+            "paused": false,
+            "withinCalendarHours": false,
+            "goalDuration": {
+              "millis": 28800000,
+              "friendly": "8h"
+            },
+            "elapsedTime": {
+              "millis": 0,
+              "friendly": "0m"
+            },
+            "remainingTime": {
+              "millis": 28800000,
+              "friendly": "8h"
+            }
+          }
+        },
+        "customfield_10176": null,
+        "customfield_10177": null,
+        "customfield_10059": [
+          {
+            "workspaceId": "d53e8515-5c23-4d2b-9dd5-b144c2bd7c5c",
+            "id": "d53e8515-5c23-4d2b-9dd5-b144c2bd7c5c:6194",
+            "objectId": "6194"
+          }
+        ],
+        "customfield_10049": [],
+        "customfield_10160": null,
+        "customfield_10040": null,
+        "customfield_10161": null,
+        "customfield_10041": null,
+        "customfield_10042": null,
+        "customfield_10043": null,
+        "customfield_10044": null,
+        "customfield_10440": null,
+        "customfield_10441": null,
+        "customfield_10045": null,
+        "customfield_10046": null,
+        "customfield_10442": null,
+        "customfield_10168": [],
+        "customfield_10047": null,
+        "customfield_10048": null,
+        "customfield_10159": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10227",
+          "value": "No",
+          "id": "10227"
+        },
+        "customfield_10038": null,
+        "customfield_10039": null,
+        "customfield_10150": null,
+        "customfield_10030": null,
+        "customfield_10151": null,
+        "customfield_10031": {
+          "languageCode": "en",
+          "displayName": "English"
+        },
+        "customfield_10032": null,
+        "customfield_10033": null,
+        "customfield_10034": null,
+        "customfield_10155": {
+          "id": "2000",
+          "name": "Neutral"
+        },
+        "customfield_10035": null,
+        "customfield_10156": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10219",
+          "value": "No",
+          "id": "10219"
+        },
+        "customfield_10157": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10222",
+          "value": "No",
+          "id": "10222"
+        },
+        "customfield_10036": null,
+        "customfield_10158": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10226",
+          "value": "No",
+          "id": "10226"
+        },
+        "customfield_10037": null,
+        "customfield_10148": null,
+        "customfield_10027": [],
+        "customfield_10028": null,
+        "customfield_10149": null,
+        "customfield_10029": null,
+        "customfield_10020": null,
+        "customfield_10021": null,
+        "customfield_10022": null,
+        "customfield_10023": null,
+        "customfield_10144": null,
+        "customfield_10145": null,
+        "customfield_10024": null,
+        "customfield_10025": null,
+        "customfield_10026": "Service requests",
+        "customfield_10147": null,
+        "customfield_10016": null,
+        "customfield_10017": null,
+        "customfield_10019": "0|i04b6v:",
+        "customfield_10093": null,
+        "customfield_10094": null,
+        "customfield_10095": null,
+        "customfield_10010": {
+          "_links": {
+            "jiraRest": "https://aweoffice.atlassian.net/rest/api/2/issue/39509",
+            "web": "https://aweoffice.atlassian.net/servicedesk/customer/portal/2/TECH-15674",
+            "agent": "https://aweoffice.atlassian.net/browse/TECH-15674",
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39509"
+          },
+          "requestType": {
+            "_expands": [
+              "field"
+            ],
+            "id": "26",
+            "_links": {
+              "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/servicedesk/2/requesttype/26"
+            },
+            "name": "Emailed request",
+            "description": "Request received from your email support channel.",
+            "helpText": "",
+            "defaultName": "Emailed request",
+            "issueTypeId": "10003",
+            "serviceDeskId": "2",
+            "portalId": "2",
+            "groupIds": [],
+            "icon": {
+              "id": "10527",
+              "_links": {
+                "iconUrls": {
+                  "48x48": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10527?size=large",
+                  "24x24": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10527?size=small",
+                  "16x16": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10527?size=xsmall",
+                  "32x32": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10527?size=medium"
+                }
+              }
+            }
+          },
+          "currentStatus": {
+            "status": "Waiting for support",
+            "statusCategory": "INDETERMINATE",
+            "statusDate": {
+              "iso8601": "2025-08-30T11:25:25-0500",
+              "jira": "2025-08-30T11:25:25.505-0500",
+              "friendly": "Saturday 11:25 AM",
+              "epochMillis": 1756571125505
+            }
+          }
+        },
+        "customfield_10098": null,
+        "customfield_10374": null,
+        "customfield_10014": null,
+        "customfield_10015": null,
+        "customfield_10005": null,
+        "customfield_10006": null,
+        "customfield_10007": null,
+        "customfield_10008": null,
+        "customfield_10009": null,
+        "customfield_10407": null,
+        "customfield_10080": [],
+        "customfield_10081": null,
+        "customfield_10082": null,
+        "customfield_10083": null,
+        "customfield_10084": null,
+        "customfield_10085": null,
+        "customfield_10086": null,
+        "customfield_10087": null,
+        "customfield_10242": null,
+        "customfield_10088": null,
+        "customfield_10000": "{}",
+        "customfield_10001": null,
+        "customfield_10089": null,
+        "customfield_10002": [
+          {
+            "id": "36",
+            "name": "couchdrop.io",
+            "created": {
+              "iso8601": "2024-11-12T09:46:47-0600",
+              "jira": "2024-11-12T09:46:47.019-0600",
+              "friendly": "12/Nov/24 9:46 AM",
+              "epochMillis": 1731426407019
+            },
+            "_links": {
+              "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/organization/36"
+            },
+            "scimManaged": false
+          }
+        ],
+        "customfield_10003": null,
+        "customfield_10004": null,
+        "customfield_10117": null
+      },
+      "allFields": [
+        "statuscategorychangedate",
+        "customfield_10070",
+        "customfield_10071",
+        "customfield_10473",
+        "fixVersions",
+        "statusCategory",
+        "customfield_10111",
+        "customfield_10079",
+        "resolution",
+        "customfield_10114",
+        "customfield_10105",
+        "customfield_10506",
+        "lastViewed",
+        "customfield_10060",
+        "customfield_10061",
+        "customfield_10062",
+        "customfield_10063",
+        "customfield_10066",
+        "customfield_10100",
+        "priority",
+        "customfield_10068",
+        "customfield_10069",
+        "labels",
+        "timeestimate",
+        "aggregatetimeoriginalestimate",
+        "versions",
+        "issuelinks",
+        "assignee",
+        "status",
+        "components",
+        "customfield_10171",
+        "customfield_10050",
+        "customfield_10172",
+        "customfield_10051",
+        "customfield_10052",
+        "customfield_10173",
+        "customfield_10053",
+        "customfield_10054",
+        "customfield_10055",
+        "customfield_10176",
+        "customfield_10177",
+        "customfield_10059",
+        "customfield_10049",
+        "aggregatetimeestimate",
+        "creator",
+        "subtasks",
+        "customfield_10160",
+        "customfield_10040",
+        "customfield_10161",
+        "customfield_10041",
+        "customfield_10042",
+        "reporter",
+        "customfield_10043",
+        "aggregateprogress",
+        "customfield_10044",
+        "customfield_10440",
+        "customfield_10441",
+        "customfield_10045",
+        "customfield_10046",
+        "customfield_10442",
+        "customfield_10168",
+        "customfield_10047",
+        "customfield_10048",
+        "customfield_10159",
+        "customfield_10038",
+        "customfield_10039",
+        "progress",
+        "votes",
+        "worklog",
+        "issuetype",
+        "timespent",
+        "customfield_10150",
+        "customfield_10030",
+        "customfield_10151",
+        "customfield_10031",
+        "project",
+        "customfield_10032",
+        "customfield_10033",
+        "aggregatetimespent",
+        "customfield_10034",
+        "customfield_10155",
+        "customfield_10035",
+        "customfield_10156",
+        "customfield_10157",
+        "customfield_10036",
+        "customfield_10158",
+        "customfield_10037",
+        "customfield_10148",
+        "customfield_10027",
+        "customfield_10028",
+        "customfield_10149",
+        "customfield_10029",
+        "resolutiondate",
+        "workratio",
+        "watches",
+        "issuerestriction",
+        "created",
+        "customfield_10020",
+        "customfield_10021",
+        "customfield_10022",
+        "customfield_10023",
+        "customfield_10144",
+        "customfield_10145",
+        "customfield_10024",
+        "customfield_10025",
+        "customfield_10026",
+        "customfield_10147",
+        "customfield_10016",
+        "customfield_10017",
+        "customfield_10019",
+        "updated",
+        "customfield_10093",
+        "customfield_10094",
+        "timeoriginalestimate",
+        "customfield_10095",
+        "description",
+        "customfield_10010",
+        "customfield_10098",
+        "customfield_10374",
+        "customfield_10014",
+        "timetracking",
+        "customfield_10015",
+        "customfield_10005",
+        "customfield_10006",
+        "customfield_10007",
+        "security",
+        "customfield_10008",
+        "attachment",
+        "customfield_10009",
+        "customfield_10407",
+        "summary",
+        "customfield_10080",
+        "customfield_10081",
+        "customfield_10082",
+        "customfield_10083",
+        "customfield_10084",
+        "customfield_10085",
+        "customfield_10086",
+        "customfield_10087",
+        "customfield_10242",
+        "customfield_10088",
+        "customfield_10000",
+        "customfield_10001",
+        "customfield_10089",
+        "customfield_10002",
+        "customfield_10003",
+        "customfield_10004",
+        "environment",
+        "customfield_10117",
+        "duedate",
+        "comment"
+      ]
+    },
+    {
+      "key": "TECH-15673",
+      "summary": "INT015 Fidelity 401k Deferrals Inbound - 08/30/2025, 9:15:25.573 AM (Completed with Warnings) Completed with Warnings",
+      "status": "Waiting for support",
+      "statusCategory": "In Progress",
+      "assignee": "Sabrina Baskerville",
+      "created": "2025-08-30T11:17:26.222-0500",
+      "customFields": {
+        "customfield_10070": null,
+        "customfield_10071": null,
+        "customfield_10473": null,
+        "customfield_10111": null,
+        "customfield_10079": [],
+        "customfield_10114": null,
+        "customfield_10105": null,
+        "customfield_10506": null,
+        "customfield_10060": null,
+        "customfield_10061": null,
+        "customfield_10062": null,
+        "customfield_10063": null,
+        "customfield_10066": null,
+        "customfield_10100": null,
+        "customfield_10068": [],
+        "customfield_10069": null,
+        "customfield_10171": null,
+        "customfield_10050": null,
+        "customfield_10172": null,
+        "customfield_10051": null,
+        "customfield_10052": {
+          "id": "6",
+          "name": "Time to first response",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39508/sla/6"
+          },
+          "completedCycles": [],
+          "ongoingCycle": {
+            "startTime": {
+              "iso8601": "2025-08-30T11:17:26-0500",
+              "jira": "2025-08-30T11:17:26.222-0500",
+              "friendly": "Saturday 11:17 AM",
+              "epochMillis": 1756570646222
+            },
+            "breachTime": {
+              "iso8601": "2025-09-01T13:00:00-0500",
+              "jira": "2025-09-01T13:00:00.000-0500",
+              "friendly": "Today 1:00 PM",
+              "epochMillis": 1756749600000
+            },
+            "breached": false,
+            "paused": false,
+            "withinCalendarHours": false,
+            "goalDuration": {
+              "millis": 14400000,
+              "friendly": "4h"
+            },
+            "elapsedTime": {
+              "millis": 0,
+              "friendly": "0m"
+            },
+            "remainingTime": {
+              "millis": 14400000,
+              "friendly": "4h"
+            }
+          }
+        },
+        "customfield_10173": null,
+        "customfield_10053": {
+          "id": "7",
+          "name": "Time to close after resolution",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39508/sla/7"
+          },
+          "completedCycles": []
+        },
+        "customfield_10054": {
+          "id": "8",
+          "name": "Time to review normal change",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39508/sla/8"
+          },
+          "completedCycles": []
+        },
+        "customfield_10055": {
+          "id": "5",
+          "name": "Time to resolution",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39508/sla/5"
+          },
+          "completedCycles": [],
+          "ongoingCycle": {
+            "startTime": {
+              "iso8601": "2025-08-30T11:17:26-0500",
+              "jira": "2025-08-30T11:17:26.222-0500",
+              "friendly": "Saturday 11:17 AM",
+              "epochMillis": 1756570646222
+            },
+            "breachTime": {
+              "iso8601": "2025-09-01T17:00:00-0500",
+              "jira": "2025-09-01T17:00:00.000-0500",
+              "friendly": "Today 5:00 PM",
+              "epochMillis": 1756764000000
+            },
+            "breached": false,
+            "paused": false,
+            "withinCalendarHours": false,
+            "goalDuration": {
+              "millis": 28800000,
+              "friendly": "8h"
+            },
+            "elapsedTime": {
+              "millis": 0,
+              "friendly": "0m"
+            },
+            "remainingTime": {
+              "millis": 28800000,
+              "friendly": "8h"
+            }
+          }
+        },
+        "customfield_10176": null,
+        "customfield_10177": null,
+        "customfield_10059": [
+          {
+            "workspaceId": "d53e8515-5c23-4d2b-9dd5-b144c2bd7c5c",
+            "id": "d53e8515-5c23-4d2b-9dd5-b144c2bd7c5c:6210",
+            "objectId": "6210"
+          }
+        ],
+        "customfield_10049": [],
+        "customfield_10160": null,
+        "customfield_10040": null,
+        "customfield_10161": null,
+        "customfield_10041": null,
+        "customfield_10042": null,
+        "customfield_10043": null,
+        "customfield_10044": null,
+        "customfield_10440": null,
+        "customfield_10441": null,
+        "customfield_10045": null,
+        "customfield_10046": null,
+        "customfield_10442": null,
+        "customfield_10168": [],
+        "customfield_10047": null,
+        "customfield_10048": null,
+        "customfield_10159": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10227",
+          "value": "No",
+          "id": "10227"
+        },
+        "customfield_10038": null,
+        "customfield_10039": null,
+        "customfield_10150": null,
+        "customfield_10030": null,
+        "customfield_10151": null,
+        "customfield_10031": {
+          "languageCode": "en",
+          "displayName": "English"
+        },
+        "customfield_10032": null,
+        "customfield_10033": null,
+        "customfield_10034": null,
+        "customfield_10155": {
+          "id": "3000",
+          "name": "Positive"
+        },
+        "customfield_10035": null,
+        "customfield_10156": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10219",
+          "value": "No",
+          "id": "10219"
+        },
+        "customfield_10157": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10222",
+          "value": "No",
+          "id": "10222"
+        },
+        "customfield_10036": null,
+        "customfield_10158": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10226",
+          "value": "No",
+          "id": "10226"
+        },
+        "customfield_10037": null,
+        "customfield_10148": null,
+        "customfield_10027": [],
+        "customfield_10028": null,
+        "customfield_10149": null,
+        "customfield_10029": null,
+        "customfield_10020": null,
+        "customfield_10021": null,
+        "customfield_10022": null,
+        "customfield_10023": null,
+        "customfield_10144": null,
+        "customfield_10145": null,
+        "customfield_10024": null,
+        "customfield_10025": null,
+        "customfield_10026": "Service requests",
+        "customfield_10147": null,
+        "customfield_10016": null,
+        "customfield_10017": null,
+        "customfield_10019": "0|i04b6n:",
+        "customfield_10093": null,
+        "customfield_10094": null,
+        "customfield_10095": null,
+        "customfield_10010": {
+          "_links": {
+            "jiraRest": "https://aweoffice.atlassian.net/rest/api/2/issue/39508",
+            "web": "https://aweoffice.atlassian.net/servicedesk/customer/portal/2/TECH-15673",
+            "agent": "https://aweoffice.atlassian.net/browse/TECH-15673",
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39508"
+          },
+          "requestType": {
+            "_expands": [
+              "field"
+            ],
+            "id": "69",
+            "_links": {
+              "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/servicedesk/2/requesttype/69"
+            },
+            "name": "Workday IT Request",
+            "description": "Request business process updates, Workday configuration changes, Workday security access, etc.",
+            "helpText": "",
+            "defaultName": "Workday IT Request",
+            "issueTypeId": "10052",
+            "serviceDeskId": "2",
+            "portalId": "2",
+            "groupIds": [
+              "1"
+            ],
+            "icon": {
+              "id": "10469",
+              "_links": {
+                "iconUrls": {
+                  "48x48": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10469?size=large",
+                  "24x24": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10469?size=small",
+                  "16x16": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10469?size=xsmall",
+                  "32x32": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10469?size=medium"
+                }
+              }
+            }
+          },
+          "currentStatus": {
+            "status": "Waiting for support",
+            "statusCategory": "INDETERMINATE",
+            "statusDate": {
+              "iso8601": "2025-08-30T11:17:26-0500",
+              "jira": "2025-08-30T11:17:26.222-0500",
+              "friendly": "Saturday 11:17 AM",
+              "epochMillis": 1756570646222
+            }
+          }
+        },
+        "customfield_10098": null,
+        "customfield_10374": null,
+        "customfield_10014": null,
+        "customfield_10015": null,
+        "customfield_10005": null,
+        "customfield_10006": null,
+        "customfield_10007": null,
+        "customfield_10008": null,
+        "customfield_10009": null,
+        "customfield_10407": null,
+        "customfield_10080": [],
+        "customfield_10081": null,
+        "customfield_10082": null,
+        "customfield_10083": null,
+        "customfield_10084": null,
+        "customfield_10085": null,
+        "customfield_10086": null,
+        "customfield_10087": null,
+        "customfield_10242": null,
+        "customfield_10088": null,
+        "customfield_10000": "{}",
+        "customfield_10001": null,
+        "customfield_10089": null,
+        "customfield_10002": [
+          {
+            "id": "13",
+            "name": "Workday",
+            "created": {
+              "iso8601": "2023-09-18T15:37:45-0500",
+              "jira": "2023-09-18T15:37:45.579-0500",
+              "friendly": "18/Sep/23 3:37 PM",
+              "epochMillis": 1695069465579
+            },
+            "_links": {
+              "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/organization/13"
+            },
+            "scimManaged": false
+          }
+        ],
+        "customfield_10003": null,
+        "customfield_10004": null,
+        "customfield_10117": null
+      },
+      "allFields": [
+        "statuscategorychangedate",
+        "customfield_10070",
+        "customfield_10071",
+        "customfield_10473",
+        "fixVersions",
+        "statusCategory",
+        "customfield_10111",
+        "customfield_10079",
+        "resolution",
+        "customfield_10114",
+        "customfield_10105",
+        "customfield_10506",
+        "lastViewed",
+        "customfield_10060",
+        "customfield_10061",
+        "customfield_10062",
+        "customfield_10063",
+        "customfield_10066",
+        "customfield_10100",
+        "priority",
+        "customfield_10068",
+        "customfield_10069",
+        "labels",
+        "timeestimate",
+        "aggregatetimeoriginalestimate",
+        "versions",
+        "issuelinks",
+        "assignee",
+        "status",
+        "components",
+        "customfield_10171",
+        "customfield_10050",
+        "customfield_10172",
+        "customfield_10051",
+        "customfield_10052",
+        "customfield_10173",
+        "customfield_10053",
+        "customfield_10054",
+        "customfield_10055",
+        "customfield_10176",
+        "customfield_10177",
+        "customfield_10059",
+        "customfield_10049",
+        "aggregatetimeestimate",
+        "creator",
+        "subtasks",
+        "customfield_10160",
+        "customfield_10040",
+        "customfield_10161",
+        "customfield_10041",
+        "customfield_10042",
+        "reporter",
+        "customfield_10043",
+        "aggregateprogress",
+        "customfield_10044",
+        "customfield_10440",
+        "customfield_10441",
+        "customfield_10045",
+        "customfield_10046",
+        "customfield_10442",
+        "customfield_10168",
+        "customfield_10047",
+        "customfield_10048",
+        "customfield_10159",
+        "customfield_10038",
+        "customfield_10039",
+        "progress",
+        "votes",
+        "worklog",
+        "issuetype",
+        "timespent",
+        "customfield_10150",
+        "customfield_10030",
+        "customfield_10151",
+        "customfield_10031",
+        "project",
+        "customfield_10032",
+        "customfield_10033",
+        "aggregatetimespent",
+        "customfield_10034",
+        "customfield_10155",
+        "customfield_10035",
+        "customfield_10156",
+        "customfield_10157",
+        "customfield_10036",
+        "customfield_10158",
+        "customfield_10037",
+        "customfield_10148",
+        "customfield_10027",
+        "customfield_10028",
+        "customfield_10149",
+        "customfield_10029",
+        "resolutiondate",
+        "workratio",
+        "watches",
+        "issuerestriction",
+        "created",
+        "customfield_10020",
+        "customfield_10021",
+        "customfield_10022",
+        "customfield_10023",
+        "customfield_10144",
+        "customfield_10145",
+        "customfield_10024",
+        "customfield_10025",
+        "customfield_10026",
+        "customfield_10147",
+        "customfield_10016",
+        "customfield_10017",
+        "customfield_10019",
+        "updated",
+        "customfield_10093",
+        "customfield_10094",
+        "timeoriginalestimate",
+        "customfield_10095",
+        "description",
+        "customfield_10010",
+        "customfield_10098",
+        "customfield_10374",
+        "customfield_10014",
+        "timetracking",
+        "customfield_10015",
+        "customfield_10005",
+        "customfield_10006",
+        "customfield_10007",
+        "security",
+        "customfield_10008",
+        "attachment",
+        "customfield_10009",
+        "customfield_10407",
+        "summary",
+        "customfield_10080",
+        "customfield_10081",
+        "customfield_10082",
+        "customfield_10083",
+        "customfield_10084",
+        "customfield_10085",
+        "customfield_10086",
+        "customfield_10087",
+        "customfield_10242",
+        "customfield_10088",
+        "customfield_10000",
+        "customfield_10001",
+        "customfield_10089",
+        "customfield_10002",
+        "customfield_10003",
+        "customfield_10004",
+        "environment",
+        "customfield_10117",
+        "duedate",
+        "comment"
+      ]
+    },
+    {
+      "key": "TECH-15672",
+      "summary": "Configure Computer",
+      "status": "Open",
+      "statusCategory": "To Do",
+      "created": "2025-08-29T18:53:27.293-0500",
+      "customFields": {
+        "customfield_10070": null,
+        "customfield_10071": null,
+        "customfield_10473": null,
+        "customfield_10111": null,
+        "customfield_10079": [],
+        "customfield_10114": null,
+        "customfield_10105": null,
+        "customfield_10506": null,
+        "customfield_10060": null,
+        "customfield_10061": null,
+        "customfield_10062": null,
+        "customfield_10063": null,
+        "customfield_10066": null,
+        "customfield_10100": null,
+        "customfield_10068": [],
+        "customfield_10069": null,
+        "customfield_10171": null,
+        "customfield_10050": null,
+        "customfield_10172": null,
+        "customfield_10051": null,
+        "customfield_10052": {
+          "id": "6",
+          "name": "Time to first response",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39507/sla/6"
+          },
+          "completedCycles": [],
+          "ongoingCycle": {
+            "startTime": {
+              "iso8601": "2025-08-29T18:53:27-0500",
+              "jira": "2025-08-29T18:53:27.293-0500",
+              "friendly": "Friday 6:53 PM",
+              "epochMillis": 1756511607293
+            },
+            "breachTime": {
+              "iso8601": "2025-09-01T13:00:00-0500",
+              "jira": "2025-09-01T13:00:00.000-0500",
+              "friendly": "Today 1:00 PM",
+              "epochMillis": 1756749600000
+            },
+            "breached": false,
+            "paused": false,
+            "withinCalendarHours": false,
+            "goalDuration": {
+              "millis": 14400000,
+              "friendly": "4h"
+            },
+            "elapsedTime": {
+              "millis": 0,
+              "friendly": "0m"
+            },
+            "remainingTime": {
+              "millis": 14400000,
+              "friendly": "4h"
+            }
+          }
+        },
+        "customfield_10173": null,
+        "customfield_10053": {
+          "id": "7",
+          "name": "Time to close after resolution",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39507/sla/7"
+          },
+          "completedCycles": []
+        },
+        "customfield_10054": {
+          "id": "8",
+          "name": "Time to review normal change",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39507/sla/8"
+          },
+          "completedCycles": []
+        },
+        "customfield_10055": {
+          "id": "5",
+          "name": "Time to resolution",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39507/sla/5"
+          },
+          "completedCycles": [],
+          "ongoingCycle": {
+            "startTime": {
+              "iso8601": "2025-08-29T18:53:27-0500",
+              "jira": "2025-08-29T18:53:27.293-0500",
+              "friendly": "Friday 6:53 PM",
+              "epochMillis": 1756511607293
+            },
+            "breachTime": {
+              "iso8601": "2025-09-01T17:00:00-0500",
+              "jira": "2025-09-01T17:00:00.000-0500",
+              "friendly": "Today 5:00 PM",
+              "epochMillis": 1756764000000
+            },
+            "breached": false,
+            "paused": false,
+            "withinCalendarHours": false,
+            "goalDuration": {
+              "millis": 28800000,
+              "friendly": "8h"
+            },
+            "elapsedTime": {
+              "millis": 0,
+              "friendly": "0m"
+            },
+            "remainingTime": {
+              "millis": 28800000,
+              "friendly": "8h"
+            }
+          }
+        },
+        "customfield_10176": null,
+        "customfield_10177": null,
+        "customfield_10058": null,
+        "customfield_10059": [],
+        "customfield_10049": [],
+        "customfield_10160": null,
+        "customfield_10040": null,
+        "customfield_10161": null,
+        "customfield_10041": null,
+        "customfield_10042": null,
+        "customfield_10043": null,
+        "customfield_10044": null,
+        "customfield_10440": null,
+        "customfield_10441": null,
+        "customfield_10045": null,
+        "customfield_10046": null,
+        "customfield_10442": null,
+        "customfield_10168": [],
+        "customfield_10047": null,
+        "customfield_10048": null,
+        "customfield_10159": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10227",
+          "value": "No",
+          "id": "10227"
+        },
+        "customfield_10038": null,
+        "customfield_10039": null,
+        "customfield_10150": null,
+        "customfield_10030": null,
+        "customfield_10151": null,
+        "customfield_10031": {
+          "languageCode": "en",
+          "displayName": "English"
+        },
+        "customfield_10032": null,
+        "customfield_10033": null,
+        "customfield_10034": null,
+        "customfield_10155": {
+          "id": "2000",
+          "name": "Neutral"
+        },
+        "customfield_10035": null,
+        "customfield_10156": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10219",
+          "value": "No",
+          "id": "10219"
+        },
+        "customfield_10157": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10222",
+          "value": "No",
+          "id": "10222"
+        },
+        "customfield_10036": null,
+        "customfield_10158": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10226",
+          "value": "No",
+          "id": "10226"
+        },
+        "customfield_10037": null,
+        "customfield_10148": null,
+        "customfield_10027": [],
+        "customfield_10028": null,
+        "customfield_10149": null,
+        "customfield_10029": null,
+        "customfield_10020": null,
+        "customfield_10021": null,
+        "customfield_10022": null,
+        "customfield_10023": null,
+        "customfield_10144": null,
+        "customfield_10145": null,
+        "customfield_10024": null,
+        "customfield_10025": null,
+        "customfield_10026": "Service requests",
+        "customfield_10147": null,
+        "customfield_10016": null,
+        "customfield_10017": null,
+        "customfield_10019": "0|i04b6f:",
+        "customfield_10093": null,
+        "customfield_10094": null,
+        "customfield_10095": null,
+        "customfield_10010": {
+          "_links": {
+            "jiraRest": "https://aweoffice.atlassian.net/rest/api/2/issue/39507",
+            "web": "https://aweoffice.atlassian.net/servicedesk/customer/portal/2/TECH-15672",
+            "agent": "https://aweoffice.atlassian.net/browse/TECH-15672",
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39507"
+          },
+          "requestType": {
+            "_expands": [
+              "field"
+            ],
+            "id": "100",
+            "_links": {
+              "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/servicedesk/2/requesttype/100"
+            },
+            "name": "Assets",
+            "description": "For checking assets.",
+            "helpText": "",
+            "defaultName": "Assets",
+            "issueTypeId": "10007",
+            "serviceDeskId": "2",
+            "portalId": "2",
+            "groupIds": [],
+            "icon": {
+              "id": "10470",
+              "_links": {
+                "iconUrls": {
+                  "48x48": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10470?size=large",
+                  "24x24": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10470?size=small",
+                  "16x16": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10470?size=xsmall",
+                  "32x32": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10470?size=medium"
+                }
+              }
+            }
+          },
+          "currentStatus": {
+            "status": "Open",
+            "statusCategory": "NEW",
+            "statusDate": {
+              "iso8601": "2025-08-29T18:53:27-0500",
+              "jira": "2025-08-29T18:53:27.293-0500",
+              "friendly": "Friday 6:53 PM",
+              "epochMillis": 1756511607293
+            }
+          }
+        },
+        "customfield_10098": null,
+        "customfield_10374": null,
+        "customfield_10014": null,
+        "customfield_10015": null,
+        "customfield_10005": null,
+        "customfield_10006": null,
+        "customfield_10007": null,
+        "customfield_10008": null,
+        "customfield_10009": null,
+        "customfield_10407": null,
+        "customfield_10080": [],
+        "customfield_10081": null,
+        "customfield_10082": null,
+        "customfield_10083": null,
+        "customfield_10084": null,
+        "customfield_10085": null,
+        "customfield_10086": null,
+        "customfield_10087": null,
+        "customfield_10242": null,
+        "customfield_10088": null,
+        "customfield_10000": "{}",
+        "customfield_10001": null,
+        "customfield_10089": null,
+        "customfield_10002": [
+          {
+            "id": "14",
+            "name": "Connect atlassian",
+            "created": {
+              "iso8601": "2023-09-20T09:02:02-0500",
+              "jira": "2023-09-20T09:02:02.974-0500",
+              "friendly": "20/Sep/23 9:02 AM",
+              "epochMillis": 1695218522974
+            },
+            "_links": {
+              "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/organization/14"
+            },
+            "scimManaged": false
+          }
+        ],
+        "customfield_10003": null,
+        "customfield_10004": null,
+        "customfield_10117": null
+      },
+      "allFields": [
+        "statuscategorychangedate",
+        "customfield_10070",
+        "customfield_10071",
+        "customfield_10473",
+        "fixVersions",
+        "statusCategory",
+        "customfield_10111",
+        "customfield_10079",
+        "resolution",
+        "customfield_10114",
+        "customfield_10105",
+        "customfield_10506",
+        "lastViewed",
+        "customfield_10060",
+        "customfield_10061",
+        "customfield_10062",
+        "customfield_10063",
+        "customfield_10066",
+        "customfield_10100",
+        "priority",
+        "customfield_10068",
+        "customfield_10069",
+        "labels",
+        "timeestimate",
+        "aggregatetimeoriginalestimate",
+        "versions",
+        "issuelinks",
+        "assignee",
+        "status",
+        "components",
+        "customfield_10171",
+        "customfield_10050",
+        "customfield_10172",
+        "customfield_10051",
+        "customfield_10052",
+        "customfield_10173",
+        "customfield_10053",
+        "customfield_10054",
+        "customfield_10055",
+        "customfield_10176",
+        "customfield_10177",
+        "customfield_10058",
+        "customfield_10059",
+        "customfield_10049",
+        "aggregatetimeestimate",
+        "creator",
+        "subtasks",
+        "customfield_10160",
+        "customfield_10040",
+        "customfield_10161",
+        "customfield_10041",
+        "customfield_10042",
+        "reporter",
+        "customfield_10043",
+        "aggregateprogress",
+        "customfield_10044",
+        "customfield_10440",
+        "customfield_10441",
+        "customfield_10045",
+        "customfield_10046",
+        "customfield_10442",
+        "customfield_10168",
+        "customfield_10047",
+        "customfield_10048",
+        "customfield_10159",
+        "customfield_10038",
+        "customfield_10039",
+        "progress",
+        "votes",
+        "worklog",
+        "issuetype",
+        "timespent",
+        "customfield_10150",
+        "customfield_10030",
+        "customfield_10151",
+        "customfield_10031",
+        "project",
+        "customfield_10032",
+        "customfield_10033",
+        "aggregatetimespent",
+        "customfield_10034",
+        "customfield_10155",
+        "customfield_10035",
+        "customfield_10156",
+        "customfield_10157",
+        "customfield_10036",
+        "customfield_10158",
+        "customfield_10037",
+        "customfield_10148",
+        "customfield_10027",
+        "customfield_10028",
+        "customfield_10149",
+        "customfield_10029",
+        "resolutiondate",
+        "workratio",
+        "watches",
+        "issuerestriction",
+        "created",
+        "customfield_10020",
+        "customfield_10021",
+        "customfield_10022",
+        "customfield_10023",
+        "customfield_10144",
+        "customfield_10145",
+        "customfield_10024",
+        "customfield_10025",
+        "customfield_10026",
+        "customfield_10147",
+        "customfield_10016",
+        "customfield_10017",
+        "customfield_10019",
+        "updated",
+        "customfield_10093",
+        "customfield_10094",
+        "timeoriginalestimate",
+        "customfield_10095",
+        "description",
+        "customfield_10010",
+        "customfield_10098",
+        "customfield_10374",
+        "customfield_10014",
+        "timetracking",
+        "customfield_10015",
+        "customfield_10005",
+        "customfield_10006",
+        "customfield_10007",
+        "security",
+        "customfield_10008",
+        "attachment",
+        "customfield_10009",
+        "customfield_10407",
+        "summary",
+        "customfield_10080",
+        "customfield_10081",
+        "customfield_10082",
+        "customfield_10083",
+        "customfield_10084",
+        "customfield_10085",
+        "customfield_10086",
+        "customfield_10087",
+        "customfield_10242",
+        "customfield_10088",
+        "customfield_10000",
+        "customfield_10001",
+        "customfield_10089",
+        "customfield_10002",
+        "customfield_10003",
+        "customfield_10004",
+        "environment",
+        "customfield_10117",
+        "duedate",
+        "comment"
+      ]
+    },
+    {
+      "key": "TECH-15671",
+      "summary": "New Computer - Jason Reddecliff",
+      "status": "Waiting for support",
+      "statusCategory": "In Progress",
+      "created": "2025-08-29T18:53:23.784-0500",
+      "customFields": {
+        "customfield_10070": null,
+        "customfield_10071": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10130",
+          "value": "Crystal Bridges Museum of American Art and the Momentary",
+          "id": "10130"
+        },
+        "customfield_10473": null,
+        "customfield_10111": null,
+        "customfield_10079": [],
+        "customfield_10114": null,
+        "customfield_10105": null,
+        "customfield_10506": null,
+        "customfield_10060": 0,
+        "customfield_10061": 1,
+        "customfield_10062": 0,
+        "customfield_10063": 1,
+        "customfield_10066": null,
+        "customfield_10100": null,
+        "customfield_10068": [],
+        "customfield_10069": null,
+        "customfield_10171": null,
+        "customfield_10050": null,
+        "customfield_10172": null,
+        "customfield_10051": null,
+        "customfield_10052": {
+          "id": "6",
+          "name": "Time to first response",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39506/sla/6"
+          },
+          "completedCycles": [],
+          "ongoingCycle": {
+            "startTime": {
+              "iso8601": "2025-08-29T18:53:23-0500",
+              "jira": "2025-08-29T18:53:23.784-0500",
+              "friendly": "Friday 6:53 PM",
+              "epochMillis": 1756511603784
+            },
+            "breachTime": {
+              "iso8601": "2025-09-01T13:00:00-0500",
+              "jira": "2025-09-01T13:00:00.000-0500",
+              "friendly": "Today 1:00 PM",
+              "epochMillis": 1756749600000
+            },
+            "breached": false,
+            "paused": false,
+            "withinCalendarHours": false,
+            "goalDuration": {
+              "millis": 14400000,
+              "friendly": "4h"
+            },
+            "elapsedTime": {
+              "millis": 0,
+              "friendly": "0m"
+            },
+            "remainingTime": {
+              "millis": 14400000,
+              "friendly": "4h"
+            }
+          }
+        },
+        "customfield_10173": null,
+        "customfield_10053": {
+          "id": "7",
+          "name": "Time to close after resolution",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39506/sla/7"
+          },
+          "completedCycles": []
+        },
+        "customfield_10054": {
+          "id": "8",
+          "name": "Time to review normal change",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39506/sla/8"
+          },
+          "completedCycles": []
+        },
+        "customfield_10055": {
+          "id": "5",
+          "name": "Time to resolution",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39506/sla/5"
+          },
+          "completedCycles": [],
+          "ongoingCycle": {
+            "startTime": {
+              "iso8601": "2025-08-29T18:53:23-0500",
+              "jira": "2025-08-29T18:53:23.784-0500",
+              "friendly": "Friday 6:53 PM",
+              "epochMillis": 1756511603784
+            },
+            "breachTime": {
+              "iso8601": "2025-09-01T17:00:00-0500",
+              "jira": "2025-09-01T17:00:00.000-0500",
+              "friendly": "Today 5:00 PM",
+              "epochMillis": 1756764000000
+            },
+            "breached": false,
+            "paused": false,
+            "withinCalendarHours": false,
+            "goalDuration": {
+              "millis": 28800000,
+              "friendly": "8h"
+            },
+            "elapsedTime": {
+              "millis": 0,
+              "friendly": "0m"
+            },
+            "remainingTime": {
+              "millis": 28800000,
+              "friendly": "8h"
+            }
+          }
+        },
+        "customfield_10176": null,
+        "customfield_10177": null,
+        "customfield_10059": [
+          {
+            "workspaceId": "d53e8515-5c23-4d2b-9dd5-b144c2bd7c5c",
+            "id": "d53e8515-5c23-4d2b-9dd5-b144c2bd7c5c:1532",
+            "objectId": "1532"
+          }
+        ],
+        "customfield_10049": [],
+        "customfield_10160": null,
+        "customfield_10040": null,
+        "customfield_10161": null,
+        "customfield_10041": null,
+        "customfield_10042": null,
+        "customfield_10043": null,
+        "customfield_10044": null,
+        "customfield_10440": null,
+        "customfield_10441": null,
+        "customfield_10045": null,
+        "customfield_10046": null,
+        "customfield_10442": null,
+        "customfield_10168": [],
+        "customfield_10047": null,
+        "customfield_10048": null,
+        "customfield_10159": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10227",
+          "value": "No",
+          "id": "10227"
+        },
+        "customfield_10038": null,
+        "customfield_10039": null,
+        "customfield_10150": null,
+        "customfield_10030": null,
+        "customfield_10151": null,
+        "customfield_10031": {
+          "languageCode": "en",
+          "displayName": "English"
+        },
+        "customfield_10032": null,
+        "customfield_10033": null,
+        "customfield_10034": null,
+        "customfield_10155": {
+          "id": "2000",
+          "name": "Neutral"
+        },
+        "customfield_10035": null,
+        "customfield_10156": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10219",
+          "value": "No",
+          "id": "10219"
+        },
+        "customfield_10157": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10222",
+          "value": "No",
+          "id": "10222"
+        },
+        "customfield_10036": null,
+        "customfield_10158": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10226",
+          "value": "No",
+          "id": "10226"
+        },
+        "customfield_10037": null,
+        "customfield_10148": null,
+        "customfield_10027": [],
+        "customfield_10028": null,
+        "customfield_10149": null,
+        "customfield_10029": null,
+        "customfield_10020": null,
+        "customfield_10021": null,
+        "customfield_10022": null,
+        "customfield_10023": null,
+        "customfield_10144": null,
+        "customfield_10145": null,
+        "customfield_10024": null,
+        "customfield_10025": null,
+        "customfield_10026": "Service requests",
+        "customfield_10147": null,
+        "customfield_10016": null,
+        "customfield_10017": null,
+        "customfield_10019": "0|i04b67:",
+        "customfield_10093": null,
+        "customfield_10094": null,
+        "customfield_10095": null,
+        "customfield_10010": {
+          "_links": {
+            "jiraRest": "https://aweoffice.atlassian.net/rest/api/2/issue/39506",
+            "web": "https://aweoffice.atlassian.net/servicedesk/customer/portal/2/TECH-15671",
+            "agent": "https://aweoffice.atlassian.net/browse/TECH-15671",
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39506"
+          },
+          "requestType": {
+            "_expands": [
+              "field"
+            ],
+            "id": "54",
+            "_links": {
+              "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/servicedesk/2/requesttype/54"
+            },
+            "name": "New Computer",
+            "description": "Request new computer.  Requires approval.",
+            "helpText": "Please complete this form to get started with your new computer.",
+            "defaultName": "New Computer",
+            "issueTypeId": "10003",
+            "serviceDeskId": "2",
+            "portalId": "2",
+            "groupIds": [
+              "1"
+            ],
+            "icon": {
+              "id": "10470",
+              "_links": {
+                "iconUrls": {
+                  "48x48": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10470?size=large",
+                  "24x24": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10470?size=small",
+                  "16x16": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10470?size=xsmall",
+                  "32x32": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10470?size=medium"
+                }
+              }
+            }
+          },
+          "currentStatus": {
+            "status": "Waiting for support",
+            "statusCategory": "INDETERMINATE",
+            "statusDate": {
+              "iso8601": "2025-08-29T18:53:23-0500",
+              "jira": "2025-08-29T18:53:23.784-0500",
+              "friendly": "Friday 6:53 PM",
+              "epochMillis": 1756511603784
+            }
+          }
+        },
+        "customfield_10098": null,
+        "customfield_10374": null,
+        "customfield_10014": null,
+        "customfield_10015": null,
+        "customfield_10005": null,
+        "customfield_10006": null,
+        "customfield_10007": null,
+        "customfield_10008": null,
+        "customfield_10009": null,
+        "customfield_10407": null,
+        "customfield_10080": [],
+        "customfield_10081": null,
+        "customfield_10082": null,
+        "customfield_10083": null,
+        "customfield_10084": null,
+        "customfield_10085": null,
+        "customfield_10086": null,
+        "customfield_10087": null,
+        "customfield_10242": null,
+        "customfield_10088": null,
+        "customfield_10000": "{}",
+        "customfield_10001": null,
+        "customfield_10089": null,
+        "customfield_10002": [
+          {
+            "id": "5",
+            "name": "CB",
+            "_links": {
+              "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/organization/5"
+            },
+            "scimManaged": false
+          }
+        ],
+        "customfield_10003": null,
+        "customfield_10004": null,
+        "customfield_10117": null
+      },
+      "allFields": [
+        "statuscategorychangedate",
+        "customfield_10070",
+        "customfield_10071",
+        "customfield_10473",
+        "fixVersions",
+        "statusCategory",
+        "customfield_10111",
+        "customfield_10079",
+        "resolution",
+        "customfield_10114",
+        "customfield_10105",
+        "customfield_10506",
+        "lastViewed",
+        "customfield_10060",
+        "customfield_10061",
+        "customfield_10062",
+        "customfield_10063",
+        "customfield_10066",
+        "customfield_10100",
+        "priority",
+        "customfield_10068",
+        "customfield_10069",
+        "labels",
+        "timeestimate",
+        "aggregatetimeoriginalestimate",
+        "versions",
+        "issuelinks",
+        "assignee",
+        "status",
+        "components",
+        "customfield_10171",
+        "customfield_10050",
+        "customfield_10172",
+        "customfield_10051",
+        "customfield_10052",
+        "customfield_10173",
+        "customfield_10053",
+        "customfield_10054",
+        "customfield_10055",
+        "customfield_10176",
+        "customfield_10177",
+        "customfield_10059",
+        "customfield_10049",
+        "aggregatetimeestimate",
+        "creator",
+        "subtasks",
+        "customfield_10160",
+        "customfield_10040",
+        "customfield_10161",
+        "customfield_10041",
+        "customfield_10042",
+        "reporter",
+        "customfield_10043",
+        "aggregateprogress",
+        "customfield_10044",
+        "customfield_10440",
+        "customfield_10441",
+        "customfield_10045",
+        "customfield_10046",
+        "customfield_10442",
+        "customfield_10168",
+        "customfield_10047",
+        "customfield_10048",
+        "customfield_10159",
+        "customfield_10038",
+        "customfield_10039",
+        "progress",
+        "votes",
+        "worklog",
+        "issuetype",
+        "timespent",
+        "customfield_10150",
+        "customfield_10030",
+        "customfield_10151",
+        "customfield_10031",
+        "project",
+        "customfield_10032",
+        "customfield_10033",
+        "aggregatetimespent",
+        "customfield_10034",
+        "customfield_10155",
+        "customfield_10035",
+        "customfield_10156",
+        "customfield_10157",
+        "customfield_10036",
+        "customfield_10158",
+        "customfield_10037",
+        "customfield_10148",
+        "customfield_10027",
+        "customfield_10028",
+        "customfield_10149",
+        "customfield_10029",
+        "resolutiondate",
+        "workratio",
+        "watches",
+        "issuerestriction",
+        "created",
+        "customfield_10020",
+        "customfield_10021",
+        "customfield_10022",
+        "customfield_10023",
+        "customfield_10144",
+        "customfield_10145",
+        "customfield_10024",
+        "customfield_10025",
+        "customfield_10026",
+        "customfield_10147",
+        "customfield_10016",
+        "customfield_10017",
+        "customfield_10019",
+        "updated",
+        "customfield_10093",
+        "customfield_10094",
+        "timeoriginalestimate",
+        "customfield_10095",
+        "description",
+        "customfield_10010",
+        "customfield_10098",
+        "customfield_10374",
+        "customfield_10014",
+        "timetracking",
+        "customfield_10015",
+        "customfield_10005",
+        "customfield_10006",
+        "customfield_10007",
+        "security",
+        "customfield_10008",
+        "attachment",
+        "customfield_10009",
+        "customfield_10407",
+        "summary",
+        "customfield_10080",
+        "customfield_10081",
+        "customfield_10082",
+        "customfield_10083",
+        "customfield_10084",
+        "customfield_10085",
+        "customfield_10086",
+        "customfield_10087",
+        "customfield_10242",
+        "customfield_10088",
+        "customfield_10000",
+        "customfield_10001",
+        "customfield_10089",
+        "customfield_10002",
+        "customfield_10003",
+        "customfield_10004",
+        "environment",
+        "customfield_10117",
+        "duedate",
+        "comment"
+      ]
+    },
+    {
+      "key": "TECH-15670",
+      "summary": "Sam Collison",
+      "status": "Waiting for support",
+      "statusCategory": "In Progress",
+      "created": "2025-08-29T18:50:08.283-0500",
+      "customFields": {
+        "customfield_10070": null,
+        "customfield_10071": null,
+        "customfield_10473": null,
+        "customfield_10111": null,
+        "customfield_10079": [],
+        "customfield_10114": null,
+        "customfield_10105": null,
+        "customfield_10506": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/11050",
+          "value": "5 - Low: General Break/Fix or security inquiries. Operational functionality questions should be addressed with the appropriate department prior to entering a ticket.",
+          "id": "11050"
+        },
+        "customfield_10060": null,
+        "customfield_10061": null,
+        "customfield_10062": null,
+        "customfield_10063": null,
+        "customfield_10066": null,
+        "customfield_10100": null,
+        "customfield_10068": [],
+        "customfield_10069": null,
+        "customfield_10171": null,
+        "customfield_10050": null,
+        "customfield_10172": null,
+        "customfield_10051": null,
+        "customfield_10052": {
+          "id": "6",
+          "name": "Time to first response",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39505/sla/6"
+          },
+          "completedCycles": [],
+          "ongoingCycle": {
+            "startTime": {
+              "iso8601": "2025-08-29T18:50:08-0500",
+              "jira": "2025-08-29T18:50:08.283-0500",
+              "friendly": "Friday 6:50 PM",
+              "epochMillis": 1756511408283
+            },
+            "breachTime": {
+              "iso8601": "2025-09-01T13:00:00-0500",
+              "jira": "2025-09-01T13:00:00.000-0500",
+              "friendly": "Today 1:00 PM",
+              "epochMillis": 1756749600000
+            },
+            "breached": false,
+            "paused": false,
+            "withinCalendarHours": false,
+            "goalDuration": {
+              "millis": 14400000,
+              "friendly": "4h"
+            },
+            "elapsedTime": {
+              "millis": 0,
+              "friendly": "0m"
+            },
+            "remainingTime": {
+              "millis": 14400000,
+              "friendly": "4h"
+            }
+          }
+        },
+        "customfield_10173": null,
+        "customfield_10053": {
+          "id": "7",
+          "name": "Time to close after resolution",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39505/sla/7"
+          },
+          "completedCycles": []
+        },
+        "customfield_10054": {
+          "id": "8",
+          "name": "Time to review normal change",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39505/sla/8"
+          },
+          "completedCycles": []
+        },
+        "customfield_10055": {
+          "id": "5",
+          "name": "Time to resolution",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39505/sla/5"
+          },
+          "completedCycles": [],
+          "ongoingCycle": {
+            "startTime": {
+              "iso8601": "2025-08-29T18:50:08-0500",
+              "jira": "2025-08-29T18:50:08.283-0500",
+              "friendly": "Friday 6:50 PM",
+              "epochMillis": 1756511408283
+            },
+            "breachTime": {
+              "iso8601": "2025-09-01T17:00:00-0500",
+              "jira": "2025-09-01T17:00:00.000-0500",
+              "friendly": "Today 5:00 PM",
+              "epochMillis": 1756764000000
+            },
+            "breached": false,
+            "paused": false,
+            "withinCalendarHours": false,
+            "goalDuration": {
+              "millis": 28800000,
+              "friendly": "8h"
+            },
+            "elapsedTime": {
+              "millis": 0,
+              "friendly": "0m"
+            },
+            "remainingTime": {
+              "millis": 28800000,
+              "friendly": "8h"
+            }
+          }
+        },
+        "customfield_10176": null,
+        "customfield_10177": null,
+        "customfield_10059": [
+          {
+            "workspaceId": "d53e8515-5c23-4d2b-9dd5-b144c2bd7c5c",
+            "id": "d53e8515-5c23-4d2b-9dd5-b144c2bd7c5c:1532",
+            "objectId": "1532"
+          }
+        ],
+        "customfield_10049": [],
+        "customfield_10160": null,
+        "customfield_10040": null,
+        "customfield_10161": null,
+        "customfield_10041": null,
+        "customfield_10042": null,
+        "customfield_10043": null,
+        "customfield_10044": null,
+        "customfield_10440": null,
+        "customfield_10441": null,
+        "customfield_10045": null,
+        "customfield_10046": null,
+        "customfield_10442": null,
+        "customfield_10168": [],
+        "customfield_10047": null,
+        "customfield_10048": null,
+        "customfield_10159": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10227",
+          "value": "No",
+          "id": "10227"
+        },
+        "customfield_10038": null,
+        "customfield_10039": null,
+        "customfield_10150": null,
+        "customfield_10030": null,
+        "customfield_10151": null,
+        "customfield_10031": {
+          "languageCode": "en",
+          "displayName": "English"
+        },
+        "customfield_10032": null,
+        "customfield_10033": null,
+        "customfield_10034": null,
+        "customfield_10155": {
+          "id": "3000",
+          "name": "Positive"
+        },
+        "customfield_10035": null,
+        "customfield_10156": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10219",
+          "value": "No",
+          "id": "10219"
+        },
+        "customfield_10157": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10222",
+          "value": "No",
+          "id": "10222"
+        },
+        "customfield_10036": null,
+        "customfield_10158": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10226",
+          "value": "No",
+          "id": "10226"
+        },
+        "customfield_10037": null,
+        "customfield_10148": null,
+        "customfield_10027": [],
+        "customfield_10028": null,
+        "customfield_10149": null,
+        "customfield_10029": null,
+        "customfield_10020": null,
+        "customfield_10021": null,
+        "customfield_10022": null,
+        "customfield_10023": null,
+        "customfield_10144": null,
+        "customfield_10145": null,
+        "customfield_10024": null,
+        "customfield_10025": null,
+        "customfield_10026": "Service requests",
+        "customfield_10147": null,
+        "customfield_10016": null,
+        "customfield_10017": null,
+        "customfield_10019": "0|i04b5z:",
+        "customfield_10093": null,
+        "customfield_10094": null,
+        "customfield_10095": null,
+        "customfield_10010": {
+          "_links": {
+            "jiraRest": "https://aweoffice.atlassian.net/rest/api/2/issue/39505",
+            "web": "https://aweoffice.atlassian.net/servicedesk/customer/portal/2/TECH-15670",
+            "agent": "https://aweoffice.atlassian.net/browse/TECH-15670",
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39505"
+          },
+          "requestType": {
+            "_expands": [
+              "field"
+            ],
+            "id": "69",
+            "_links": {
+              "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/servicedesk/2/requesttype/69"
+            },
+            "name": "Workday IT Request",
+            "description": "Request business process updates, Workday configuration changes, Workday security access, etc.",
+            "helpText": "",
+            "defaultName": "Workday IT Request",
+            "issueTypeId": "10052",
+            "serviceDeskId": "2",
+            "portalId": "2",
+            "groupIds": [
+              "1"
+            ],
+            "icon": {
+              "id": "10469",
+              "_links": {
+                "iconUrls": {
+                  "48x48": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10469?size=large",
+                  "24x24": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10469?size=small",
+                  "16x16": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10469?size=xsmall",
+                  "32x32": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10469?size=medium"
+                }
+              }
+            }
+          },
+          "currentStatus": {
+            "status": "Waiting for support",
+            "statusCategory": "INDETERMINATE",
+            "statusDate": {
+              "iso8601": "2025-08-29T18:50:08-0500",
+              "jira": "2025-08-29T18:50:08.283-0500",
+              "friendly": "Friday 6:50 PM",
+              "epochMillis": 1756511408283
+            }
+          }
+        },
+        "customfield_10098": null,
+        "customfield_10374": null,
+        "customfield_10014": null,
+        "customfield_10015": null,
+        "customfield_10005": null,
+        "customfield_10006": null,
+        "customfield_10007": null,
+        "customfield_10008": null,
+        "customfield_10009": null,
+        "customfield_10407": null,
+        "customfield_10080": [],
+        "customfield_10081": null,
+        "customfield_10082": null,
+        "customfield_10083": null,
+        "customfield_10084": null,
+        "customfield_10085": null,
+        "customfield_10086": null,
+        "customfield_10087": null,
+        "customfield_10242": null,
+        "customfield_10088": null,
+        "customfield_10000": "{}",
+        "customfield_10001": null,
+        "customfield_10089": null,
+        "customfield_10002": [
+          {
+            "id": "5",
+            "name": "CB",
+            "_links": {
+              "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/organization/5"
+            },
+            "scimManaged": false
+          }
+        ],
+        "customfield_10003": null,
+        "customfield_10004": null,
+        "customfield_10117": null
+      },
+      "allFields": [
+        "statuscategorychangedate",
+        "customfield_10070",
+        "customfield_10071",
+        "customfield_10473",
+        "fixVersions",
+        "statusCategory",
+        "customfield_10111",
+        "customfield_10079",
+        "resolution",
+        "customfield_10114",
+        "customfield_10105",
+        "customfield_10506",
+        "lastViewed",
+        "customfield_10060",
+        "customfield_10061",
+        "customfield_10062",
+        "customfield_10063",
+        "customfield_10066",
+        "customfield_10100",
+        "priority",
+        "customfield_10068",
+        "customfield_10069",
+        "labels",
+        "timeestimate",
+        "aggregatetimeoriginalestimate",
+        "versions",
+        "issuelinks",
+        "assignee",
+        "status",
+        "components",
+        "customfield_10171",
+        "customfield_10050",
+        "customfield_10172",
+        "customfield_10051",
+        "customfield_10052",
+        "customfield_10173",
+        "customfield_10053",
+        "customfield_10054",
+        "customfield_10055",
+        "customfield_10176",
+        "customfield_10177",
+        "customfield_10059",
+        "customfield_10049",
+        "aggregatetimeestimate",
+        "creator",
+        "subtasks",
+        "customfield_10160",
+        "customfield_10040",
+        "customfield_10161",
+        "customfield_10041",
+        "customfield_10042",
+        "reporter",
+        "customfield_10043",
+        "aggregateprogress",
+        "customfield_10044",
+        "customfield_10440",
+        "customfield_10441",
+        "customfield_10045",
+        "customfield_10046",
+        "customfield_10442",
+        "customfield_10168",
+        "customfield_10047",
+        "customfield_10048",
+        "customfield_10159",
+        "customfield_10038",
+        "customfield_10039",
+        "progress",
+        "votes",
+        "worklog",
+        "issuetype",
+        "timespent",
+        "customfield_10150",
+        "customfield_10030",
+        "customfield_10151",
+        "customfield_10031",
+        "project",
+        "customfield_10032",
+        "customfield_10033",
+        "aggregatetimespent",
+        "customfield_10034",
+        "customfield_10155",
+        "customfield_10035",
+        "customfield_10156",
+        "customfield_10157",
+        "customfield_10036",
+        "customfield_10158",
+        "customfield_10037",
+        "customfield_10148",
+        "customfield_10027",
+        "customfield_10028",
+        "customfield_10149",
+        "customfield_10029",
+        "resolutiondate",
+        "workratio",
+        "watches",
+        "issuerestriction",
+        "created",
+        "customfield_10020",
+        "customfield_10021",
+        "customfield_10022",
+        "customfield_10023",
+        "customfield_10144",
+        "customfield_10145",
+        "customfield_10024",
+        "customfield_10025",
+        "customfield_10026",
+        "customfield_10147",
+        "customfield_10016",
+        "customfield_10017",
+        "customfield_10019",
+        "updated",
+        "customfield_10093",
+        "customfield_10094",
+        "timeoriginalestimate",
+        "customfield_10095",
+        "description",
+        "customfield_10010",
+        "customfield_10098",
+        "customfield_10374",
+        "customfield_10014",
+        "timetracking",
+        "customfield_10015",
+        "customfield_10005",
+        "customfield_10006",
+        "customfield_10007",
+        "security",
+        "customfield_10008",
+        "attachment",
+        "customfield_10009",
+        "customfield_10407",
+        "summary",
+        "customfield_10080",
+        "customfield_10081",
+        "customfield_10082",
+        "customfield_10083",
+        "customfield_10084",
+        "customfield_10085",
+        "customfield_10086",
+        "customfield_10087",
+        "customfield_10242",
+        "customfield_10088",
+        "customfield_10000",
+        "customfield_10001",
+        "customfield_10089",
+        "customfield_10002",
+        "customfield_10003",
+        "customfield_10004",
+        "environment",
+        "customfield_10117",
+        "duedate",
+        "comment"
+      ]
+    },
+    {
+      "key": "TECH-15669",
+      "summary": "New Employee - Rose Robinson",
+      "status": "Waiting for support",
+      "statusCategory": "In Progress",
+      "created": "2025-08-29T18:47:56.763-0500",
+      "customFields": {
+        "customfield_10070": null,
+        "customfield_10071": null,
+        "customfield_10473": null,
+        "customfield_10111": null,
+        "customfield_10079": [],
+        "customfield_10114": null,
+        "customfield_10105": null,
+        "customfield_10506": null,
+        "customfield_10060": 0,
+        "customfield_10061": 1,
+        "customfield_10062": 0,
+        "customfield_10063": 1,
+        "customfield_10066": null,
+        "customfield_10100": "850",
+        "customfield_10068": [],
+        "customfield_10069": null,
+        "customfield_10171": null,
+        "customfield_10050": null,
+        "customfield_10172": null,
+        "customfield_10051": null,
+        "customfield_10052": {
+          "id": "6",
+          "name": "Time to first response",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39504/sla/6"
+          },
+          "completedCycles": [],
+          "ongoingCycle": {
+            "startTime": {
+              "iso8601": "2025-08-29T18:47:56-0500",
+              "jira": "2025-08-29T18:47:56.763-0500",
+              "friendly": "Friday 6:47 PM",
+              "epochMillis": 1756511276763
+            },
+            "breachTime": {
+              "iso8601": "2025-09-01T13:00:00-0500",
+              "jira": "2025-09-01T13:00:00.000-0500",
+              "friendly": "Today 1:00 PM",
+              "epochMillis": 1756749600000
+            },
+            "breached": false,
+            "paused": false,
+            "withinCalendarHours": false,
+            "goalDuration": {
+              "millis": 14400000,
+              "friendly": "4h"
+            },
+            "elapsedTime": {
+              "millis": 0,
+              "friendly": "0m"
+            },
+            "remainingTime": {
+              "millis": 14400000,
+              "friendly": "4h"
+            }
+          }
+        },
+        "customfield_10173": null,
+        "customfield_10053": {
+          "id": "7",
+          "name": "Time to close after resolution",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39504/sla/7"
+          },
+          "completedCycles": []
+        },
+        "customfield_10054": {
+          "id": "8",
+          "name": "Time to review normal change",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39504/sla/8"
+          },
+          "completedCycles": []
+        },
+        "customfield_10055": {
+          "id": "5",
+          "name": "Time to resolution",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39504/sla/5"
+          },
+          "completedCycles": [],
+          "ongoingCycle": {
+            "startTime": {
+              "iso8601": "2025-08-29T18:47:56-0500",
+              "jira": "2025-08-29T18:47:56.763-0500",
+              "friendly": "Friday 6:47 PM",
+              "epochMillis": 1756511276763
+            },
+            "breachTime": {
+              "iso8601": "2025-09-01T17:00:00-0500",
+              "jira": "2025-09-01T17:00:00.000-0500",
+              "friendly": "Today 5:00 PM",
+              "epochMillis": 1756764000000
+            },
+            "breached": false,
+            "paused": false,
+            "withinCalendarHours": false,
+            "goalDuration": {
+              "millis": 28800000,
+              "friendly": "8h"
+            },
+            "elapsedTime": {
+              "millis": 0,
+              "friendly": "0m"
+            },
+            "remainingTime": {
+              "millis": 28800000,
+              "friendly": "8h"
+            }
+          }
+        },
+        "customfield_10176": null,
+        "customfield_10177": null,
+        "customfield_10059": [
+          {
+            "workspaceId": "d53e8515-5c23-4d2b-9dd5-b144c2bd7c5c",
+            "id": "d53e8515-5c23-4d2b-9dd5-b144c2bd7c5c:1532",
+            "objectId": "1532"
+          }
+        ],
+        "customfield_10049": [],
+        "customfield_10160": null,
+        "customfield_10040": null,
+        "customfield_10161": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10233",
+          "value": "No device needed",
+          "id": "10233"
+        },
+        "customfield_10041": null,
+        "customfield_10042": null,
+        "customfield_10043": null,
+        "customfield_10044": null,
+        "customfield_10440": null,
+        "customfield_10441": null,
+        "customfield_10045": null,
+        "customfield_10046": null,
+        "customfield_10442": null,
+        "customfield_10168": [],
+        "customfield_10047": null,
+        "customfield_10048": null,
+        "customfield_10159": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10229",
+          "value": "Not Needed",
+          "id": "10229"
+        },
+        "customfield_10038": null,
+        "customfield_10039": null,
+        "customfield_10150": null,
+        "customfield_10030": null,
+        "customfield_10151": null,
+        "customfield_10031": {
+          "languageCode": "en",
+          "displayName": "English"
+        },
+        "customfield_10032": null,
+        "customfield_10033": null,
+        "customfield_10034": null,
+        "customfield_10155": {
+          "id": "3000",
+          "name": "Positive"
+        },
+        "customfield_10035": null,
+        "customfield_10156": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10221",
+          "value": "Not needed",
+          "id": "10221"
+        },
+        "customfield_10157": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10224",
+          "value": "Not needed",
+          "id": "10224"
+        },
+        "customfield_10036": null,
+        "customfield_10158": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10226",
+          "value": "No",
+          "id": "10226"
+        },
+        "customfield_10037": null,
+        "customfield_10148": null,
+        "customfield_10027": [],
+        "customfield_10028": null,
+        "customfield_10149": null,
+        "customfield_10029": null,
+        "customfield_10020": null,
+        "customfield_10021": null,
+        "customfield_10022": null,
+        "customfield_10023": null,
+        "customfield_10144": null,
+        "customfield_10145": null,
+        "customfield_10024": null,
+        "customfield_10025": null,
+        "customfield_10026": "Service requests",
+        "customfield_10147": null,
+        "customfield_10016": null,
+        "customfield_10017": null,
+        "customfield_10019": "0|i04b5r:",
+        "customfield_10093": "Rose Robinson",
+        "customfield_10094": null,
+        "customfield_10095": null,
+        "customfield_10010": {
+          "_links": {
+            "jiraRest": "https://aweoffice.atlassian.net/rest/api/2/issue/39504",
+            "web": "https://aweoffice.atlassian.net/servicedesk/customer/portal/2/TECH-15669",
+            "agent": "https://aweoffice.atlassian.net/browse/TECH-15669",
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39504"
+          },
+          "requestType": {
+            "_expands": [
+              "field"
+            ],
+            "id": "53",
+            "_links": {
+              "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/servicedesk/2/requesttype/53"
+            },
+            "name": "Onboard new employees",
+            "description": "Request technology needs for new employees.",
+            "helpText": "",
+            "defaultName": "Onboard new employees",
+            "issueTypeId": "10003",
+            "serviceDeskId": "2",
+            "portalId": "2",
+            "groupIds": [
+              "1"
+            ],
+            "icon": {
+              "id": "10517",
+              "_links": {
+                "iconUrls": {
+                  "48x48": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10517?size=large",
+                  "24x24": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10517?size=small",
+                  "16x16": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10517?size=xsmall",
+                  "32x32": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10517?size=medium"
+                }
+              }
+            }
+          },
+          "currentStatus": {
+            "status": "Waiting for support",
+            "statusCategory": "INDETERMINATE",
+            "statusDate": {
+              "iso8601": "2025-08-29T18:47:56-0500",
+              "jira": "2025-08-29T18:47:56.763-0500",
+              "friendly": "Friday 6:47 PM",
+              "epochMillis": 1756511276763
+            }
+          }
+        },
+        "customfield_10098": "Jason Reddecliff",
+        "customfield_10374": null,
+        "customfield_10014": null,
+        "customfield_10015": null,
+        "customfield_10005": null,
+        "customfield_10006": null,
+        "customfield_10007": null,
+        "customfield_10008": null,
+        "customfield_10009": null,
+        "customfield_10407": null,
+        "customfield_10080": [],
+        "customfield_10081": null,
+        "customfield_10082": null,
+        "customfield_10083": "Tower Bar",
+        "customfield_10084": null,
+        "customfield_10085": "Cocktail Server",
+        "customfield_10086": null,
+        "customfield_10087": null,
+        "customfield_10242": null,
+        "customfield_10088": null,
+        "customfield_10000": "{}",
+        "customfield_10001": null,
+        "customfield_10089": null,
+        "customfield_10002": [
+          {
+            "id": "5",
+            "name": "CB",
+            "_links": {
+              "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/organization/5"
+            },
+            "scimManaged": false
+          }
+        ],
+        "customfield_10003": null,
+        "customfield_10004": null,
+        "customfield_10117": null
+      },
+      "allFields": [
+        "statuscategorychangedate",
+        "customfield_10070",
+        "customfield_10071",
+        "customfield_10473",
+        "fixVersions",
+        "statusCategory",
+        "customfield_10111",
+        "customfield_10079",
+        "resolution",
+        "customfield_10114",
+        "customfield_10105",
+        "customfield_10506",
+        "lastViewed",
+        "customfield_10060",
+        "customfield_10061",
+        "customfield_10062",
+        "customfield_10063",
+        "customfield_10066",
+        "customfield_10100",
+        "priority",
+        "customfield_10068",
+        "customfield_10069",
+        "labels",
+        "timeestimate",
+        "aggregatetimeoriginalestimate",
+        "versions",
+        "issuelinks",
+        "assignee",
+        "status",
+        "components",
+        "customfield_10171",
+        "customfield_10050",
+        "customfield_10172",
+        "customfield_10051",
+        "customfield_10052",
+        "customfield_10173",
+        "customfield_10053",
+        "customfield_10054",
+        "customfield_10055",
+        "customfield_10176",
+        "customfield_10177",
+        "customfield_10059",
+        "customfield_10049",
+        "aggregatetimeestimate",
+        "creator",
+        "subtasks",
+        "customfield_10160",
+        "customfield_10040",
+        "customfield_10161",
+        "customfield_10041",
+        "customfield_10042",
+        "reporter",
+        "customfield_10043",
+        "aggregateprogress",
+        "customfield_10044",
+        "customfield_10440",
+        "customfield_10441",
+        "customfield_10045",
+        "customfield_10046",
+        "customfield_10442",
+        "customfield_10168",
+        "customfield_10047",
+        "customfield_10048",
+        "customfield_10159",
+        "customfield_10038",
+        "customfield_10039",
+        "progress",
+        "votes",
+        "worklog",
+        "issuetype",
+        "timespent",
+        "customfield_10150",
+        "customfield_10030",
+        "customfield_10151",
+        "customfield_10031",
+        "project",
+        "customfield_10032",
+        "customfield_10033",
+        "aggregatetimespent",
+        "customfield_10034",
+        "customfield_10155",
+        "customfield_10035",
+        "customfield_10156",
+        "customfield_10157",
+        "customfield_10036",
+        "customfield_10158",
+        "customfield_10037",
+        "customfield_10148",
+        "customfield_10027",
+        "customfield_10028",
+        "customfield_10149",
+        "customfield_10029",
+        "resolutiondate",
+        "workratio",
+        "watches",
+        "issuerestriction",
+        "created",
+        "customfield_10020",
+        "customfield_10021",
+        "customfield_10022",
+        "customfield_10023",
+        "customfield_10144",
+        "customfield_10145",
+        "customfield_10024",
+        "customfield_10025",
+        "customfield_10026",
+        "customfield_10147",
+        "customfield_10016",
+        "customfield_10017",
+        "customfield_10019",
+        "updated",
+        "customfield_10093",
+        "customfield_10094",
+        "timeoriginalestimate",
+        "customfield_10095",
+        "description",
+        "customfield_10010",
+        "customfield_10098",
+        "customfield_10374",
+        "customfield_10014",
+        "timetracking",
+        "customfield_10015",
+        "customfield_10005",
+        "customfield_10006",
+        "customfield_10007",
+        "security",
+        "customfield_10008",
+        "attachment",
+        "customfield_10009",
+        "customfield_10407",
+        "summary",
+        "customfield_10080",
+        "customfield_10081",
+        "customfield_10082",
+        "customfield_10083",
+        "customfield_10084",
+        "customfield_10085",
+        "customfield_10086",
+        "customfield_10087",
+        "customfield_10242",
+        "customfield_10088",
+        "customfield_10000",
+        "customfield_10001",
+        "customfield_10089",
+        "customfield_10002",
+        "customfield_10003",
+        "customfield_10004",
+        "environment",
+        "customfield_10117",
+        "duedate",
+        "comment"
+      ]
+    },
+    {
+      "key": "TECH-15668",
+      "summary": "New Employee - Jewel Summers",
+      "status": "Waiting for support",
+      "statusCategory": "In Progress",
+      "created": "2025-08-29T18:46:23.548-0500",
+      "customFields": {
+        "customfield_10070": null,
+        "customfield_10071": null,
+        "customfield_10473": null,
+        "customfield_10111": null,
+        "customfield_10079": [],
+        "customfield_10114": null,
+        "customfield_10105": null,
+        "customfield_10506": null,
+        "customfield_10060": 0,
+        "customfield_10061": 1,
+        "customfield_10062": 0,
+        "customfield_10063": 1,
+        "customfield_10066": null,
+        "customfield_10100": "850",
+        "customfield_10068": [],
+        "customfield_10069": null,
+        "customfield_10171": null,
+        "customfield_10050": null,
+        "customfield_10172": null,
+        "customfield_10051": null,
+        "customfield_10052": {
+          "id": "6",
+          "name": "Time to first response",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39503/sla/6"
+          },
+          "completedCycles": [],
+          "ongoingCycle": {
+            "startTime": {
+              "iso8601": "2025-08-29T18:46:23-0500",
+              "jira": "2025-08-29T18:46:23.548-0500",
+              "friendly": "Friday 6:46 PM",
+              "epochMillis": 1756511183548
+            },
+            "breachTime": {
+              "iso8601": "2025-09-01T13:00:00-0500",
+              "jira": "2025-09-01T13:00:00.000-0500",
+              "friendly": "Today 1:00 PM",
+              "epochMillis": 1756749600000
+            },
+            "breached": false,
+            "paused": false,
+            "withinCalendarHours": false,
+            "goalDuration": {
+              "millis": 14400000,
+              "friendly": "4h"
+            },
+            "elapsedTime": {
+              "millis": 0,
+              "friendly": "0m"
+            },
+            "remainingTime": {
+              "millis": 14400000,
+              "friendly": "4h"
+            }
+          }
+        },
+        "customfield_10173": null,
+        "customfield_10053": {
+          "id": "7",
+          "name": "Time to close after resolution",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39503/sla/7"
+          },
+          "completedCycles": []
+        },
+        "customfield_10054": {
+          "id": "8",
+          "name": "Time to review normal change",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39503/sla/8"
+          },
+          "completedCycles": []
+        },
+        "customfield_10055": {
+          "id": "5",
+          "name": "Time to resolution",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39503/sla/5"
+          },
+          "completedCycles": [],
+          "ongoingCycle": {
+            "startTime": {
+              "iso8601": "2025-08-29T18:46:23-0500",
+              "jira": "2025-08-29T18:46:23.548-0500",
+              "friendly": "Friday 6:46 PM",
+              "epochMillis": 1756511183548
+            },
+            "breachTime": {
+              "iso8601": "2025-09-01T17:00:00-0500",
+              "jira": "2025-09-01T17:00:00.000-0500",
+              "friendly": "Today 5:00 PM",
+              "epochMillis": 1756764000000
+            },
+            "breached": false,
+            "paused": false,
+            "withinCalendarHours": false,
+            "goalDuration": {
+              "millis": 28800000,
+              "friendly": "8h"
+            },
+            "elapsedTime": {
+              "millis": 0,
+              "friendly": "0m"
+            },
+            "remainingTime": {
+              "millis": 28800000,
+              "friendly": "8h"
+            }
+          }
+        },
+        "customfield_10176": null,
+        "customfield_10177": null,
+        "customfield_10059": [
+          {
+            "workspaceId": "d53e8515-5c23-4d2b-9dd5-b144c2bd7c5c",
+            "id": "d53e8515-5c23-4d2b-9dd5-b144c2bd7c5c:1532",
+            "objectId": "1532"
+          }
+        ],
+        "customfield_10049": [],
+        "customfield_10160": null,
+        "customfield_10040": null,
+        "customfield_10161": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10233",
+          "value": "No device needed",
+          "id": "10233"
+        },
+        "customfield_10041": null,
+        "customfield_10042": null,
+        "customfield_10043": null,
+        "customfield_10044": null,
+        "customfield_10440": null,
+        "customfield_10441": null,
+        "customfield_10045": null,
+        "customfield_10046": null,
+        "customfield_10442": null,
+        "customfield_10168": [],
+        "customfield_10047": null,
+        "customfield_10048": null,
+        "customfield_10159": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10229",
+          "value": "Not Needed",
+          "id": "10229"
+        },
+        "customfield_10038": null,
+        "customfield_10039": null,
+        "customfield_10150": null,
+        "customfield_10030": null,
+        "customfield_10151": null,
+        "customfield_10031": {
+          "languageCode": "en",
+          "displayName": "English"
+        },
+        "customfield_10032": null,
+        "customfield_10033": null,
+        "customfield_10034": null,
+        "customfield_10155": {
+          "id": "3000",
+          "name": "Positive"
+        },
+        "customfield_10035": null,
+        "customfield_10156": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10221",
+          "value": "Not needed",
+          "id": "10221"
+        },
+        "customfield_10157": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10224",
+          "value": "Not needed",
+          "id": "10224"
+        },
+        "customfield_10036": null,
+        "customfield_10158": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10226",
+          "value": "No",
+          "id": "10226"
+        },
+        "customfield_10037": null,
+        "customfield_10148": null,
+        "customfield_10027": [],
+        "customfield_10028": null,
+        "customfield_10149": null,
+        "customfield_10029": null,
+        "customfield_10020": null,
+        "customfield_10021": null,
+        "customfield_10022": null,
+        "customfield_10023": null,
+        "customfield_10144": null,
+        "customfield_10145": null,
+        "customfield_10024": null,
+        "customfield_10025": null,
+        "customfield_10026": "Service requests",
+        "customfield_10147": null,
+        "customfield_10016": null,
+        "customfield_10017": null,
+        "customfield_10019": "0|i04b5j:",
+        "customfield_10093": "Jewel Summers",
+        "customfield_10094": null,
+        "customfield_10095": null,
+        "customfield_10010": {
+          "_links": {
+            "jiraRest": "https://aweoffice.atlassian.net/rest/api/2/issue/39503",
+            "web": "https://aweoffice.atlassian.net/servicedesk/customer/portal/2/TECH-15668",
+            "agent": "https://aweoffice.atlassian.net/browse/TECH-15668",
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39503"
+          },
+          "requestType": {
+            "_expands": [
+              "field"
+            ],
+            "id": "53",
+            "_links": {
+              "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/servicedesk/2/requesttype/53"
+            },
+            "name": "Onboard new employees",
+            "description": "Request technology needs for new employees.",
+            "helpText": "",
+            "defaultName": "Onboard new employees",
+            "issueTypeId": "10003",
+            "serviceDeskId": "2",
+            "portalId": "2",
+            "groupIds": [
+              "1"
+            ],
+            "icon": {
+              "id": "10517",
+              "_links": {
+                "iconUrls": {
+                  "48x48": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10517?size=large",
+                  "24x24": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10517?size=small",
+                  "16x16": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10517?size=xsmall",
+                  "32x32": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10517?size=medium"
+                }
+              }
+            }
+          },
+          "currentStatus": {
+            "status": "Waiting for support",
+            "statusCategory": "INDETERMINATE",
+            "statusDate": {
+              "iso8601": "2025-08-29T18:46:23-0500",
+              "jira": "2025-08-29T18:46:23.548-0500",
+              "friendly": "Friday 6:46 PM",
+              "epochMillis": 1756511183548
+            }
+          }
+        },
+        "customfield_10098": "Jason Reddecliff",
+        "customfield_10374": null,
+        "customfield_10014": null,
+        "customfield_10015": null,
+        "customfield_10005": null,
+        "customfield_10006": null,
+        "customfield_10007": null,
+        "customfield_10008": null,
+        "customfield_10009": null,
+        "customfield_10407": null,
+        "customfield_10080": [],
+        "customfield_10081": null,
+        "customfield_10082": null,
+        "customfield_10083": "Tower Bar",
+        "customfield_10084": null,
+        "customfield_10085": "Cocktail Server",
+        "customfield_10086": null,
+        "customfield_10087": null,
+        "customfield_10242": null,
+        "customfield_10088": null,
+        "customfield_10000": "{}",
+        "customfield_10001": null,
+        "customfield_10089": null,
+        "customfield_10002": [
+          {
+            "id": "5",
+            "name": "CB",
+            "_links": {
+              "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/organization/5"
+            },
+            "scimManaged": false
+          }
+        ],
+        "customfield_10003": null,
+        "customfield_10004": null,
+        "customfield_10117": null
+      },
+      "allFields": [
+        "statuscategorychangedate",
+        "customfield_10070",
+        "customfield_10071",
+        "customfield_10473",
+        "fixVersions",
+        "statusCategory",
+        "customfield_10111",
+        "customfield_10079",
+        "resolution",
+        "customfield_10114",
+        "customfield_10105",
+        "customfield_10506",
+        "lastViewed",
+        "customfield_10060",
+        "customfield_10061",
+        "customfield_10062",
+        "customfield_10063",
+        "customfield_10066",
+        "customfield_10100",
+        "priority",
+        "customfield_10068",
+        "customfield_10069",
+        "labels",
+        "timeestimate",
+        "aggregatetimeoriginalestimate",
+        "versions",
+        "issuelinks",
+        "assignee",
+        "status",
+        "components",
+        "customfield_10171",
+        "customfield_10050",
+        "customfield_10172",
+        "customfield_10051",
+        "customfield_10052",
+        "customfield_10173",
+        "customfield_10053",
+        "customfield_10054",
+        "customfield_10055",
+        "customfield_10176",
+        "customfield_10177",
+        "customfield_10059",
+        "customfield_10049",
+        "aggregatetimeestimate",
+        "creator",
+        "subtasks",
+        "customfield_10160",
+        "customfield_10040",
+        "customfield_10161",
+        "customfield_10041",
+        "customfield_10042",
+        "reporter",
+        "customfield_10043",
+        "aggregateprogress",
+        "customfield_10044",
+        "customfield_10440",
+        "customfield_10441",
+        "customfield_10045",
+        "customfield_10046",
+        "customfield_10442",
+        "customfield_10168",
+        "customfield_10047",
+        "customfield_10048",
+        "customfield_10159",
+        "customfield_10038",
+        "customfield_10039",
+        "progress",
+        "votes",
+        "worklog",
+        "issuetype",
+        "timespent",
+        "customfield_10150",
+        "customfield_10030",
+        "customfield_10151",
+        "customfield_10031",
+        "project",
+        "customfield_10032",
+        "customfield_10033",
+        "aggregatetimespent",
+        "customfield_10034",
+        "customfield_10155",
+        "customfield_10035",
+        "customfield_10156",
+        "customfield_10157",
+        "customfield_10036",
+        "customfield_10158",
+        "customfield_10037",
+        "customfield_10148",
+        "customfield_10027",
+        "customfield_10028",
+        "customfield_10149",
+        "customfield_10029",
+        "resolutiondate",
+        "workratio",
+        "watches",
+        "issuerestriction",
+        "created",
+        "customfield_10020",
+        "customfield_10021",
+        "customfield_10022",
+        "customfield_10023",
+        "customfield_10144",
+        "customfield_10145",
+        "customfield_10024",
+        "customfield_10025",
+        "customfield_10026",
+        "customfield_10147",
+        "customfield_10016",
+        "customfield_10017",
+        "customfield_10019",
+        "updated",
+        "customfield_10093",
+        "customfield_10094",
+        "timeoriginalestimate",
+        "customfield_10095",
+        "description",
+        "customfield_10010",
+        "customfield_10098",
+        "customfield_10374",
+        "customfield_10014",
+        "timetracking",
+        "customfield_10015",
+        "customfield_10005",
+        "customfield_10006",
+        "customfield_10007",
+        "security",
+        "customfield_10008",
+        "attachment",
+        "customfield_10009",
+        "customfield_10407",
+        "summary",
+        "customfield_10080",
+        "customfield_10081",
+        "customfield_10082",
+        "customfield_10083",
+        "customfield_10084",
+        "customfield_10085",
+        "customfield_10086",
+        "customfield_10087",
+        "customfield_10242",
+        "customfield_10088",
+        "customfield_10000",
+        "customfield_10001",
+        "customfield_10089",
+        "customfield_10002",
+        "customfield_10003",
+        "customfield_10004",
+        "environment",
+        "customfield_10117",
+        "duedate",
+        "comment"
+      ]
+    },
+    {
+      "key": "TECH-15667",
+      "summary": "Workday Timecard Approval Training",
+      "status": "Waiting for support",
+      "statusCategory": "In Progress",
+      "created": "2025-08-29T16:14:26.644-0500",
+      "customFields": {
+        "customfield_10070": null,
+        "customfield_10071": null,
+        "customfield_10473": null,
+        "customfield_10111": null,
+        "customfield_10079": [],
+        "customfield_10114": null,
+        "customfield_10105": null,
+        "customfield_10506": null,
+        "customfield_10060": null,
+        "customfield_10061": null,
+        "customfield_10062": null,
+        "customfield_10063": null,
+        "customfield_10066": null,
+        "customfield_10100": null,
+        "customfield_10068": [],
+        "customfield_10069": null,
+        "customfield_10171": null,
+        "customfield_10050": null,
+        "customfield_10172": null,
+        "customfield_10051": null,
+        "customfield_10052": {
+          "id": "6",
+          "name": "Time to first response",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39496/sla/6"
+          },
+          "completedCycles": [],
+          "ongoingCycle": {
+            "startTime": {
+              "iso8601": "2025-08-29T16:14:26-0500",
+              "jira": "2025-08-29T16:14:26.644-0500",
+              "friendly": "Friday 4:14 PM",
+              "epochMillis": 1756502066644
+            },
+            "breachTime": {
+              "iso8601": "2025-09-01T12:14:26-0500",
+              "jira": "2025-09-01T12:14:26.644-0500",
+              "friendly": "Today 12:14 PM",
+              "epochMillis": 1756746866644
+            },
+            "breached": false,
+            "paused": false,
+            "withinCalendarHours": false,
+            "goalDuration": {
+              "millis": 14400000,
+              "friendly": "4h"
+            },
+            "elapsedTime": {
+              "millis": 2733356,
+              "friendly": "45m"
+            },
+            "remainingTime": {
+              "millis": 11666644,
+              "friendly": "3h 14m"
+            }
+          }
+        },
+        "customfield_10173": null,
+        "customfield_10053": {
+          "id": "7",
+          "name": "Time to close after resolution",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39496/sla/7"
+          },
+          "completedCycles": []
+        },
+        "customfield_10054": {
+          "id": "8",
+          "name": "Time to review normal change",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39496/sla/8"
+          },
+          "completedCycles": []
+        },
+        "customfield_10055": {
+          "id": "5",
+          "name": "Time to resolution",
+          "_links": {
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39496/sla/5"
+          },
+          "completedCycles": [],
+          "ongoingCycle": {
+            "startTime": {
+              "iso8601": "2025-08-29T16:14:26-0500",
+              "jira": "2025-08-29T16:14:26.644-0500",
+              "friendly": "Friday 4:14 PM",
+              "epochMillis": 1756502066644
+            },
+            "breachTime": {
+              "iso8601": "2025-09-01T16:14:26-0500",
+              "jira": "2025-09-01T16:14:26.644-0500",
+              "friendly": "Today 4:14 PM",
+              "epochMillis": 1756761266644
+            },
+            "breached": false,
+            "paused": false,
+            "withinCalendarHours": false,
+            "goalDuration": {
+              "millis": 28800000,
+              "friendly": "8h"
+            },
+            "elapsedTime": {
+              "millis": 2733356,
+              "friendly": "45m"
+            },
+            "remainingTime": {
+              "millis": 26066644,
+              "friendly": "7h 14m"
+            }
+          }
+        },
+        "customfield_10176": null,
+        "customfield_10177": null,
+        "customfield_10059": [
+          {
+            "workspaceId": "d53e8515-5c23-4d2b-9dd5-b144c2bd7c5c",
+            "id": "d53e8515-5c23-4d2b-9dd5-b144c2bd7c5c:6206",
+            "objectId": "6206"
+          }
+        ],
+        "customfield_10049": [],
+        "customfield_10160": null,
+        "customfield_10040": null,
+        "customfield_10161": null,
+        "customfield_10041": null,
+        "customfield_10042": null,
+        "customfield_10043": null,
+        "customfield_10044": null,
+        "customfield_10440": null,
+        "customfield_10441": null,
+        "customfield_10045": null,
+        "customfield_10046": null,
+        "customfield_10442": null,
+        "customfield_10168": [],
+        "customfield_10047": null,
+        "customfield_10048": null,
+        "customfield_10159": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10227",
+          "value": "No",
+          "id": "10227"
+        },
+        "customfield_10038": null,
+        "customfield_10039": null,
+        "customfield_10150": null,
+        "customfield_10030": null,
+        "customfield_10151": [
+          {
+            "self": "https://aweoffice.atlassian.net/rest/api/3/user?accountId=712020%3Ab84e05c1-25ee-4f11-96b1-4ec844591d44",
+            "accountId": "712020:b84e05c1-25ee-4f11-96b1-4ec844591d44",
+            "emailAddress": "heather.reichstadt@artbridgesfoundation.org",
+            "avatarUrls": {
+              "48x48": "https://secure.gravatar.com/avatar/22bab68097bb83457ba293d24c520495?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FHR-1.png",
+              "24x24": "https://secure.gravatar.com/avatar/22bab68097bb83457ba293d24c520495?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FHR-1.png",
+              "16x16": "https://secure.gravatar.com/avatar/22bab68097bb83457ba293d24c520495?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FHR-1.png",
+              "32x32": "https://secure.gravatar.com/avatar/22bab68097bb83457ba293d24c520495?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FHR-1.png"
+            },
+            "displayName": "Heather Reichstadt",
+            "active": true,
+            "timeZone": "America/Chicago",
+            "accountType": "atlassian"
+          },
+          {
+            "self": "https://aweoffice.atlassian.net/rest/api/3/user?accountId=712020%3A6a13cf8a-1f16-47e8-9a4d-e47eb8a311fc",
+            "accountId": "712020:6a13cf8a-1f16-47e8-9a4d-e47eb8a311fc",
+            "emailAddress": "julia.mun@artbridgesfoundation.org",
+            "avatarUrls": {
+              "48x48": "https://secure.gravatar.com/avatar/40e8f0fa8fbf28fe010b2a12c3824860?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FJM-3.png",
+              "24x24": "https://secure.gravatar.com/avatar/40e8f0fa8fbf28fe010b2a12c3824860?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FJM-3.png",
+              "16x16": "https://secure.gravatar.com/avatar/40e8f0fa8fbf28fe010b2a12c3824860?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FJM-3.png",
+              "32x32": "https://secure.gravatar.com/avatar/40e8f0fa8fbf28fe010b2a12c3824860?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FJM-3.png"
+            },
+            "displayName": "Julia Mun",
+            "active": true,
+            "timeZone": "America/Chicago",
+            "accountType": "atlassian"
+          },
+          {
+            "self": "https://aweoffice.atlassian.net/rest/api/3/user?accountId=712020%3Ad6b2c12f-18b1-4a8f-8a65-1660b18edee8",
+            "accountId": "712020:d6b2c12f-18b1-4a8f-8a65-1660b18edee8",
+            "emailAddress": "sierra.condit@artbridgesfoundation.org",
+            "avatarUrls": {
+              "48x48": "https://secure.gravatar.com/avatar/417d9a78e597f4f6ad5fe1e176f872c2?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FSC-6.png",
+              "24x24": "https://secure.gravatar.com/avatar/417d9a78e597f4f6ad5fe1e176f872c2?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FSC-6.png",
+              "16x16": "https://secure.gravatar.com/avatar/417d9a78e597f4f6ad5fe1e176f872c2?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FSC-6.png",
+              "32x32": "https://secure.gravatar.com/avatar/417d9a78e597f4f6ad5fe1e176f872c2?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FSC-6.png"
+            },
+            "displayName": "Sierra Condit",
+            "active": true,
+            "timeZone": "America/Chicago",
+            "accountType": "atlassian"
+          },
+          {
+            "self": "https://aweoffice.atlassian.net/rest/api/3/user?accountId=712020%3Aec34837c-a7e5-4418-8102-5f21f76fd58a",
+            "accountId": "712020:ec34837c-a7e5-4418-8102-5f21f76fd58a",
+            "emailAddress": "stephanie.essin@artbridgesfoundation.org",
+            "avatarUrls": {
+              "48x48": "https://secure.gravatar.com/avatar/b8b4f8b255c50b76374e9e0f29a098d5?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FSE-0.png",
+              "24x24": "https://secure.gravatar.com/avatar/b8b4f8b255c50b76374e9e0f29a098d5?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FSE-0.png",
+              "16x16": "https://secure.gravatar.com/avatar/b8b4f8b255c50b76374e9e0f29a098d5?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FSE-0.png",
+              "32x32": "https://secure.gravatar.com/avatar/b8b4f8b255c50b76374e9e0f29a098d5?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FSE-0.png"
+            },
+            "displayName": "Steph Essin",
+            "active": true,
+            "timeZone": "America/Chicago",
+            "accountType": "atlassian"
+          }
+        ],
+        "customfield_10031": {
+          "languageCode": "en",
+          "displayName": "English"
+        },
+        "customfield_10032": null,
+        "customfield_10033": null,
+        "customfield_10034": null,
+        "customfield_10155": {
+          "id": "2000",
+          "name": "Neutral"
+        },
+        "customfield_10035": null,
+        "customfield_10156": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10219",
+          "value": "No",
+          "id": "10219"
+        },
+        "customfield_10157": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10222",
+          "value": "No",
+          "id": "10222"
+        },
+        "customfield_10036": null,
+        "customfield_10158": {
+          "self": "https://aweoffice.atlassian.net/rest/api/3/customFieldOption/10226",
+          "value": "No",
+          "id": "10226"
+        },
+        "customfield_10037": null,
+        "customfield_10148": null,
+        "customfield_10027": [],
+        "customfield_10028": null,
+        "customfield_10149": null,
+        "customfield_10029": null,
+        "customfield_10020": null,
+        "customfield_10021": null,
+        "customfield_10022": null,
+        "customfield_10023": null,
+        "customfield_10144": null,
+        "customfield_10145": null,
+        "customfield_10024": null,
+        "customfield_10025": null,
+        "customfield_10026": "Service requests",
+        "customfield_10147": null,
+        "customfield_10016": null,
+        "customfield_10017": null,
+        "customfield_10019": "0|i04b3z:",
+        "customfield_10093": null,
+        "customfield_10094": null,
+        "customfield_10095": null,
+        "customfield_10010": {
+          "_links": {
+            "jiraRest": "https://aweoffice.atlassian.net/rest/api/2/issue/39496",
+            "web": "https://aweoffice.atlassian.net/servicedesk/customer/portal/2/TECH-15667",
+            "agent": "https://aweoffice.atlassian.net/browse/TECH-15667",
+            "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/request/39496"
+          },
+          "requestType": {
+            "_expands": [
+              "field"
+            ],
+            "id": "26",
+            "_links": {
+              "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/servicedesk/2/requesttype/26"
+            },
+            "name": "Emailed request",
+            "description": "Request received from your email support channel.",
+            "helpText": "",
+            "defaultName": "Emailed request",
+            "issueTypeId": "10003",
+            "serviceDeskId": "2",
+            "portalId": "2",
+            "groupIds": [],
+            "icon": {
+              "id": "10527",
+              "_links": {
+                "iconUrls": {
+                  "48x48": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10527?size=large",
+                  "24x24": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10527?size=small",
+                  "16x16": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10527?size=xsmall",
+                  "32x32": "https://aweoffice.atlassian.net/rest/api/3/universal_avatar/view/type/SD_REQTYPE/avatar/10527?size=medium"
+                }
+              }
+            }
+          },
+          "currentStatus": {
+            "status": "Waiting for support",
+            "statusCategory": "INDETERMINATE",
+            "statusDate": {
+              "iso8601": "2025-08-29T16:14:26-0500",
+              "jira": "2025-08-29T16:14:26.644-0500",
+              "friendly": "Friday 4:14 PM",
+              "epochMillis": 1756502066644
+            }
+          }
+        },
+        "customfield_10098": null,
+        "customfield_10374": null,
+        "customfield_10014": null,
+        "customfield_10015": null,
+        "customfield_10005": null,
+        "customfield_10006": null,
+        "customfield_10007": null,
+        "customfield_10008": null,
+        "customfield_10009": null,
+        "customfield_10407": null,
+        "customfield_10080": [],
+        "customfield_10081": null,
+        "customfield_10082": null,
+        "customfield_10083": null,
+        "customfield_10084": null,
+        "customfield_10085": null,
+        "customfield_10086": null,
+        "customfield_10087": null,
+        "customfield_10242": null,
+        "customfield_10088": null,
+        "customfield_10000": "{}",
+        "customfield_10001": null,
+        "customfield_10089": null,
+        "customfield_10002": [
+          {
+            "id": "4",
+            "name": "ABF",
+            "_links": {
+              "self": "https://aweoffice.atlassian.net/rest/servicedeskapi/organization/4"
+            },
+            "scimManaged": false
+          }
+        ],
+        "customfield_10003": null,
+        "customfield_10004": null,
+        "customfield_10117": null
+      },
+      "allFields": [
+        "statuscategorychangedate",
+        "customfield_10070",
+        "customfield_10071",
+        "customfield_10473",
+        "fixVersions",
+        "statusCategory",
+        "customfield_10111",
+        "customfield_10079",
+        "resolution",
+        "customfield_10114",
+        "customfield_10105",
+        "customfield_10506",
+        "lastViewed",
+        "customfield_10060",
+        "customfield_10061",
+        "customfield_10062",
+        "customfield_10063",
+        "customfield_10066",
+        "customfield_10100",
+        "priority",
+        "customfield_10068",
+        "customfield_10069",
+        "labels",
+        "timeestimate",
+        "aggregatetimeoriginalestimate",
+        "versions",
+        "issuelinks",
+        "assignee",
+        "status",
+        "components",
+        "customfield_10171",
+        "customfield_10050",
+        "customfield_10172",
+        "customfield_10051",
+        "customfield_10052",
+        "customfield_10173",
+        "customfield_10053",
+        "customfield_10054",
+        "customfield_10055",
+        "customfield_10176",
+        "customfield_10177",
+        "customfield_10059",
+        "customfield_10049",
+        "aggregatetimeestimate",
+        "creator",
+        "subtasks",
+        "customfield_10160",
+        "customfield_10040",
+        "customfield_10161",
+        "customfield_10041",
+        "customfield_10042",
+        "reporter",
+        "customfield_10043",
+        "aggregateprogress",
+        "customfield_10044",
+        "customfield_10440",
+        "customfield_10441",
+        "customfield_10045",
+        "customfield_10046",
+        "customfield_10442",
+        "customfield_10168",
+        "customfield_10047",
+        "customfield_10048",
+        "customfield_10159",
+        "customfield_10038",
+        "customfield_10039",
+        "progress",
+        "votes",
+        "worklog",
+        "issuetype",
+        "timespent",
+        "customfield_10150",
+        "customfield_10030",
+        "customfield_10151",
+        "customfield_10031",
+        "project",
+        "customfield_10032",
+        "customfield_10033",
+        "aggregatetimespent",
+        "customfield_10034",
+        "customfield_10155",
+        "customfield_10035",
+        "customfield_10156",
+        "customfield_10157",
+        "customfield_10036",
+        "customfield_10158",
+        "customfield_10037",
+        "customfield_10148",
+        "customfield_10027",
+        "customfield_10028",
+        "customfield_10149",
+        "customfield_10029",
+        "resolutiondate",
+        "workratio",
+        "watches",
+        "issuerestriction",
+        "created",
+        "customfield_10020",
+        "customfield_10021",
+        "customfield_10022",
+        "customfield_10023",
+        "customfield_10144",
+        "customfield_10145",
+        "customfield_10024",
+        "customfield_10025",
+        "customfield_10026",
+        "customfield_10147",
+        "customfield_10016",
+        "customfield_10017",
+        "customfield_10019",
+        "updated",
+        "customfield_10093",
+        "customfield_10094",
+        "timeoriginalestimate",
+        "customfield_10095",
+        "description",
+        "customfield_10010",
+        "customfield_10098",
+        "customfield_10374",
+        "customfield_10014",
+        "timetracking",
+        "customfield_10015",
+        "customfield_10005",
+        "customfield_10006",
+        "customfield_10007",
+        "security",
+        "customfield_10008",
+        "attachment",
+        "customfield_10009",
+        "customfield_10407",
+        "summary",
+        "customfield_10080",
+        "customfield_10081",
+        "customfield_10082",
+        "customfield_10083",
+        "customfield_10084",
+        "customfield_10085",
+        "customfield_10086",
+        "customfield_10087",
+        "customfield_10242",
+        "customfield_10088",
+        "customfield_10000",
+        "customfield_10001",
+        "customfield_10089",
+        "customfield_10002",
+        "customfield_10003",
+        "customfield_10004",
+        "environment",
+        "customfield_10117",
+        "duedate",
+        "comment"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "tests": [
+    {
+      "name": "All TECH Tickets",
+      "totalCount": 100,
+      "statusBreakdown": {
+        "Waiting for support": 46,
+        "Open": 6,
+        "In Progress": 6,
+        "Waiting for customer": 16,
+        "Resolved": 23,
+        "Work in progress": 1,
+        "Done": 1,
+        "Escalated": 1
+      },
+      "categoryBreakdown": {
+        "In Progress": 70,
+        "To Do": 6,
+        "Done": 24
+      }
+    },
+    {
+      "name": "Active Tickets (statusCategory != Done)",
+      "totalCount": 100,
+      "statusBreakdown": {
+        "Waiting for support": 60,
+        "Open": 7,
+        "In Progress": 9,
+        "Waiting for customer": 21,
+        "Work in progress": 1,
+        "Escalated": 1,
+        "Waiting for approval": 1
+      }
+    },
+    {
+      "name": "Completed Tickets (statusCategory = Done)",
+      "totalCount": 100,
+      "statusBreakdown": {
+        "Resolved": 93,
+        "Done": 7
+      },
+      "sampleCompletedTickets": [
+        {
+          "key": "TECH-15651",
+          "status": "Resolved",
+          "statusCategory": "Done",
+          "resolutionDate": "2025-08-29T13:32:10.360-0500"
+        },
+        {
+          "key": "TECH-15648",
+          "status": "Resolved",
+          "statusCategory": "Done",
+          "resolutionDate": "2025-08-29T09:57:04.140-0500"
+        },
+        {
+          "key": "TECH-15644",
+          "status": "Resolved",
+          "statusCategory": "Done",
+          "resolutionDate": "2025-08-29T13:25:34.291-0500"
+        }
+      ]
+    }
+  ],
+  "timestamp": "2025-09-01T10:33:00.087Z"
+}
